@@ -6,7 +6,7 @@
     "lib": ["DOM", "ES2019"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
-    "ignoreDeprecations": "6.0",
+
     "outDir": "dist",
     "skipLibCheck": true,
     "sourceMap": true,

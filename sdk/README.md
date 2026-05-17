@@ -2,22 +2,27 @@
 
 Browser error logging SDK for StackPilot.
 
+```txt
+Package: stackpilot-sdk-satej
+Default endpoint: https://stackpilot-oiys.onrender.com/api/v1/logs
+```
+
 ## Install
 
 ```sh
-npm install @stackpilot/sdk
+npm install stackpilot-sdk-satej
 ```
 
 ```sh
-pnpm add @stackpilot/sdk
+pnpm add stackpilot-sdk-satej
 ```
 
 ## Setup
 
-Initialize the SDK once in your client entry point.
+Initialize the SDK once in browser/client code.
 
 ```ts
-import { initLogger } from "@stackpilot/sdk";
+import { initLogger } from "stackpilot-sdk-satej";
 
 initLogger({
   projectKey: "YOUR_PROJECT_KEY",
@@ -33,7 +38,7 @@ The SDK automatically captures:
 ## Manual Logging
 
 ```ts
-import { captureError, logError } from "@stackpilot/sdk";
+import { captureError, logError } from "stackpilot-sdk-satej";
 
 try {
   // app code
@@ -44,25 +49,36 @@ try {
 captureError(new Error("Checkout failed"));
 ```
 
-## Environment Variables
+## Next.js Setup
 
-For frontend frameworks, expose the project key and endpoint through public client environment variables.
+Add environment variables:
 
-```ts
-import { initLogger } from "@stackpilot/sdk";
-
-initLogger({
-  projectKey: process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!,
-  endpoint: process.env.NEXT_PUBLIC_STACKPILOT_ENDPOINT!,
-});
-```
-
-Example values:
-
-```txt
-NEXT_PUBLIC_STACKPILOT_PROJECT_KEY=your-project-key
+```env
+NEXT_PUBLIC_STACKPILOT_PROJECT_KEY=your_project_key
 NEXT_PUBLIC_STACKPILOT_ENDPOINT=https://stackpilot-oiys.onrender.com/api/v1/logs
 ```
+
+Create a small client component:
+
+```tsx
+"use client";
+
+import { useEffect } from "react";
+import { initLogger } from "stackpilot-sdk-satej";
+
+export function StackPilotProvider() {
+  useEffect(() => {
+    return initLogger({
+      projectKey: process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!,
+      endpoint: process.env.NEXT_PUBLIC_STACKPILOT_ENDPOINT!,
+    });
+  }, []);
+
+  return null;
+}
+```
+
+Render `<StackPilotProvider />` once near your app root.
 
 ## Options
 
@@ -82,7 +98,7 @@ type LoggerConfig = {
 
 ## Cleanup
 
-`initLogger` returns a cleanup function. This is useful in tests or temporary client mounts.
+`initLogger` returns a cleanup function.
 
 ```ts
 const cleanup = initLogger({
@@ -96,21 +112,20 @@ cleanup();
 You can also call:
 
 ```ts
-import { resetLogger } from "@stackpilot/sdk";
+import { resetLogger } from "stackpilot-sdk-satej";
 
 resetLogger();
 ```
 
-## Publishing
+## Test It
 
-Build and validate before publishing:
+After setup, trigger a test error in the browser:
 
-```sh
-pnpm build
-npm publish --access public
+```ts
+throw new Error("StackPilot test error");
 ```
 
-The package publishes only `dist`, `README.md`, and `LICENSE`.
+Then open your StackPilot dashboard and check the selected project.
 
 ## Troubleshooting
 
@@ -118,5 +133,6 @@ If logs do not appear:
 
 - confirm the endpoint is `https://stackpilot-oiys.onrender.com/api/v1/logs`
 - confirm the project key exists in your StackPilot dashboard
+- confirm your app runs the SDK in browser/client code
 - confirm the backend CORS config allows your frontend origin
 - enable `debug: true` and check the browser console

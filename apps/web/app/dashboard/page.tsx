@@ -427,7 +427,7 @@ export default function DashboardPage() {
 }
 
 function getSdkSnippet(project: Project) {
-  return `import { initLogger } from "@stackpilot/sdk";
+  return `import { initLogger } from "stackpilot-sdk-satej";
 
 initLogger({
   projectKey: "${project.projectKey}",

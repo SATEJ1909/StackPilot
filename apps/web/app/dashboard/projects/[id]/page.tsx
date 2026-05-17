@@ -42,7 +42,7 @@ export default function ProjectDetailPage() {
 
   const snippet = useMemo(() => {
     if (!project) return "";
-    return `import { initLogger } from "@stackpilot/sdk";
+    return `import { initLogger } from "stackpilot-sdk-satej";
 
 initLogger({
   projectKey: "${project.projectKey}",

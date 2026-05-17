@@ -1,137 +1,135 @@
-# AI Copilot
+# StackPilot
 
-This repository is the starting point for an AI copilot app built as a monorepo.
+StackPilot is an AI-powered error monitoring dashboard with a browser SDK.
 
-It currently has:
+It lets you create projects, collect browser errors from client apps, group repeated failures, and generate AI-assisted analysis for cause, severity, and possible fixes.
 
-- a `web` app built with Next.js
-- an `api` app using Express and Mongoose
-- shared packages for UI, ESLint config, and TypeScript config
+## Live Services
 
-The project structure is in place, but the product itself is still being built. The frontend is mostly starter UI right now, and the backend has the initial models but not the full server flow yet.
+```txt
+API: https://stackpilot-oiys.onrender.com
+Log endpoint: https://stackpilot-oiys.onrender.com/api/v1/logs
+SDK package: stackpilot-sdk-satej
+```
 
 ## Project Structure
 
 ```text
 apps/
-  web/        Next.js frontend
-  api/        Express + Mongoose backend
+  web/        Next.js dashboard
+  api/        Express API
 
 packages/
   ui/         Shared React components
   eslint-config/
   typescript-config/
+
+sdk/          Published browser logging SDK
 ```
 
 ## Stack
 
 - Turborepo
-- `pnpm` workspaces
+- pnpm workspaces
 - Next.js 16
 - React 19
 - Express 5
-- Mongoose
+- MongoDB/Mongoose
+- Redis/BullMQ
+- Socket.IO
 - TypeScript
 
-## What is already in the repo
+## Use StackPilot In Your App
 
-### `apps/web`
+Install the SDK:
 
-The frontend app runs on port `3000` and uses the shared `@repo/ui` package.
+```sh
+npm install stackpilot-sdk-satej
+```
 
-Main entry:
+or:
 
-- `apps/web/app/page.tsx`
+```sh
+pnpm add stackpilot-sdk-satej
+```
 
-### `apps/api`
+Initialize it once in browser/client code:
 
-The backend app has the basic workspace setup and some initial Mongoose models.
+```ts
+import { initLogger } from "stackpilot-sdk-satej";
 
-Current entry:
+initLogger({
+  projectKey: "YOUR_PROJECT_KEY",
+  endpoint: "https://stackpilot-oiys.onrender.com/api/v1/logs",
+});
+```
 
-- `apps/api/src/index.ts`
+Manual logging:
 
-At the moment, the API is not fully wired up. It does not yet have full route handling, controllers, or a proper running server flow.
+```ts
+import { logError } from "stackpilot-sdk-satej";
 
-### Existing backend models
+try {
+  // app code
+} catch (error) {
+  logError(error);
+}
+```
 
-These models already exist:
+## Local Development
 
-- user/auth provider
-- project
-- error group
-- logs
-
-Files:
-
-- `apps/api/src/features/auth/user.model.ts`
-- `apps/api/src/features/project/project.model.ts`
-- `apps/api/src/features/error-group/error.model.ts`
-- `apps/api/src/features/logs/logs.model.ts`
-
-## Getting Started
-
-### Requirements
+Requirements:
 
 - Node.js `18+`
-- `pnpm` `9+`
+- pnpm `9+`
+- MongoDB
+- Redis
+- GitHub OAuth app
+- OpenRouter API key
 
-### Install dependencies
+Install dependencies:
 
 ```sh
 pnpm install
 ```
 
-### Run the whole monorepo
+Run the monorepo:
 
 ```sh
 pnpm dev
 ```
 
-This runs the workspace `dev` scripts through Turborepo.
-
-## Useful Commands
-
-### From the repo root
+Useful commands:
 
 ```sh
-pnpm dev
 pnpm build
 pnpm lint
 pnpm check-types
-pnpm format
-```
-
-### Run only the web app
-
-```sh
 pnpm --filter web dev
-pnpm --filter web build
-pnpm --filter web lint
-pnpm --filter web check-types
-```
-
-### Run only the API app
-
-```sh
 pnpm --filter api dev
-pnpm --filter api build
-pnpm --filter api start
+pnpm --filter stackpilot-sdk-satej build
 ```
 
-## Current State
+## Environment
 
-To keep expectations clear:
+Frontend:
 
-- the frontend is still mostly starter content
-- the backend models exist, but the API is still incomplete
-- there are no documented environment variables yet
-- the API `dev` script is not watch mode yet
+```env
+NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com/api/v1
+NEXT_PUBLIC_SOCKET_URL=https://stackpilot-oiys.onrender.com
+```
 
-## Next steps for the project
+API:
 
-- replace the starter frontend with real product UI
-- set up the Express server properly
-- add MongoDB connection and environment config
-- create API routes and controllers
-- connect the frontend to the backend
+```env
+MONGO_URI=...
+JWT_SECRET=...
+GITHUB_CLIENT_ID=...
+GITHUB_CLIENT_SECRET=...
+OPENROUTER_API_KEY=...
+REDIS_URL=...
+FRONTEND_URL=https://your-frontend-domain.com
+CORS_ORIGIN=https://your-frontend-domain.com
+```
+
+See [setup.readme.md](./setup.readme.md) for the full setup and troubleshooting guide.
