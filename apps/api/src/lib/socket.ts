@@ -1,14 +1,12 @@
 import { Server as SocketIOServer } from "socket.io";
 import type { Server as HTTPServer } from "http";
+import { createCorsOptions } from "./cors.js";
 
 let io: SocketIOServer | null = null;
 
 export const initializeSocket = (server: HTTPServer) => {
   io = new SocketIOServer(server, {
-    cors: {
-      origin: process.env.CORS_ORIGIN || true,
-      methods: ["GET", "POST"],
-    },
+    cors: createCorsOptions(),
   });
 
   io.on("connection", (socket) => {

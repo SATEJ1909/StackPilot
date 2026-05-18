@@ -11,6 +11,7 @@ import "./workers/log.worker.js";
 
 import { globalRateLimiter } from "./middleware/rateLimiter.js";
 import { initializeSocket } from "./lib/socket.js";
+import { createCorsOptions } from "./lib/cors.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -18,9 +19,7 @@ initializeSocket(server);
 
 app.disable("x-powered-by");
 app.use(express.json());
-app.use(cors({
-    origin: process.env.CORS_ORIGIN || true,
-}));
+app.use(cors(createCorsOptions()));
 
 // Apply global rate limiter
 app.use("/api", globalRateLimiter);

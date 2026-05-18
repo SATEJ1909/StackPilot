@@ -115,7 +115,7 @@ pnpm --filter stackpilot-sdk-satej build
 Frontend:
 
 ```env
-NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com/api/v1
+NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com
 NEXT_PUBLIC_SOCKET_URL=https://stackpilot-oiys.onrender.com
 ```
 
@@ -131,5 +131,7 @@ REDIS_URL=...
 FRONTEND_URL=https://your-frontend-domain.com
 CORS_ORIGIN=https://your-frontend-domain.com
 ```
+
+Use comma-separated values for multiple frontend origins, or `CORS_ORIGIN=*` if SDK log ingestion must accept browser requests from customer apps.
 
 See [setup.readme.md](./setup.readme.md) for the full setup and troubleshooting guide.

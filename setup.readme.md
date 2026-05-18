@@ -158,9 +158,11 @@ pnpm --filter web dev
 Frontend:
 
 ```env
-NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com/api/v1
+NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com
 NEXT_PUBLIC_SOCKET_URL=https://stackpilot-oiys.onrender.com
 ```
+
+`NEXT_PUBLIC_API_URL` can be either the API host or the full `/api/v1` URL. The web app normalizes both forms.
 
 API:
 
@@ -173,6 +175,18 @@ OPENROUTER_API_KEY=...
 REDIS_URL=...
 FRONTEND_URL=https://your-frontend-domain.com
 CORS_ORIGIN=https://your-frontend-domain.com
+```
+
+If you need to allow multiple deployed web origins, separate them with commas:
+
+```env
+CORS_ORIGIN=https://your-production-web.com,https://your-preview-web.vercel.app
+```
+
+If SDK log ingestion must be accepted from any browser app, set:
+
+```env
+CORS_ORIGIN=*
 ```
 
 GitHub OAuth callback:
