@@ -11,13 +11,30 @@ const splitOrigins = (value: string | undefined) => {
     .filter(Boolean);
 };
 
-const configuredOrigins = () => {
+export const configuredOrigins = () => {
   return Array.from(
     new Set([
       ...splitOrigins(process.env.CORS_ORIGIN),
       ...splitOrigins(process.env.FRONTEND_URL),
     ]),
   );
+};
+
+export const isAllowedOrigin = (origin: string | undefined) => {
+  if (!origin) {
+    return false;
+  }
+
+  const allowedOrigins = configuredOrigins().filter((item) => item !== "*");
+  return allowedOrigins.includes(origin.trim().replace(/\/$/, ""));
+};
+
+export const getPrimaryFrontendOrigin = () => {
+  const frontendOrigins = splitOrigins(process.env.FRONTEND_URL).filter(
+    (item) => item !== "*",
+  );
+
+  return frontendOrigins[0];
 };
 
 export const createCorsOptions = (): CorsOptions => {

@@ -19,4 +19,12 @@ export const SOCKET_BASE_URL =
     trimTrailingSlashes(process.env.NEXT_PUBLIC_SOCKET_URL)) ||
   API_BASE_URL.replace(/\/api\/v1\/?$/, "");
 
-export const GITHUB_AUTH_URL = `${API_BASE_URL}/auth/github`;
+export const getGithubAuthUrl = () => {
+  const url = new URL(`${API_BASE_URL}/auth/github`);
+
+  if (typeof window !== "undefined") {
+    url.searchParams.set("redirect_origin", window.location.origin);
+  }
+
+  return url.toString();
+};

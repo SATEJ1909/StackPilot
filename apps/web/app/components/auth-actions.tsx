@@ -1,6 +1,6 @@
 "use client";
 
-import { GITHUB_AUTH_URL } from "@/lib/config";
+import { getGithubAuthUrl } from "@/lib/config";
 import { useAuthToken } from "@/lib/auth";
 import { useState } from "react";
 
@@ -16,7 +16,7 @@ export function AuthActions() {
   return (
     <div className="flex flex-col gap-3">
       <a
-        href={hasSession ? "/dashboard" : GITHUB_AUTH_URL}
+        href={hasSession ? "/dashboard" : getGithubAuthUrl()}
         onClick={() => {
           if (!hasSession) {
             setIsStarting(true);
