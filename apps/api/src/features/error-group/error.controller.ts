@@ -1,6 +1,8 @@
 import { analyzeError } from "./ai.service.js";
 import type { RequestHandler } from "express";
 import { getErrorGroups, getErrorGroup } from "./error.service.js";
+import { LogModel } from "../logs/logs.model.js";
+import { ProjectModel } from "../project/project.model.js";
 
 export const getErrorGroupsHandler: RequestHandler = async (req, res) => {
     try {
@@ -51,7 +53,49 @@ import { ErrorModel } from "./error.model.js";
 export const analyzeErrorHandler: RequestHandler = async(req, res) =>{
     try {
         const { errorGroupId, ...data } = req.body ;
-        const result = await analyzeError(data);
+        const errorGroup = errorGroupId
+            ? await ErrorModel.findById(errorGroupId)
+                .select("message route projectId")
+                .lean()
+            : null;
+
+        if (errorGroupId && !errorGroup) {
+            res.status(404).json({ success: false, message: "Error group not found" });
+            return;
+        }
+
+        if (errorGroup) {
+            const project = await ProjectModel.findOne({
+                _id: errorGroup.projectId,
+                userId: req.userId,
+            })
+                .select("_id")
+                .lean();
+
+            if (!project) {
+                res.status(404).json({ success: false, message: "Error group not found" });
+                return;
+            }
+        }
+
+        const latestLog = errorGroupId
+            ? await LogModel.findOne({ errorGroupId })
+                .select("message stack route")
+                .sort({ timestamp: -1 })
+                .lean()
+            : null;
+        const analysisInput = {
+            message: data.message || latestLog?.message || errorGroup?.message,
+            stack: data.stack || latestLog?.stack,
+            route: data.route || latestLog?.route || errorGroup?.route,
+        };
+
+        if (!analysisInput.message || typeof analysisInput.message !== "string") {
+            res.status(400).json({ success: false, message: "message is required for analysis" });
+            return;
+        }
+
+        const result = await analyzeError(analysisInput);
         
         if (errorGroupId) {
              await ErrorModel.findByIdAndUpdate(errorGroupId, {
