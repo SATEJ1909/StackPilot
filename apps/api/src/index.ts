@@ -11,7 +11,7 @@ import "./workers/log.worker.js";
 
 import { globalRateLimiter } from "./middleware/rateLimiter.js";
 import { initializeSocket } from "./lib/socket.js";
-import { createCorsOptions } from "./lib/cors.js";
+import { createCorsOptions, getPrimaryFrontendOrigin } from "./lib/cors.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -60,6 +60,10 @@ function validateEnvironment() {
 
     if (missing.length > 0) {
         throw new Error(`Missing required environment variables: ${missing.join(", ")}`);
+    }
+
+    if (!getPrimaryFrontendOrigin()) {
+        throw new Error("FRONTEND_URL or CORS_ORIGIN must include a non-localhost frontend origin");
     }
 }
 

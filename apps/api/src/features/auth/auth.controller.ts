@@ -18,6 +18,11 @@ export const githubAuth: RequestHandler = async (req, res) => {
         maxAge: 10 * 60 * 1000,
     });
 
+    if (!redirectOrigin) {
+        res.status(500).json({ error: "Frontend redirect origin is not configured" });
+        return;
+    }
+
     if (redirectOrigin) {
         res.cookie("github_redirect_origin", redirectOrigin, {
             httpOnly: true,
@@ -50,14 +55,13 @@ export const githubCallback: RequestHandler = async (req, res) => {
             ? savedRedirectOrigin
             : getPrimaryFrontendOrigin();
 
-        if (frontendUrl) {
-            const redirectUrl = new URL("/auth/callback", frontendUrl);
-            redirectUrl.searchParams.set("token", data.token);
-            res.redirect(redirectUrl.toString());
-            return;
+        if (!frontendUrl) {
+            throw new Error("Frontend redirect origin is not configured");
         }
 
-        res.json(data);
+        const redirectUrl = new URL("/auth/callback", frontendUrl);
+        redirectUrl.searchParams.set("token", data.token);
+        res.redirect(redirectUrl.toString());
     } catch (error) {
         console.error("GitHub Callback Error:", error);
         const savedRedirectOrigin = getCookie(req.headers.cookie, "github_redirect_origin");
