@@ -11,6 +11,15 @@ const splitOrigins = (value: string | undefined) => {
     .filter(Boolean);
 };
 
+const isLocalhostOrigin = (origin: string) => {
+  try {
+    const hostname = new URL(origin).hostname;
+    return hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1";
+  } catch {
+    return false;
+  }
+};
+
 export const configuredOrigins = () => {
   return Array.from(
     new Set([
@@ -30,11 +39,17 @@ export const isAllowedOrigin = (origin: string | undefined) => {
 };
 
 export const getPrimaryFrontendOrigin = () => {
-  const frontendOrigins = splitOrigins(process.env.FRONTEND_URL).filter(
-    (item) => item !== "*",
-  );
+  const frontendOrigins = [
+    ...splitOrigins(process.env.FRONTEND_URL),
+    ...splitOrigins(process.env.CORS_ORIGIN),
+  ].filter((item) => item !== "*");
 
-  return frontendOrigins[0];
+  const preferredOrigin =
+    process.env.NODE_ENV === "production"
+      ? frontendOrigins.find((origin) => !isLocalhostOrigin(origin))
+      : frontendOrigins[0];
+
+  return preferredOrigin;
 };
 
 export const createCorsOptions = (): CorsOptions => {
