@@ -25,7 +25,7 @@
       "label": "app",
       "file_type": "code",
       "source_file": "apps/api/src/index.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "src_index_app",
       "community": 5,
       "norm_label": "app"
@@ -34,7 +34,7 @@
       "label": "server",
       "file_type": "code",
       "source_file": "apps/api/src/index.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "id": "src_index_server",
       "community": 5,
       "norm_label": "server"
@@ -43,7 +43,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "apps/api/src/index.ts",
-      "source_location": "L38",
+      "source_location": "L37",
       "id": "src_index_main",
       "community": 5,
       "norm_label": "main()"
@@ -52,7 +52,7 @@
       "label": "validateEnvironment()",
       "file_type": "code",
       "source_file": "apps/api/src/index.ts",
-      "source_location": "L51",
+      "source_location": "L50",
       "id": "src_index_validateenvironment",
       "community": 5,
       "norm_label": "validateenvironment()"
@@ -81,34 +81,43 @@
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_controller_ts",
-      "community": 7,
+      "community": 5,
       "norm_label": "auth.controller.ts"
     },
     {
       "label": "githubAuth()",
       "file_type": "code",
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "id": "auth_auth_controller_githubauth",
-      "community": 7,
+      "community": 5,
       "norm_label": "githubauth()"
     },
     {
       "label": "githubCallback()",
       "file_type": "code",
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
-      "source_location": "L19",
+      "source_location": "L38",
       "id": "auth_auth_controller_githubcallback",
-      "community": 7,
+      "community": 5,
       "norm_label": "githubcallback()"
+    },
+    {
+      "label": "getRequestedRedirectOrigin()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L83",
+      "id": "auth_auth_controller_getrequestedredirectorigin",
+      "community": 5,
+      "norm_label": "getrequestedredirectorigin()"
     },
     {
       "label": "getCookie()",
       "file_type": "code",
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
-      "source_location": "L58",
+      "source_location": "L95",
       "id": "auth_auth_controller_getcookie",
-      "community": 7,
+      "community": 5,
       "norm_label": "getcookie()"
     },
     {
@@ -117,7 +126,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_model_ts",
-      "community": 7,
+      "community": 10,
       "norm_label": "auth.model.ts"
     },
     {
@@ -126,7 +135,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L3",
       "id": "auth_auth_model_userschema",
-      "community": 7,
+      "community": 10,
       "norm_label": "userschema"
     },
     {
@@ -135,7 +144,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L10",
       "id": "auth_auth_model_authproviderschema",
-      "community": 7,
+      "community": 10,
       "norm_label": "authproviderschema"
     },
     {
@@ -144,7 +153,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L19",
       "id": "auth_auth_model_usermodel",
-      "community": 7,
+      "community": 10,
       "norm_label": "usermodel"
     },
     {
@@ -153,7 +162,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L20",
       "id": "auth_auth_model_authprovider",
-      "community": 7,
+      "community": 10,
       "norm_label": "authprovider"
     },
     {
@@ -162,7 +171,7 @@
       "source_file": "apps/api/src/features/auth/auth.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_routes_ts",
-      "community": 7,
+      "community": 5,
       "norm_label": "auth.routes.ts"
     },
     {
@@ -171,7 +180,7 @@
       "source_file": "apps/api/src/features/auth/auth.routes.ts",
       "source_location": "L2",
       "id": "auth_auth_routes_authrouter",
-      "community": 7,
+      "community": 5,
       "norm_label": "authrouter"
     },
     {
@@ -180,7 +189,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_service_ts",
-      "community": 7,
+      "community": 10,
       "norm_label": "auth.service.ts"
     },
     {
@@ -189,7 +198,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L6",
       "id": "auth_auth_service_createoauthstate",
-      "community": 7,
+      "community": 10,
       "norm_label": "createoauthstate()"
     },
     {
@@ -198,7 +207,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L10",
       "id": "auth_auth_service_getgithubauthurl",
-      "community": 7,
+      "community": 10,
       "norm_label": "getgithubauthurl()"
     },
     {
@@ -207,7 +216,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L20",
       "id": "auth_auth_service_handlegithubcallback",
-      "community": 7,
+      "community": 10,
       "norm_label": "handlegithubcallback()"
     },
     {
@@ -216,7 +225,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L99",
       "id": "auth_auth_service_encrypttoken",
-      "community": 7,
+      "community": 10,
       "norm_label": "encrypttoken()"
     },
     {
@@ -225,44 +234,80 @@
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_error_group_ai_service_ts",
-      "community": 1,
+      "community": 3,
       "norm_label": "ai.service.ts"
+    },
+    {
+      "label": "AnalysisResult",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L4",
+      "id": "error_group_ai_service_analysisresult",
+      "community": 3,
+      "norm_label": "analysisresult"
     },
     {
       "label": "MODELS",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L4",
+      "source_location": "L12",
       "id": "error_group_ai_service_models",
-      "community": 1,
+      "community": 3,
       "norm_label": "models"
     },
     {
       "label": "parseModelResponse()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L30",
+      "source_location": "L40",
       "id": "error_group_ai_service_parsemodelresponse",
-      "community": 1,
+      "community": 3,
       "norm_label": "parsemodelresponse()"
     },
     {
-      "label": "isValidResponse()",
+      "label": "normalizeAnalysis()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L41",
-      "id": "error_group_ai_service_isvalidresponse",
-      "community": 1,
-      "norm_label": "isvalidresponse()"
+      "source_location": "L51",
+      "id": "error_group_ai_service_normalizeanalysis",
+      "community": 3,
+      "norm_label": "normalizeanalysis()"
+    },
+    {
+      "label": "readResponseBody()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L85",
+      "id": "error_group_ai_service_readresponsebody",
+      "community": 3,
+      "norm_label": "readresponsebody()"
+    },
+    {
+      "label": "buildRequestBody()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L93",
+      "id": "error_group_ai_service_buildrequestbody",
+      "community": 3,
+      "norm_label": "buildrequestbody()"
     },
     {
       "label": "analyzeError()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L46",
+      "source_location": "L118",
       "id": "error_group_ai_service_analyzeerror",
-      "community": 1,
+      "community": 3,
       "norm_label": "analyzeerror()"
+    },
+    {
+      "label": "buildFallback()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L219",
+      "id": "error_group_ai_service_buildfallback",
+      "community": 3,
+      "norm_label": "buildfallback()"
     },
     {
       "label": "error.controller.ts",
@@ -270,34 +315,34 @@
       "source_file": "apps/api/src/features/error-group/error.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_error_group_error_controller_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "error.controller.ts"
     },
     {
       "label": "getErrorGroupsHandler()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.controller.ts",
-      "source_location": "L5",
+      "source_location": "L7",
       "id": "error_group_error_controller_geterrorgroupshandler",
-      "community": 2,
+      "community": 4,
       "norm_label": "geterrorgroupshandler()"
     },
     {
       "label": "getErrorGroupHandler()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.controller.ts",
-      "source_location": "L24",
+      "source_location": "L26",
       "id": "error_group_error_controller_geterrorgrouphandler",
-      "community": 2,
+      "community": 4,
       "norm_label": "geterrorgrouphandler()"
     },
     {
       "label": "analyzeErrorHandler()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.controller.ts",
-      "source_location": "L51",
+      "source_location": "L53",
       "id": "error_group_error_controller_analyzeerrorhandler",
-      "community": 2,
+      "community": 4,
       "norm_label": "analyzeerrorhandler()"
     },
     {
@@ -306,7 +351,7 @@
       "source_file": "apps/api/src/features/error-group/error.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_error_group_error_model_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "error.model.ts"
     },
     {
@@ -315,7 +360,7 @@
       "source_file": "apps/api/src/features/error-group/error.model.ts",
       "source_location": "L3",
       "id": "error_group_error_model_errorgroupschema",
-      "community": 2,
+      "community": 4,
       "norm_label": "errorgroupschema"
     },
     {
@@ -324,7 +369,7 @@
       "source_file": "apps/api/src/features/error-group/error.model.ts",
       "source_location": "L33",
       "id": "error_group_error_model_errormodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "errormodel"
     },
     {
@@ -333,7 +378,7 @@
       "source_file": "apps/api/src/features/error-group/error.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_error_group_error_routes_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "error.routes.ts"
     },
     {
@@ -342,7 +387,7 @@
       "source_file": "apps/api/src/features/error-group/error.routes.ts",
       "source_location": "L6",
       "id": "error_group_error_routes_errorrouter",
-      "community": 2,
+      "community": 4,
       "norm_label": "errorrouter"
     },
     {
@@ -351,7 +396,7 @@
       "source_file": "apps/api/src/features/error-group/error.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_error_group_error_service_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "error.service.ts"
     },
     {
@@ -360,7 +405,7 @@
       "source_file": "apps/api/src/features/error-group/error.service.ts",
       "source_location": "L5",
       "id": "error_group_error_service_toobjectid",
-      "community": 2,
+      "community": 4,
       "norm_label": "toobjectid()"
     },
     {
@@ -369,7 +414,7 @@
       "source_file": "apps/api/src/features/error-group/error.service.ts",
       "source_location": "L13",
       "id": "error_group_error_service_geterrorgroups",
-      "community": 2,
+      "community": 4,
       "norm_label": "geterrorgroups()"
     },
     {
@@ -378,7 +423,7 @@
       "source_file": "apps/api/src/features/error-group/error.service.ts",
       "source_location": "L35",
       "id": "error_group_error_service_geterrorgroup",
-      "community": 2,
+      "community": 4,
       "norm_label": "geterrorgroup()"
     },
     {
@@ -387,7 +432,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_controller_ts",
-      "community": 1,
+      "community": 8,
       "norm_label": "logs.controller.ts"
     },
     {
@@ -396,7 +441,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L6",
       "id": "logs_logs_controller_processloghandler",
-      "community": 1,
+      "community": 8,
       "norm_label": "processloghandler()"
     },
     {
@@ -405,7 +450,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L34",
       "id": "logs_logs_controller_getlogshandler",
-      "community": 1,
+      "community": 8,
       "norm_label": "getlogshandler()"
     },
     {
@@ -414,7 +459,7 @@
       "source_file": "apps/api/src/features/logs/logs.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_model_ts",
-      "community": 1,
+      "community": 4,
       "norm_label": "logs.model.ts"
     },
     {
@@ -423,7 +468,7 @@
       "source_file": "apps/api/src/features/logs/logs.model.ts",
       "source_location": "L3",
       "id": "logs_logs_model_logschema",
-      "community": 1,
+      "community": 4,
       "norm_label": "logschema"
     },
     {
@@ -432,7 +477,7 @@
       "source_file": "apps/api/src/features/logs/logs.model.ts",
       "source_location": "L12",
       "id": "logs_logs_model_logmodel",
-      "community": 1,
+      "community": 4,
       "norm_label": "logmodel"
     },
     {
@@ -441,7 +486,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_routes_ts",
-      "community": 1,
+      "community": 8,
       "norm_label": "logs.routes.ts"
     },
     {
@@ -450,7 +495,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L6",
       "id": "logs_logs_routes_logsrouter",
-      "community": 1,
+      "community": 8,
       "norm_label": "logsrouter"
     },
     {
@@ -459,7 +504,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L8",
       "id": "logs_logs_routes_logratelimiter",
-      "community": 1,
+      "community": 8,
       "norm_label": "logratelimiter"
     },
     {
@@ -468,7 +513,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_service_ts",
-      "community": 1,
+      "community": 4,
       "norm_label": "logs.service.ts"
     },
     {
@@ -477,7 +522,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L8",
       "id": "logs_logs_service_processlog",
-      "community": 1,
+      "community": 4,
       "norm_label": "processlog()"
     },
     {
@@ -486,7 +531,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L128",
       "id": "logs_logs_service_parsetimestamp",
-      "community": 1,
+      "community": 4,
       "norm_label": "parsetimestamp()"
     },
     {
@@ -495,7 +540,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L138",
       "id": "logs_logs_service_runbackgroundanalysis",
-      "community": 1,
+      "community": 4,
       "norm_label": "runbackgroundanalysis()"
     },
     {
@@ -504,7 +549,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L164",
       "id": "logs_logs_service_getlogsbyerrorgroup",
-      "community": 1,
+      "community": 8,
       "norm_label": "getlogsbyerrorgroup()"
     },
     {
@@ -513,7 +558,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_controller_ts",
-      "community": 2,
+      "community": 6,
       "norm_label": "project.controller.ts"
     },
     {
@@ -522,7 +567,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L4",
       "id": "project_project_controller_createprojecthandler",
-      "community": 2,
+      "community": 6,
       "norm_label": "createprojecthandler()"
     },
     {
@@ -531,7 +576,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L39",
       "id": "project_project_controller_getprojectshandler",
-      "community": 2,
+      "community": 6,
       "norm_label": "getprojectshandler()"
     },
     {
@@ -540,7 +585,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L53",
       "id": "project_project_controller_isvalidprojectname",
-      "community": 2,
+      "community": 6,
       "norm_label": "isvalidprojectname()"
     },
     {
@@ -549,7 +594,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L57",
       "id": "project_project_controller_isvalidurl",
-      "community": 2,
+      "community": 6,
       "norm_label": "isvalidurl()"
     },
     {
@@ -558,7 +603,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L70",
       "id": "project_project_controller_normalizepositiveint",
-      "community": 2,
+      "community": 6,
       "norm_label": "normalizepositiveint()"
     },
     {
@@ -567,7 +612,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L85",
       "id": "project_project_controller_getprojectbyidhandler",
-      "community": 2,
+      "community": 6,
       "norm_label": "getprojectbyidhandler()"
     },
     {
@@ -576,7 +621,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L105",
       "id": "project_project_controller_deleteprojectbyidhandler",
-      "community": 2,
+      "community": 6,
       "norm_label": "deleteprojectbyidhandler()"
     },
     {
@@ -585,7 +630,7 @@
       "source_file": "apps/api/src/features/project/project.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_model_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "project.model.ts"
     },
     {
@@ -594,7 +639,7 @@
       "source_file": "apps/api/src/features/project/project.model.ts",
       "source_location": "L3",
       "id": "project_project_model_projectschema",
-      "community": 2,
+      "community": 4,
       "norm_label": "projectschema"
     },
     {
@@ -603,7 +648,7 @@
       "source_file": "apps/api/src/features/project/project.model.ts",
       "source_location": "L10",
       "id": "project_project_model_projectmodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "projectmodel"
     },
     {
@@ -612,7 +657,7 @@
       "source_file": "apps/api/src/features/project/project.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_routes_ts",
-      "community": 2,
+      "community": 6,
       "norm_label": "project.routes.ts"
     },
     {
@@ -621,7 +666,7 @@
       "source_file": "apps/api/src/features/project/project.routes.ts",
       "source_location": "L5",
       "id": "project_project_routes_projectrouter",
-      "community": 2,
+      "community": 6,
       "norm_label": "projectrouter"
     },
     {
@@ -630,7 +675,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_service_ts",
-      "community": 2,
+      "community": 6,
       "norm_label": "project.service.ts"
     },
     {
@@ -639,7 +684,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L7",
       "id": "project_project_service_generateprojectkey",
-      "community": 2,
+      "community": 6,
       "norm_label": "generateprojectkey()"
     },
     {
@@ -648,7 +693,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L11",
       "id": "project_project_service_toobjectid",
-      "community": 2,
+      "community": 6,
       "norm_label": "toobjectid()"
     },
     {
@@ -657,7 +702,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L20",
       "id": "project_project_service_createproject",
-      "community": 2,
+      "community": 6,
       "norm_label": "createproject()"
     },
     {
@@ -666,7 +711,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L33",
       "id": "project_project_service_getprojects",
-      "community": 2,
+      "community": 6,
       "norm_label": "getprojects()"
     },
     {
@@ -675,7 +720,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L61",
       "id": "project_project_service_getprojectbyid",
-      "community": 2,
+      "community": 6,
       "norm_label": "getprojectbyid()"
     },
     {
@@ -684,8 +729,71 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L74",
       "id": "project_project_service_deleteprojectbyid",
-      "community": 2,
+      "community": 6,
       "norm_label": "deleteprojectbyid()"
+    },
+    {
+      "label": "cors.ts",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L1",
+      "id": "apps_api_src_lib_cors_ts",
+      "community": 5,
+      "norm_label": "cors.ts"
+    },
+    {
+      "label": "splitOrigins()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L3",
+      "id": "lib_cors_splitorigins",
+      "community": 5,
+      "norm_label": "splitorigins()"
+    },
+    {
+      "label": "isLocalhostOrigin()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L14",
+      "id": "lib_cors_islocalhostorigin",
+      "community": 5,
+      "norm_label": "islocalhostorigin()"
+    },
+    {
+      "label": "configuredOrigins()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L23",
+      "id": "lib_cors_configuredorigins",
+      "community": 5,
+      "norm_label": "configuredorigins()"
+    },
+    {
+      "label": "isAllowedOrigin()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L32",
+      "id": "lib_cors_isallowedorigin",
+      "community": 5,
+      "norm_label": "isallowedorigin()"
+    },
+    {
+      "label": "getPrimaryFrontendOrigin()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L41",
+      "id": "lib_cors_getprimaryfrontendorigin",
+      "community": 5,
+      "norm_label": "getprimaryfrontendorigin()"
+    },
+    {
+      "label": "createCorsOptions()",
+      "file_type": "code",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L55",
+      "id": "lib_cors_createcorsoptions",
+      "community": 5,
+      "norm_label": "createcorsoptions()"
     },
     {
       "label": "ioredis.ts",
@@ -693,7 +801,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L1",
       "id": "apps_api_src_lib_ioredis_ts",
-      "community": 1,
+      "community": 3,
       "norm_label": "ioredis.ts"
     },
     {
@@ -702,7 +810,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L8",
       "id": "lib_ioredis_rawredisurl",
-      "community": 1,
+      "community": 3,
       "norm_label": "rawredisurl"
     },
     {
@@ -711,7 +819,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L10",
       "id": "lib_ioredis_parseredisurl",
-      "community": 1,
+      "community": 3,
       "norm_label": "parseredisurl()"
     },
     {
@@ -720,7 +828,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L35",
       "id": "lib_ioredis_redisurl",
-      "community": 1,
+      "community": 3,
       "norm_label": "redisurl"
     },
     {
@@ -729,7 +837,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L37",
       "id": "lib_ioredis_maskredisurl",
-      "community": 1,
+      "community": 3,
       "norm_label": "maskredisurl()"
     },
     {
@@ -738,7 +846,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L42",
       "id": "lib_ioredis_baseredisoptions",
-      "community": 1,
+      "community": 3,
       "norm_label": "baseredisoptions()"
     },
     {
@@ -747,7 +855,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L65",
       "id": "lib_ioredis_createredisconnection",
-      "community": 1,
+      "community": 3,
       "norm_label": "createredisconnection()"
     },
     {
@@ -756,7 +864,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L92",
       "id": "lib_ioredis_redisconnection",
-      "community": 1,
+      "community": 3,
       "norm_label": "redisconnection"
     },
     {
@@ -765,7 +873,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L97",
       "id": "lib_ioredis_ratelimitredisconnection",
-      "community": 1,
+      "community": 3,
       "norm_label": "ratelimitredisconnection"
     },
     {
@@ -774,7 +882,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L102",
       "id": "lib_ioredis_bullqueueredisconnection",
-      "community": 1,
+      "community": 8,
       "norm_label": "bullqueueredisconnection"
     },
     {
@@ -783,7 +891,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L106",
       "id": "lib_ioredis_bullworkerredisconnection",
-      "community": 1,
+      "community": 3,
       "norm_label": "bullworkerredisconnection"
     },
     {
@@ -792,7 +900,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L110",
       "id": "lib_ioredis_isredisready",
-      "community": 1,
+      "community": 3,
       "norm_label": "isredisready()"
     },
     {
@@ -801,7 +909,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L112",
       "id": "lib_ioredis_redisget",
-      "community": 1,
+      "community": 3,
       "norm_label": "redisget()"
     },
     {
@@ -810,7 +918,7 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L120",
       "id": "lib_ioredis_redissetex",
-      "community": 1,
+      "community": 3,
       "norm_label": "redissetex()"
     },
     {
@@ -819,7 +927,7 @@
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L1",
       "id": "apps_api_src_lib_queue_ts",
-      "community": 1,
+      "community": 8,
       "norm_label": "queue.ts"
     },
     {
@@ -828,7 +936,7 @@
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L21",
       "id": "lib_queue_addlogjob",
-      "community": 1,
+      "community": 8,
       "norm_label": "addlogjob()"
     },
     {
@@ -844,7 +952,7 @@
       "label": "initializeSocket()",
       "file_type": "code",
       "source_file": "apps/api/src/lib/socket.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "id": "lib_socket_initializesocket",
       "community": 5,
       "norm_label": "initializesocket()"
@@ -853,7 +961,7 @@
       "label": "getSocketIO()",
       "file_type": "code",
       "source_file": "apps/api/src/lib/socket.ts",
-      "source_location": "L31",
+      "source_location": "L29",
       "id": "lib_socket_getsocketio",
       "community": 5,
       "norm_label": "getsocketio()"
@@ -862,9 +970,9 @@
       "label": "emitAnalysisUpdate()",
       "file_type": "code",
       "source_file": "apps/api/src/lib/socket.ts",
-      "source_location": "L38",
+      "source_location": "L36",
       "id": "lib_socket_emitanalysisupdate",
-      "community": 1,
+      "community": 4,
       "norm_label": "emitanalysisupdate()"
     },
     {
@@ -873,7 +981,7 @@
       "source_file": "apps/api/src/middleware/protect.ts",
       "source_location": "L1",
       "id": "apps_api_src_middleware_protect_ts",
-      "community": 2,
+      "community": 6,
       "norm_label": "protect.ts"
     },
     {
@@ -882,7 +990,7 @@
       "source_file": "apps/api/src/middleware/protect.ts",
       "source_location": "L4",
       "id": "middleware_protect_isauthenticated",
-      "community": 2,
+      "community": 6,
       "norm_label": "isauthenticated()"
     },
     {
@@ -891,7 +999,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L1",
       "id": "apps_api_src_middleware_ratelimit_ts",
-      "community": 1,
+      "community": 8,
       "norm_label": "ratelimit.ts"
     },
     {
@@ -900,7 +1008,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L3",
       "id": "middleware_ratelimit_ratelimitentry",
-      "community": 1,
+      "community": 8,
       "norm_label": "ratelimitentry"
     },
     {
@@ -909,7 +1017,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L8",
       "id": "middleware_ratelimit_ratelimitoptions",
-      "community": 1,
+      "community": 8,
       "norm_label": "ratelimitoptions"
     },
     {
@@ -918,7 +1026,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L14",
       "id": "middleware_ratelimit_buckets",
-      "community": 1,
+      "community": 8,
       "norm_label": "buckets"
     },
     {
@@ -927,7 +1035,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L16",
       "id": "middleware_ratelimit_createratelimiter",
-      "community": 1,
+      "community": 8,
       "norm_label": "createratelimiter()"
     },
     {
@@ -936,7 +1044,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L46",
       "id": "middleware_ratelimit_now",
-      "community": 1,
+      "community": 8,
       "norm_label": "now"
     },
     {
@@ -945,7 +1053,7 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L1",
       "id": "apps_api_src_middleware_ratelimiter_ts",
-      "community": 1,
+      "community": 3,
       "norm_label": "ratelimiter.ts"
     },
     {
@@ -954,7 +1062,7 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L5",
       "id": "middleware_ratelimiter_createredisstore",
-      "community": 1,
+      "community": 3,
       "norm_label": "createredisstore()"
     },
     {
@@ -963,7 +1071,7 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L15",
       "id": "middleware_ratelimiter_globalratelimiter",
-      "community": 1,
+      "community": 3,
       "norm_label": "globalratelimiter"
     },
     {
@@ -972,7 +1080,7 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L28",
       "id": "middleware_ratelimiter_aianalysisratelimiter",
-      "community": 1,
+      "community": 3,
       "norm_label": "aianalysisratelimiter"
     },
     {
@@ -981,7 +1089,7 @@
       "source_file": "apps/api/src/workers/log.worker.ts",
       "source_location": "L1",
       "id": "apps_api_src_workers_log_worker_ts",
-      "community": 1,
+      "community": 3,
       "norm_label": "log.worker.ts"
     },
     {
@@ -990,7 +1098,7 @@
       "source_file": "apps/web/eslint.config.mjs",
       "source_location": "L1",
       "id": "apps_web_eslint_config_mjs",
-      "community": 12,
+      "community": 15,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -999,7 +1107,7 @@
       "source_file": "apps/web/eslint.config.mjs",
       "source_location": "L5",
       "id": "web_eslint_config_eslintconfig",
-      "community": 12,
+      "community": 15,
       "norm_label": "eslintconfig"
     },
     {
@@ -1008,7 +1116,7 @@
       "source_file": "apps/web/next-env.d.ts",
       "source_location": "L1",
       "id": "apps_web_next_env_d_ts",
-      "community": 20,
+      "community": 23,
       "norm_label": "next-env.d.ts"
     },
     {
@@ -1017,7 +1125,7 @@
       "source_file": "apps/web/next.config.ts",
       "source_location": "L1",
       "id": "apps_web_next_config_ts",
-      "community": 13,
+      "community": 16,
       "norm_label": "next.config.ts"
     },
     {
@@ -1026,7 +1134,7 @@
       "source_file": "apps/web/next.config.ts",
       "source_location": "L4",
       "id": "web_next_config_nextconfig",
-      "community": 13,
+      "community": 16,
       "norm_label": "nextconfig"
     },
     {
@@ -1035,7 +1143,7 @@
       "source_file": "apps/web/postcss.config.mjs",
       "source_location": "L1",
       "id": "apps_web_postcss_config_mjs",
-      "community": 8,
+      "community": 0,
       "norm_label": "postcss.config.mjs"
     },
     {
@@ -1044,7 +1152,7 @@
       "source_file": "apps/web/postcss.config.mjs",
       "source_location": "L1",
       "id": "web_postcss_config_config",
-      "community": 8,
+      "community": 0,
       "norm_label": "config"
     },
     {
@@ -1053,7 +1161,7 @@
       "source_file": "apps/web/app/error.tsx",
       "source_location": "L1",
       "id": "apps_web_app_error_tsx",
-      "community": 14,
+      "community": 17,
       "norm_label": "error.tsx"
     },
     {
@@ -1062,7 +1170,7 @@
       "source_file": "apps/web/app/error.tsx",
       "source_location": "L6",
       "id": "app_error_globalerror",
-      "community": 14,
+      "community": 17,
       "norm_label": "globalerror()"
     },
     {
@@ -1071,7 +1179,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L1",
       "id": "apps_web_app_layout_tsx",
-      "community": 10,
+      "community": 13,
       "norm_label": "layout.tsx"
     },
     {
@@ -1080,7 +1188,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L4",
       "id": "app_layout_metadata",
-      "community": 10,
+      "community": 13,
       "norm_label": "metadata"
     },
     {
@@ -1089,7 +1197,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L9",
       "id": "app_layout_rootlayout",
-      "community": 10,
+      "community": 13,
       "norm_label": "rootlayout()"
     },
     {
@@ -1098,7 +1206,7 @@
       "source_file": "apps/web/app/not-found.tsx",
       "source_location": "L1",
       "id": "apps_web_app_not_found_tsx",
-      "community": 15,
+      "community": 18,
       "norm_label": "not-found.tsx"
     },
     {
@@ -1107,7 +1215,7 @@
       "source_file": "apps/web/app/not-found.tsx",
       "source_location": "L3",
       "id": "app_not_found_notfound",
-      "community": 15,
+      "community": 18,
       "norm_label": "notfound()"
     },
     {
@@ -1557,7 +1665,7 @@
       "source_file": "apps/web/lib/api.ts",
       "source_location": "L102",
       "id": "lib_api_createproject",
-      "community": 2,
+      "community": 6,
       "norm_label": "createproject()"
     },
     {
@@ -1656,7 +1764,7 @@
       "source_file": "apps/web/lib/auth.ts",
       "source_location": "L26",
       "id": "lib_auth_isauthenticated",
-      "community": 2,
+      "community": 6,
       "norm_label": "isauthenticated()"
     },
     {
@@ -1683,8 +1791,44 @@
       "source_file": "apps/web/lib/config.ts",
       "source_location": "L1",
       "id": "apps_web_lib_config_ts",
-      "community": 8,
+      "community": 0,
       "norm_label": "config.ts"
+    },
+    {
+      "label": "trimTrailingSlashes()",
+      "file_type": "code",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L1",
+      "id": "lib_config_trimtrailingslashes",
+      "community": 0,
+      "norm_label": "trimtrailingslashes()"
+    },
+    {
+      "label": "normalizeApiUrl()",
+      "file_type": "code",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L3",
+      "id": "lib_config_normalizeapiurl",
+      "community": 0,
+      "norm_label": "normalizeapiurl()"
+    },
+    {
+      "label": "API_BASE_URL",
+      "file_type": "code",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L13",
+      "id": "lib_config_api_base_url",
+      "community": 0,
+      "norm_label": "api_base_url"
+    },
+    {
+      "label": "getGithubAuthUrl()",
+      "file_type": "code",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L22",
+      "id": "lib_config_getgithubauthurl",
+      "community": 0,
+      "norm_label": "getgithubauthurl()"
     },
     {
       "label": "base.js",
@@ -1692,7 +1836,7 @@
       "source_file": "packages/eslint-config/base.js",
       "source_location": "L1",
       "id": "packages_eslint_config_base_js",
-      "community": 8,
+      "community": 11,
       "norm_label": "base.js"
     },
     {
@@ -1701,7 +1845,7 @@
       "source_file": "packages/eslint-config/base.js",
       "source_location": "L12",
       "id": "eslint_config_base_config",
-      "community": 8,
+      "community": 11,
       "norm_label": "config"
     },
     {
@@ -1710,7 +1854,7 @@
       "source_file": "packages/eslint-config/next.js",
       "source_location": "L1",
       "id": "packages_eslint_config_next_js",
-      "community": 8,
+      "community": 11,
       "norm_label": "next.js"
     },
     {
@@ -1719,7 +1863,7 @@
       "source_file": "packages/eslint-config/next.js",
       "source_location": "L16",
       "id": "eslint_config_next_nextjsconfig",
-      "community": 8,
+      "community": 11,
       "norm_label": "nextjsconfig"
     },
     {
@@ -1728,7 +1872,7 @@
       "source_file": "packages/eslint-config/react-internal.js",
       "source_location": "L1",
       "id": "packages_eslint_config_react_internal_js",
-      "community": 8,
+      "community": 11,
       "norm_label": "react-internal.js"
     },
     {
@@ -1737,7 +1881,7 @@
       "source_file": "packages/eslint-config/react-internal.js",
       "source_location": "L13",
       "id": "eslint_config_react_internal_config",
-      "community": 8,
+      "community": 11,
       "norm_label": "config"
     },
     {
@@ -1746,7 +1890,7 @@
       "source_file": "packages/ui/eslint.config.mjs",
       "source_location": "L1",
       "id": "packages_ui_eslint_config_mjs",
-      "community": 21,
+      "community": 24,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -1755,7 +1899,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_button_tsx",
-      "community": 11,
+      "community": 14,
       "norm_label": "button.tsx"
     },
     {
@@ -1764,7 +1908,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L5",
       "id": "src_button_buttonprops",
-      "community": 11,
+      "community": 14,
       "norm_label": "buttonprops"
     },
     {
@@ -1773,7 +1917,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L11",
       "id": "src_button_button",
-      "community": 11,
+      "community": 14,
       "norm_label": "button()"
     },
     {
@@ -1782,7 +1926,7 @@
       "source_file": "packages/ui/src/card.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_card_tsx",
-      "community": 16,
+      "community": 19,
       "norm_label": "card.tsx"
     },
     {
@@ -1791,7 +1935,7 @@
       "source_file": "packages/ui/src/card.tsx",
       "source_location": "L3",
       "id": "src_card_card",
-      "community": 16,
+      "community": 19,
       "norm_label": "card()"
     },
     {
@@ -1800,7 +1944,7 @@
       "source_file": "packages/ui/src/code.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_code_tsx",
-      "community": 17,
+      "community": 20,
       "norm_label": "code.tsx"
     },
     {
@@ -1809,7 +1953,7 @@
       "source_file": "packages/ui/src/code.tsx",
       "source_location": "L3",
       "id": "src_code_code",
-      "community": 17,
+      "community": 20,
       "norm_label": "code()"
     },
     {
@@ -1818,7 +1962,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L1",
       "id": "sdk_index_ts",
-      "community": 5,
+      "community": 9,
       "norm_label": "index.ts"
     },
     {
@@ -1827,7 +1971,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L1",
       "id": "sdk_index_loggerconfig",
-      "community": 5,
+      "community": 9,
       "norm_label": "loggerconfig"
     },
     {
@@ -1836,7 +1980,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L8",
       "id": "sdk_index_errorpayload",
-      "community": 5,
+      "community": 9,
       "norm_label": "errorpayload"
     },
     {
@@ -1845,7 +1989,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L16",
       "id": "sdk_index_stackpiloterrorinput",
-      "community": 5,
+      "community": 9,
       "norm_label": "stackpiloterrorinput"
     },
     {
@@ -1854,7 +1998,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L25",
       "id": "sdk_index_getroute",
-      "community": 5,
+      "community": 9,
       "norm_label": "getroute()"
     },
     {
@@ -1863,7 +2007,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L33",
       "id": "sdk_index_normalizeendpoint",
-      "community": 5,
+      "community": 9,
       "norm_label": "normalizeendpoint()"
     },
     {
@@ -1872,7 +2016,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L35",
       "id": "sdk_index_truncate",
-      "community": 5,
+      "community": 9,
       "norm_label": "truncate()"
     },
     {
@@ -1881,7 +2025,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L43",
       "id": "sdk_index_toerrordetails",
-      "community": 5,
+      "community": 9,
       "norm_label": "toerrordetails()"
     },
     {
@@ -1890,7 +2034,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L73",
       "id": "sdk_index_warn",
-      "community": 5,
+      "community": 9,
       "norm_label": "warn()"
     },
     {
@@ -1899,7 +2043,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L79",
       "id": "sdk_index_isconfigured",
-      "community": 5,
+      "community": 9,
       "norm_label": "isconfigured()"
     },
     {
@@ -1908,7 +2052,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L97",
       "id": "sdk_index_sendlog",
-      "community": 5,
+      "community": 9,
       "norm_label": "sendlog()"
     },
     {
@@ -1917,7 +2061,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L117",
       "id": "sdk_index_logerror",
-      "community": 5,
+      "community": 9,
       "norm_label": "logerror()"
     },
     {
@@ -1926,7 +2070,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L135",
       "id": "sdk_index_initlogger",
-      "community": 5,
+      "community": 9,
       "norm_label": "initlogger()"
     },
     {
@@ -1935,7 +2079,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L181",
       "id": "sdk_index_resetlogger",
-      "community": 5,
+      "community": 9,
       "norm_label": "resetlogger()"
     },
     {
@@ -1944,7 +2088,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "readme_md",
-      "community": 3,
+      "community": 1,
       "norm_label": "readme.md"
     },
     {
@@ -1953,7 +2097,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "ai_copilot_readme_stackpilot",
-      "community": 3,
+      "community": 1,
       "norm_label": "stackpilot"
     },
     {
@@ -1962,7 +2106,7 @@
       "source_file": "README.md",
       "source_location": "L7",
       "id": "ai_copilot_readme_live_services",
-      "community": 3,
+      "community": 1,
       "norm_label": "live services"
     },
     {
@@ -1971,7 +2115,7 @@
       "source_file": "README.md",
       "source_location": "L9",
       "id": "ai_copilot_readme_codeblock_1",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:txt (api: https://stackpilot-oiys.onrender.com)"
     },
     {
@@ -1980,7 +2124,7 @@
       "source_file": "README.md",
       "source_location": "L15",
       "id": "ai_copilot_readme_project_structure",
-      "community": 3,
+      "community": 1,
       "norm_label": "project structure"
     },
     {
@@ -1989,7 +2133,7 @@
       "source_file": "README.md",
       "source_location": "L17",
       "id": "ai_copilot_readme_codeblock_2",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:text (apps/)"
     },
     {
@@ -1998,7 +2142,7 @@
       "source_file": "README.md",
       "source_location": "L30",
       "id": "ai_copilot_readme_stack",
-      "community": 3,
+      "community": 1,
       "norm_label": "stack"
     },
     {
@@ -2007,7 +2151,7 @@
       "source_file": "README.md",
       "source_location": "L42",
       "id": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "community": 3,
+      "community": 1,
       "norm_label": "use stackpilot in your app"
     },
     {
@@ -2016,7 +2160,7 @@
       "source_file": "README.md",
       "source_location": "L46",
       "id": "ai_copilot_readme_codeblock_3",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:sh (npm install stackpilot-sdk-satej)"
     },
     {
@@ -2025,7 +2169,7 @@
       "source_file": "README.md",
       "source_location": "L52",
       "id": "ai_copilot_readme_codeblock_4",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:sh (pnpm add stackpilot-sdk-satej)"
     },
     {
@@ -2034,7 +2178,7 @@
       "source_file": "README.md",
       "source_location": "L58",
       "id": "ai_copilot_readme_codeblock_5",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:ts (import { initlogger } from \"stackpilot-sdk-satej\";)"
     },
     {
@@ -2043,7 +2187,7 @@
       "source_file": "README.md",
       "source_location": "L69",
       "id": "ai_copilot_readme_codeblock_6",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:ts (import { logerror } from \"stackpilot-sdk-satej\";)"
     },
     {
@@ -2052,7 +2196,7 @@
       "source_file": "README.md",
       "source_location": "L79",
       "id": "ai_copilot_readme_local_development",
-      "community": 3,
+      "community": 1,
       "norm_label": "local development"
     },
     {
@@ -2061,7 +2205,7 @@
       "source_file": "README.md",
       "source_location": "L92",
       "id": "ai_copilot_readme_codeblock_7",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:sh (pnpm install)"
     },
     {
@@ -2070,7 +2214,7 @@
       "source_file": "README.md",
       "source_location": "L98",
       "id": "ai_copilot_readme_codeblock_8",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:sh (pnpm dev)"
     },
     {
@@ -2079,7 +2223,7 @@
       "source_file": "README.md",
       "source_location": "L104",
       "id": "ai_copilot_readme_codeblock_9",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:sh (pnpm build)"
     },
     {
@@ -2088,17 +2232,17 @@
       "source_file": "README.md",
       "source_location": "L113",
       "id": "ai_copilot_readme_environment",
-      "community": 3,
+      "community": 1,
       "norm_label": "environment"
     },
     {
-      "label": "code:env (NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com/api)",
+      "label": "code:env (NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L117",
       "id": "ai_copilot_readme_codeblock_10",
-      "community": 3,
-      "norm_label": "code:env (next_public_api_url=https://stackpilot-oiys.onrender.com/api)"
+      "community": 1,
+      "norm_label": "code:env (next_public_api_url=https://stackpilot-oiys.onrender.com)"
     },
     {
       "label": "code:env (MONGO_URI=...)",
@@ -2106,7 +2250,7 @@
       "source_file": "README.md",
       "source_location": "L124",
       "id": "ai_copilot_readme_codeblock_11",
-      "community": 3,
+      "community": 1,
       "norm_label": "code:env (mongo_uri=...)"
     },
     {
@@ -2115,7 +2259,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L1",
       "id": "setup_readme_md",
-      "community": 4,
+      "community": 2,
       "norm_label": "setup.readme.md"
     },
     {
@@ -2124,7 +2268,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L1",
       "id": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "community": 4,
+      "community": 2,
       "norm_label": "stackpilot setup guide"
     },
     {
@@ -2133,7 +2277,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L5",
       "id": "ai_copilot_setup_readme_deployed_project",
-      "community": 4,
+      "community": 2,
       "norm_label": "deployed project"
     },
     {
@@ -2142,7 +2286,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L7",
       "id": "ai_copilot_setup_readme_codeblock_1",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:txt (api base url: https://stackpilot-oiys.onrender.com)"
     },
     {
@@ -2151,7 +2295,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L14",
       "id": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "community": 4,
+      "community": 2,
       "norm_label": "quick start for sdk users"
     },
     {
@@ -2160,7 +2304,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L20",
       "id": "ai_copilot_setup_readme_codeblock_2",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:sh (npm install stackpilot-sdk-satej)"
     },
     {
@@ -2169,7 +2313,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L26",
       "id": "ai_copilot_setup_readme_codeblock_3",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:sh (pnpm add stackpilot-sdk-satej)"
     },
     {
@@ -2178,7 +2322,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L32",
       "id": "ai_copilot_setup_readme_codeblock_4",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:ts (import { initlogger } from \"stackpilot-sdk-satej\";)"
     },
     {
@@ -2187,7 +2331,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L43",
       "id": "ai_copilot_setup_readme_codeblock_5",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:ts (throw new error(\"stackpilot test error\");)"
     },
     {
@@ -2196,7 +2340,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L49",
       "id": "ai_copilot_setup_readme_codeblock_6",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:ts (import { captureerror, logerror } from \"stackpilot-sdk-satej)"
     },
     {
@@ -2205,7 +2349,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L56",
       "id": "ai_copilot_setup_readme_next_js_example",
-      "community": 4,
+      "community": 2,
       "norm_label": "next.js example"
     },
     {
@@ -2214,7 +2358,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L60",
       "id": "ai_copilot_setup_readme_codeblock_7",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:env (next_public_stackpilot_project_key=your_project_key)"
     },
     {
@@ -2223,7 +2367,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L67",
       "id": "ai_copilot_setup_readme_codeblock_8",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:tsx (\"use client\";)"
     },
     {
@@ -2232,7 +2376,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L87",
       "id": "ai_copilot_setup_readme_what_the_sdk_captures",
-      "community": 4,
+      "community": 2,
       "norm_label": "what the sdk captures"
     },
     {
@@ -2241,7 +2385,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L95",
       "id": "ai_copilot_setup_readme_codeblock_9",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:json ({)"
     },
     {
@@ -2250,7 +2394,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L105",
       "id": "ai_copilot_setup_readme_local_development",
-      "community": 4,
+      "community": 2,
       "norm_label": "local development"
     },
     {
@@ -2259,7 +2403,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L118",
       "id": "ai_copilot_setup_readme_codeblock_10",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:sh (pnpm install)"
     },
     {
@@ -2268,7 +2412,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L124",
       "id": "ai_copilot_setup_readme_codeblock_11",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:env (port=5000)"
     },
     {
@@ -2277,7 +2421,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L138",
       "id": "ai_copilot_setup_readme_codeblock_12",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:env (next_public_api_url=http://localhost:5000/api/v1)"
     },
     {
@@ -2286,7 +2430,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L145",
       "id": "ai_copilot_setup_readme_codeblock_13",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:sh (pnpm dev)"
     },
     {
@@ -2295,7 +2439,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L151",
       "id": "ai_copilot_setup_readme_codeblock_14",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:sh (pnpm --filter api dev)"
     },
     {
@@ -2304,88 +2448,106 @@
       "source_file": "setup.readme.md",
       "source_location": "L156",
       "id": "ai_copilot_setup_readme_production_environment",
-      "community": 4,
+      "community": 2,
       "norm_label": "production environment"
     },
     {
-      "label": "code:env (NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com/api)",
+      "label": "code:env (NEXT_PUBLIC_API_URL=https://stackpilot-oiys.onrender.com)",
       "file_type": "document",
       "source_file": "setup.readme.md",
       "source_location": "L160",
       "id": "ai_copilot_setup_readme_codeblock_15",
-      "community": 4,
-      "norm_label": "code:env (next_public_api_url=https://stackpilot-oiys.onrender.com/api)"
+      "community": 2,
+      "norm_label": "code:env (next_public_api_url=https://stackpilot-oiys.onrender.com)"
     },
     {
       "label": "code:env (MONGO_URI=...)",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L167",
+      "source_location": "L169",
       "id": "ai_copilot_setup_readme_codeblock_16",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:env (mongo_uri=...)"
+    },
+    {
+      "label": "code:env (CORS_ORIGIN=https://your-production-web.com,https://your-pre)",
+      "file_type": "document",
+      "source_file": "setup.readme.md",
+      "source_location": "L182",
+      "id": "ai_copilot_setup_readme_codeblock_17",
+      "community": 2,
+      "norm_label": "code:env (cors_origin=https://your-production-web.com,https://your-pre)"
+    },
+    {
+      "label": "code:env (CORS_ORIGIN=*)",
+      "file_type": "document",
+      "source_file": "setup.readme.md",
+      "source_location": "L188",
+      "id": "ai_copilot_setup_readme_codeblock_18",
+      "community": 2,
+      "norm_label": "code:env (cors_origin=*)"
     },
     {
       "label": "code:txt (https://stackpilot-oiys.onrender.com/api/v1/auth/github/call)",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L180",
-      "id": "ai_copilot_setup_readme_codeblock_17",
-      "community": 4,
+      "source_location": "L194",
+      "id": "ai_copilot_setup_readme_codeblock_19",
+      "community": 2,
       "norm_label": "code:txt (https://stackpilot-oiys.onrender.com/api/v1/auth/github/call)"
     },
     {
       "label": "Build And Publish SDK",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L184",
+      "source_location": "L198",
       "id": "ai_copilot_setup_readme_build_and_publish_sdk",
-      "community": 4,
+      "community": 2,
       "norm_label": "build and publish sdk"
     },
     {
       "label": "code:txt (stackpilot-sdk-satej)",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L188",
-      "id": "ai_copilot_setup_readme_codeblock_18",
-      "community": 4,
+      "source_location": "L202",
+      "id": "ai_copilot_setup_readme_codeblock_20",
+      "community": 2,
       "norm_label": "code:txt (stackpilot-sdk-satej)"
     },
     {
       "label": "code:sh (pnpm --filter stackpilot-sdk-satej build)",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L194",
-      "id": "ai_copilot_setup_readme_codeblock_19",
-      "community": 4,
+      "source_location": "L208",
+      "id": "ai_copilot_setup_readme_codeblock_21",
+      "community": 2,
       "norm_label": "code:sh (pnpm --filter stackpilot-sdk-satej build)"
     },
     {
       "label": "code:sh (cd sdk)",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L200",
-      "id": "ai_copilot_setup_readme_codeblock_20",
-      "community": 4,
+      "source_location": "L214",
+      "id": "ai_copilot_setup_readme_codeblock_22",
+      "community": 2,
       "norm_label": "code:sh (cd sdk)"
     },
     {
       "label": "Verification Checklist",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L206",
+      "source_location": "L220",
       "id": "ai_copilot_setup_readme_verification_checklist",
-      "community": 4,
+      "community": 2,
       "norm_label": "verification checklist"
     },
     {
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "setup.readme.md",
-      "source_location": "L216",
+      "source_location": "L230",
       "id": "ai_copilot_setup_readme_troubleshooting",
-      "community": 4,
+      "community": 2,
       "norm_label": "troubleshooting"
     },
     {
@@ -2394,7 +2556,7 @@
       "source_file": "apps/web/AGENTS.md",
       "source_location": "L1",
       "id": "apps_web_agents_md",
-      "community": 18,
+      "community": 21,
       "norm_label": "agents.md"
     },
     {
@@ -2403,7 +2565,7 @@
       "source_file": "apps/web/AGENTS.md",
       "source_location": "L2",
       "id": "web_agents_this_is_not_the_next_js_you_know",
-      "community": 18,
+      "community": 21,
       "norm_label": "this is not the next.js you know"
     },
     {
@@ -2412,7 +2574,7 @@
       "source_file": "apps/web/CLAUDE.md",
       "source_location": "L1",
       "id": "apps_web_claude_md",
-      "community": 22,
+      "community": 25,
       "norm_label": "claude.md"
     },
     {
@@ -2421,7 +2583,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L1",
       "id": "apps_web_readme_md",
-      "community": 9,
+      "community": 12,
       "norm_label": "readme.md"
     },
     {
@@ -2430,7 +2592,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L3",
       "id": "web_readme_getting_started",
-      "community": 9,
+      "community": 12,
       "norm_label": "getting started"
     },
     {
@@ -2439,7 +2601,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L7",
       "id": "web_readme_codeblock_1",
-      "community": 9,
+      "community": 12,
       "norm_label": "code:bash (npm run dev)"
     },
     {
@@ -2448,7 +2610,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L23",
       "id": "web_readme_learn_more",
-      "community": 9,
+      "community": 12,
       "norm_label": "learn more"
     },
     {
@@ -2457,7 +2619,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L32",
       "id": "web_readme_deploy_on_vercel",
-      "community": 9,
+      "community": 12,
       "norm_label": "deploy on vercel"
     },
     {
@@ -2466,7 +2628,7 @@
       "source_file": "packages/eslint-config/README.md",
       "source_location": "L1",
       "id": "packages_eslint_config_readme_md",
-      "community": 19,
+      "community": 22,
       "norm_label": "readme.md"
     },
     {
@@ -2475,7 +2637,7 @@
       "source_file": "packages/eslint-config/README.md",
       "source_location": "L1",
       "id": "eslint_config_readme_turbo_eslint_config",
-      "community": 19,
+      "community": 22,
       "norm_label": "`@turbo/eslint-config`"
     },
     {
@@ -2484,7 +2646,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L1",
       "id": "sdk_readme_md",
-      "community": 6,
+      "community": 7,
       "norm_label": "readme.md"
     },
     {
@@ -2493,7 +2655,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L1",
       "id": "sdk_readme_stackpilot_sdk",
-      "community": 6,
+      "community": 7,
       "norm_label": "stackpilot sdk"
     },
     {
@@ -2502,7 +2664,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L5",
       "id": "sdk_readme_codeblock_1",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:txt (package: stackpilot-sdk-satej)"
     },
     {
@@ -2511,7 +2673,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L10",
       "id": "sdk_readme_install",
-      "community": 6,
+      "community": 7,
       "norm_label": "install"
     },
     {
@@ -2520,7 +2682,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L12",
       "id": "sdk_readme_codeblock_2",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:sh (npm install stackpilot-sdk-satej)"
     },
     {
@@ -2529,7 +2691,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L16",
       "id": "sdk_readme_codeblock_3",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:sh (pnpm add stackpilot-sdk-satej)"
     },
     {
@@ -2538,7 +2700,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L20",
       "id": "sdk_readme_setup",
-      "community": 6,
+      "community": 7,
       "norm_label": "setup"
     },
     {
@@ -2547,7 +2709,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L24",
       "id": "sdk_readme_codeblock_4",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (import { initlogger } from \"stackpilot-sdk-satej\";)"
     },
     {
@@ -2556,7 +2718,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L38",
       "id": "sdk_readme_manual_logging",
-      "community": 6,
+      "community": 7,
       "norm_label": "manual logging"
     },
     {
@@ -2565,7 +2727,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L40",
       "id": "sdk_readme_codeblock_5",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (import { captureerror, logerror } from \"stackpilot-sdk-satej)"
     },
     {
@@ -2574,7 +2736,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L52",
       "id": "sdk_readme_next_js_setup",
-      "community": 6,
+      "community": 7,
       "norm_label": "next.js setup"
     },
     {
@@ -2583,7 +2745,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L56",
       "id": "sdk_readme_codeblock_6",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:env (next_public_stackpilot_project_key=your_project_key)"
     },
     {
@@ -2592,7 +2754,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L63",
       "id": "sdk_readme_codeblock_7",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:tsx (\"use client\";)"
     },
     {
@@ -2601,7 +2763,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L83",
       "id": "sdk_readme_options",
-      "community": 6,
+      "community": 7,
       "norm_label": "options"
     },
     {
@@ -2610,7 +2772,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L85",
       "id": "sdk_readme_codeblock_8",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (type loggerconfig = {)"
     },
     {
@@ -2619,7 +2781,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L99",
       "id": "sdk_readme_cleanup",
-      "community": 6,
+      "community": 7,
       "norm_label": "cleanup"
     },
     {
@@ -2628,7 +2790,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L103",
       "id": "sdk_readme_codeblock_9",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (const cleanup = initlogger({)"
     },
     {
@@ -2637,7 +2799,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L114",
       "id": "sdk_readme_codeblock_10",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (import { resetlogger } from \"stackpilot-sdk-satej\";)"
     },
     {
@@ -2646,7 +2808,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L120",
       "id": "sdk_readme_test_it",
-      "community": 6,
+      "community": 7,
       "norm_label": "test it"
     },
     {
@@ -2655,7 +2817,7 @@
       "source_file": "sdk/README.md",
       "source_location": "L124",
       "id": "sdk_readme_codeblock_11",
-      "community": 6,
+      "community": 7,
       "norm_label": "code:ts (throw new error(\"stackpilot test error\");)"
     },
     {
@@ -2664,15 +2826,24 @@
       "source_file": "sdk/README.md",
       "source_location": "L130",
       "id": "sdk_readme_troubleshooting",
-      "community": 6,
+      "community": 7,
       "norm_label": "troubleshooting"
+    },
+    {
+      "label": "isValidResponse()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L41",
+      "community": 3,
+      "norm_label": "isvalidresponse()",
+      "id": "error_group_ai_service_isvalidresponse"
     },
     {
       "label": "logQueue",
       "file_type": "code",
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L4",
-      "community": 1,
+      "community": 8,
       "norm_label": "logqueue",
       "id": "lib_queue_logqueue"
     },
@@ -2681,7 +2852,7 @@
       "file_type": "code",
       "source_file": "apps/api/src/workers/log.worker.ts",
       "source_location": "L6",
-      "community": 1,
+      "community": 3,
       "norm_label": "logworker",
       "id": "workers_log_worker_logworker"
     },
@@ -2690,7 +2861,7 @@
       "file_type": "code",
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L5",
-      "community": 10,
+      "community": 13,
       "norm_label": "inter",
       "id": "app_layout_inter"
     },
@@ -2726,7 +2897,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L1",
-      "community": 3,
+      "community": 1,
       "norm_label": "ai copilot",
       "id": "ai_copilot_readme_ai_copilot"
     },
@@ -2735,7 +2906,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L36",
-      "community": 3,
+      "community": 1,
       "norm_label": "what is already in the repo",
       "id": "ai_copilot_readme_what_is_already_in_the_repo"
     },
@@ -2744,7 +2915,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L38",
-      "community": 3,
+      "community": 1,
       "norm_label": "`apps/web`",
       "id": "ai_copilot_readme_apps_web"
     },
@@ -2753,7 +2924,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L46",
-      "community": 3,
+      "community": 1,
       "norm_label": "`apps/api`",
       "id": "ai_copilot_readme_apps_api"
     },
@@ -2762,7 +2933,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L56",
-      "community": 3,
+      "community": 1,
       "norm_label": "existing backend models",
       "id": "ai_copilot_readme_existing_backend_models"
     },
@@ -2771,7 +2942,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L72",
-      "community": 3,
+      "community": 1,
       "norm_label": "getting started",
       "id": "ai_copilot_readme_getting_started"
     },
@@ -2780,7 +2951,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L74",
-      "community": 3,
+      "community": 1,
       "norm_label": "requirements",
       "id": "ai_copilot_readme_requirements"
     },
@@ -2789,7 +2960,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L79",
-      "community": 3,
+      "community": 1,
       "norm_label": "install dependencies",
       "id": "ai_copilot_readme_install_dependencies"
     },
@@ -2798,7 +2969,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L85",
-      "community": 3,
+      "community": 1,
       "norm_label": "run the whole monorepo",
       "id": "ai_copilot_readme_run_the_whole_monorepo"
     },
@@ -2807,7 +2978,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L93",
-      "community": 3,
+      "community": 1,
       "norm_label": "useful commands",
       "id": "ai_copilot_readme_useful_commands"
     },
@@ -2816,7 +2987,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L95",
-      "community": 3,
+      "community": 1,
       "norm_label": "from the repo root",
       "id": "ai_copilot_readme_from_the_repo_root"
     },
@@ -2825,7 +2996,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L105",
-      "community": 3,
+      "community": 1,
       "norm_label": "run only the web app",
       "id": "ai_copilot_readme_run_only_the_web_app"
     },
@@ -2834,7 +3005,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L114",
-      "community": 3,
+      "community": 1,
       "norm_label": "run only the api app",
       "id": "ai_copilot_readme_run_only_the_api_app"
     },
@@ -2843,7 +3014,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L122",
-      "community": 3,
+      "community": 1,
       "norm_label": "current state",
       "id": "ai_copilot_readme_current_state"
     },
@@ -2852,7 +3023,7 @@
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L131",
-      "community": 3,
+      "community": 1,
       "norm_label": "next steps for the project",
       "id": "ai_copilot_readme_next_steps_for_the_project"
     },
@@ -2978,6 +3149,39 @@
       "target": "lib_socket_initializesocket"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/index.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_api_src_index_ts",
+      "target": "apps_api_src_lib_cors_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/index.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_api_src_index_ts",
+      "target": "lib_cors_createcorsoptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/index.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_api_src_index_ts",
+      "target": "lib_cors_getprimaryfrontendorigin",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/index.ts",
@@ -3049,6 +3253,17 @@
       "target": "src_index_main"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/index.ts",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "src_index_validateenvironment",
+      "target": "lib_cors_getprimaryfrontendorigin"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/index.ts",
@@ -3090,6 +3305,39 @@
       "target": "apps_api_src_features_auth_auth_service_ts"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_features_auth_auth_controller_ts",
+      "target": "apps_api_src_lib_cors_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_features_auth_auth_controller_ts",
+      "target": "lib_cors_getprimaryfrontendorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_features_auth_auth_controller_ts",
+      "target": "lib_cors_isallowedorigin",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
@@ -3113,6 +3361,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "apps_api_src_features_auth_auth_controller_ts",
+      "target": "auth_auth_controller_getrequestedredirectorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
       "source_location": "L58",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3131,6 +3389,17 @@
       "target": "apps_api_src_features_auth_auth_controller_ts"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "auth_auth_controller_githubauth",
+      "target": "auth_auth_controller_getrequestedredirectorigin",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -3140,6 +3409,28 @@
       "confidence_score": 1.0,
       "source": "apps_api_src_features_auth_auth_routes_ts",
       "target": "auth_auth_controller_githubauth"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "auth_auth_controller_githubauth",
+      "target": "lib_cors_isallowedorigin"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "auth_auth_controller_githubauth",
+      "target": "lib_cors_getprimaryfrontendorigin"
     },
     {
       "relation": "calls",
@@ -3162,6 +3453,28 @@
       "confidence_score": 1.0,
       "source": "apps_api_src_features_auth_auth_routes_ts",
       "target": "auth_auth_controller_githubcallback"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "auth_auth_controller_githubcallback",
+      "target": "lib_cors_isallowedorigin"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/auth/auth.controller.ts",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "auth_auth_controller_githubcallback",
+      "target": "lib_cors_getprimaryfrontendorigin"
     },
     {
       "relation": "contains",
@@ -3326,9 +3639,9 @@
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_features_error_group_ai_service_ts",
-      "target": "lib_ioredis_redisget",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_redisget"
     },
     {
       "relation": "imports",
@@ -3337,8 +3650,18 @@
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_features_error_group_ai_service_ts",
-      "target": "lib_ioredis_redissetex",
+      "target": "lib_ioredis_redissetex"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_ai_service_ts",
+      "target": "error_group_ai_service_analysisresult",
       "confidence_score": 1.0
     },
     {
@@ -3365,11 +3688,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L40",
+      "source_location": "L51",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "apps_api_src_features_error_group_ai_service_ts",
-      "target": "error_group_ai_service_isvalidresponse"
+      "target": "error_group_ai_service_normalizeanalysis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_ai_service_ts",
+      "target": "error_group_ai_service_readresponsebody",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_ai_service_ts",
+      "target": "error_group_ai_service_buildrequestbody",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3380,6 +3723,16 @@
       "confidence_score": 1.0,
       "source": "apps_api_src_features_error_group_ai_service_ts",
       "target": "error_group_ai_service_analyzeerror"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_ai_service_ts",
+      "target": "error_group_ai_service_buildfallback",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -3402,6 +3755,16 @@
       "confidence_score": 1.0,
       "source": "apps_api_src_features_logs_logs_service_ts",
       "target": "apps_api_src_features_error_group_ai_service_ts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "apps_api_src_features_error_group_ai_service_ts",
+      "target": "error_group_ai_service_isvalidresponse"
     },
     {
       "relation": "imports",
@@ -3430,11 +3793,44 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/error-group/ai.service.ts",
-      "source_location": "L89",
+      "source_location": "L186",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "error_group_ai_service_analyzeerror",
-      "target": "error_group_ai_service_isvalidresponse"
+      "target": "error_group_ai_service_normalizeanalysis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L169",
+      "weight": 1.0,
+      "source": "error_group_ai_service_analyzeerror",
+      "target": "error_group_ai_service_readresponsebody",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L163",
+      "weight": 1.0,
+      "source": "error_group_ai_service_analyzeerror",
+      "target": "error_group_ai_service_buildrequestbody",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "error_group_ai_service_analyzeerror",
+      "target": "error_group_ai_service_buildfallback",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -3479,6 +3875,17 @@
       "weight": 1.0,
       "source": "error_group_ai_service_analyzeerror",
       "target": "lib_ioredis_redissetex"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/ai.service.ts",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "error_group_ai_service_analyzeerror",
+      "target": "error_group_ai_service_isvalidresponse"
     },
     {
       "relation": "calls",
@@ -3534,6 +3941,50 @@
       "confidence_score": 1.0,
       "source": "apps_api_src_features_error_group_error_controller_ts",
       "target": "error_group_error_service_geterrorgroup"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "apps_api_src_features_logs_logs_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "logs_logs_model_logmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "apps_api_src_features_project_project_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "project_project_model_projectmodel",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3939,9 +4390,9 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_features_logs_logs_controller_ts",
-      "target": "lib_queue_addlogjob",
-      "confidence_score": 1.0
+      "target": "lib_queue_addlogjob"
     },
     {
       "relation": "contains",
@@ -4897,12 +5348,149 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_splitorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_islocalhostorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_configuredorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_isallowedorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_getprimaryfrontendorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_cors_ts",
+      "target": "lib_cors_createcorsoptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/socket.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_socket_ts",
+      "target": "apps_api_src_lib_cors_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "lib_cors_configuredorigins",
+      "target": "lib_cors_splitorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "lib_cors_getprimaryfrontendorigin",
+      "target": "lib_cors_splitorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "lib_cors_isallowedorigin",
+      "target": "lib_cors_configuredorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/cors.ts",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "lib_cors_createcorsoptions",
+      "target": "lib_cors_configuredorigins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/lib/socket.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_lib_socket_ts",
+      "target": "lib_cors_createcorsoptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/lib/socket.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "lib_socket_initializesocket",
+      "target": "lib_cors_createcorsoptions"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_rawredisurl",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_rawredisurl"
     },
     {
       "relation": "contains",
@@ -4910,9 +5498,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_parseredisurl",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_parseredisurl"
     },
     {
       "relation": "contains",
@@ -4920,9 +5508,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_redisurl",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_redisurl"
     },
     {
       "relation": "contains",
@@ -4930,9 +5518,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_maskredisurl",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_maskredisurl"
     },
     {
       "relation": "contains",
@@ -4940,9 +5528,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_baseredisoptions",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_baseredisoptions"
     },
     {
       "relation": "contains",
@@ -4950,9 +5538,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_createredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_createredisconnection"
     },
     {
       "relation": "contains",
@@ -4970,9 +5558,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L97",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_ratelimitredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_ratelimitredisconnection"
     },
     {
       "relation": "contains",
@@ -4980,9 +5568,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_bullqueueredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_bullqueueredisconnection"
     },
     {
       "relation": "contains",
@@ -4990,9 +5578,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_bullworkerredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_bullworkerredisconnection"
     },
     {
       "relation": "contains",
@@ -5000,9 +5588,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_isredisready",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_isredisready"
     },
     {
       "relation": "contains",
@@ -5010,9 +5598,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_redisget",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_redisget"
     },
     {
       "relation": "contains",
@@ -5020,9 +5608,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_ioredis_ts",
-      "target": "lib_ioredis_redissetex",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_redissetex"
     },
     {
       "relation": "imports_from",
@@ -5064,9 +5652,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_ioredis_createredisconnection",
-      "target": "lib_ioredis_maskredisurl",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_maskredisurl"
     },
     {
       "relation": "calls",
@@ -5075,9 +5663,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_ioredis_createredisconnection",
-      "target": "lib_ioredis_baseredisoptions",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_baseredisoptions"
     },
     {
       "relation": "imports",
@@ -5119,9 +5707,9 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_middleware_ratelimiter_ts",
-      "target": "lib_ioredis_ratelimitredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_ratelimitredisconnection"
     },
     {
       "relation": "imports",
@@ -5130,9 +5718,9 @@
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_queue_ts",
-      "target": "lib_ioredis_bullqueueredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_bullqueueredisconnection"
     },
     {
       "relation": "imports",
@@ -5141,9 +5729,9 @@
       "source_file": "apps/api/src/workers/log.worker.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_workers_log_worker_ts",
-      "target": "lib_ioredis_bullworkerredisconnection",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_bullworkerredisconnection"
     },
     {
       "relation": "calls",
@@ -5152,9 +5740,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_ioredis_redisget",
-      "target": "lib_ioredis_isredisready",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_isredisready"
     },
     {
       "relation": "calls",
@@ -5163,9 +5751,9 @@
       "source_file": "apps/api/src/lib/ioredis.ts",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_ioredis_redissetex",
-      "target": "lib_ioredis_isredisready",
-      "confidence_score": 1.0
+      "target": "lib_ioredis_isredisready"
     },
     {
       "relation": "contains",
@@ -5173,9 +5761,9 @@
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_lib_queue_ts",
-      "target": "lib_queue_addlogjob",
-      "confidence_score": 1.0
+      "target": "lib_queue_addlogjob"
     },
     {
       "relation": "contains",
@@ -5293,9 +5881,9 @@
       "source_file": "apps/api/src/middleware/rateLimiter.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_api_src_middleware_ratelimiter_ts",
-      "target": "middleware_ratelimiter_createredisstore",
-      "confidence_score": 1.0
+      "target": "middleware_ratelimiter_createredisstore"
     },
     {
       "relation": "contains",
@@ -5912,6 +6500,17 @@
       "target": "apps_web_lib_config_ts"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/components/auth-actions.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_app_components_auth_actions_tsx",
+      "target": "lib_config_getgithubauthurl",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -6503,6 +7102,17 @@
       "target": "apps_web_lib_config_ts"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/page.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "apps_web_app_dashboard_page_tsx",
+      "target": "lib_config_api_base_url",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -6685,6 +7295,17 @@
       "target": "apps_web_lib_config_ts"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_app_dashboard_projects_id_page_tsx",
+      "target": "lib_config_api_base_url",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -6831,9 +7452,9 @@
       "source_file": "apps/web/app/dashboard/projects/[id]/errors/[errorId]/page.tsx",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_web_app_dashboard_projects_id_errors_errorid_page_tsx",
-      "target": "apps_web_lib_config_ts",
-      "confidence_score": 1.0
+      "target": "apps_web_lib_config_ts"
     },
     {
       "relation": "imports_from",
@@ -6863,9 +7484,9 @@
       "source_file": "apps/web/app/dashboard/projects/[id]/errors/[errorId]/page.tsx",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "apps_web_app_dashboard_projects_id_errors_errorid_page_tsx",
-      "target": "errorid_page_analysisupdatedevent",
-      "confidence_score": 1.0
+      "target": "errorid_page_analysisupdatedevent"
     },
     {
       "relation": "contains",
@@ -6951,6 +7572,17 @@
       "confidence_score": 1.0,
       "source": "apps_web_lib_api_ts",
       "target": "apps_web_lib_config_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_lib_api_ts",
+      "target": "lib_config_api_base_url",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -7308,6 +7940,46 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_lib_config_ts",
+      "target": "lib_config_trimtrailingslashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_lib_config_ts",
+      "target": "lib_config_normalizeapiurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_lib_config_ts",
+      "target": "lib_config_api_base_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_lib_config_ts",
+      "target": "lib_config_getgithubauthurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "packages/eslint-config/base.js",
       "source_location": "L12",
       "weight": 1.0,
@@ -7336,6 +8008,17 @@
       "confidence_score": 1.0,
       "source": "packages_eslint_config_react_internal_js",
       "target": "apps_web_lib_config_ts"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/config.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "lib_config_normalizeapiurl",
+      "target": "lib_config_trimtrailingslashes",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -7477,9 +8160,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_stackpiloterrorinput",
-      "confidence_score": 1.0
+      "target": "sdk_index_stackpiloterrorinput"
     },
     {
       "relation": "contains",
@@ -7497,9 +8180,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_normalizeendpoint",
-      "confidence_score": 1.0
+      "target": "sdk_index_normalizeendpoint"
     },
     {
       "relation": "contains",
@@ -7507,9 +8190,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_truncate",
-      "confidence_score": 1.0
+      "target": "sdk_index_truncate"
     },
     {
       "relation": "contains",
@@ -7517,9 +8200,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_toerrordetails",
-      "confidence_score": 1.0
+      "target": "sdk_index_toerrordetails"
     },
     {
       "relation": "contains",
@@ -7527,9 +8210,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_warn",
-      "confidence_score": 1.0
+      "target": "sdk_index_warn"
     },
     {
       "relation": "contains",
@@ -7537,9 +8220,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_ts",
-      "target": "sdk_index_isconfigured",
-      "confidence_score": 1.0
+      "target": "sdk_index_isconfigured"
     },
     {
       "relation": "contains",
@@ -7599,9 +8282,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_sendlog",
-      "target": "sdk_index_normalizeendpoint",
-      "confidence_score": 1.0
+      "target": "sdk_index_normalizeendpoint"
     },
     {
       "relation": "calls",
@@ -7610,9 +8293,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L138",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_initlogger",
-      "target": "sdk_index_normalizeendpoint",
-      "confidence_score": 1.0
+      "target": "sdk_index_normalizeendpoint"
     },
     {
       "relation": "calls",
@@ -7621,9 +8304,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_toerrordetails",
-      "target": "sdk_index_truncate",
-      "confidence_score": 1.0
+      "target": "sdk_index_truncate"
     },
     {
       "relation": "calls",
@@ -7632,9 +8315,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L122",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_logerror",
-      "target": "sdk_index_toerrordetails",
-      "confidence_score": 1.0
+      "target": "sdk_index_toerrordetails"
     },
     {
       "relation": "calls",
@@ -7643,9 +8326,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_isconfigured",
-      "target": "sdk_index_warn",
-      "confidence_score": 1.0
+      "target": "sdk_index_warn"
     },
     {
       "relation": "calls",
@@ -7654,9 +8337,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_sendlog",
-      "target": "sdk_index_warn",
-      "confidence_score": 1.0
+      "target": "sdk_index_warn"
     },
     {
       "relation": "calls",
@@ -7665,9 +8348,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_sendlog",
-      "target": "sdk_index_isconfigured",
-      "confidence_score": 1.0
+      "target": "sdk_index_isconfigured"
     },
     {
       "relation": "calls",
@@ -7676,9 +8359,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L118",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_logerror",
-      "target": "sdk_index_isconfigured",
-      "confidence_score": 1.0
+      "target": "sdk_index_isconfigured"
     },
     {
       "relation": "calls",
@@ -7687,9 +8370,9 @@
       "source_file": "sdk/index.ts",
       "source_location": "L141",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_index_initlogger",
-      "target": "sdk_index_isconfigured",
-      "confidence_score": 1.0
+      "target": "sdk_index_isconfigured"
     },
     {
       "relation": "calls",
@@ -7708,9 +8391,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "ai_copilot_readme_stackpilot",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_stackpilot"
     },
     {
       "relation": "contains",
@@ -7728,9 +8411,9 @@
       "source_file": "README.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_live_services",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_live_services"
     },
     {
       "relation": "contains",
@@ -7738,9 +8421,9 @@
       "source_file": "README.md",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_project_structure",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_project_structure"
     },
     {
       "relation": "contains",
@@ -7748,9 +8431,9 @@
       "source_file": "README.md",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_stack",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_stack"
     },
     {
       "relation": "contains",
@@ -7758,9 +8441,9 @@
       "source_file": "README.md",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_use_stackpilot_in_your_app"
     },
     {
       "relation": "contains",
@@ -7768,9 +8451,9 @@
       "source_file": "README.md",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_local_development",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_local_development"
     },
     {
       "relation": "contains",
@@ -7778,9 +8461,9 @@
       "source_file": "README.md",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_stackpilot",
-      "target": "ai_copilot_readme_environment",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_environment"
     },
     {
       "relation": "contains",
@@ -7788,9 +8471,9 @@
       "source_file": "README.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_live_services",
-      "target": "ai_copilot_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -7808,9 +8491,9 @@
       "source_file": "README.md",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_project_structure",
-      "target": "ai_copilot_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -7848,9 +8531,9 @@
       "source_file": "README.md",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "target": "ai_copilot_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_3"
     },
     {
       "relation": "contains",
@@ -7858,9 +8541,9 @@
       "source_file": "README.md",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "target": "ai_copilot_readme_codeblock_4",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_4"
     },
     {
       "relation": "contains",
@@ -7868,9 +8551,9 @@
       "source_file": "README.md",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "target": "ai_copilot_readme_codeblock_5",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_5"
     },
     {
       "relation": "contains",
@@ -7878,9 +8561,9 @@
       "source_file": "README.md",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_use_stackpilot_in_your_app",
-      "target": "ai_copilot_readme_codeblock_6",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_6"
     },
     {
       "relation": "contains",
@@ -7928,9 +8611,9 @@
       "source_file": "README.md",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_local_development",
-      "target": "ai_copilot_readme_codeblock_7",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_7"
     },
     {
       "relation": "contains",
@@ -7938,9 +8621,9 @@
       "source_file": "README.md",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_local_development",
-      "target": "ai_copilot_readme_codeblock_8",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_8"
     },
     {
       "relation": "contains",
@@ -7948,9 +8631,9 @@
       "source_file": "README.md",
       "source_location": "L104",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_local_development",
-      "target": "ai_copilot_readme_codeblock_9",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_9"
     },
     {
       "relation": "contains",
@@ -7958,9 +8641,9 @@
       "source_file": "README.md",
       "source_location": "L117",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_environment",
-      "target": "ai_copilot_readme_codeblock_10",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_10"
     },
     {
       "relation": "contains",
@@ -7968,9 +8651,9 @@
       "source_file": "README.md",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_readme_environment",
-      "target": "ai_copilot_readme_codeblock_11",
-      "confidence_score": 1.0
+      "target": "ai_copilot_readme_codeblock_11"
     },
     {
       "relation": "contains",
@@ -7978,9 +8661,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "setup_readme_md",
-      "target": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_stackpilot_setup_guide"
     },
     {
       "relation": "contains",
@@ -7988,9 +8671,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_deployed_project",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_deployed_project"
     },
     {
       "relation": "contains",
@@ -7998,9 +8681,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_quick_start_for_sdk_users"
     },
     {
       "relation": "contains",
@@ -8008,9 +8691,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_next_js_example",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_next_js_example"
     },
     {
       "relation": "contains",
@@ -8018,9 +8701,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_what_the_sdk_captures",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_what_the_sdk_captures"
     },
     {
       "relation": "contains",
@@ -8028,9 +8711,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L105",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_local_development",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_local_development"
     },
     {
       "relation": "contains",
@@ -8038,9 +8721,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L156",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_production_environment",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_production_environment"
     },
     {
       "relation": "contains",
@@ -8048,9 +8731,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L184",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_build_and_publish_sdk",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_build_and_publish_sdk"
     },
     {
       "relation": "contains",
@@ -8058,9 +8741,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L206",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_verification_checklist",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_verification_checklist"
     },
     {
       "relation": "contains",
@@ -8068,9 +8751,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L216",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_stackpilot_setup_guide",
-      "target": "ai_copilot_setup_readme_troubleshooting",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_troubleshooting"
     },
     {
       "relation": "contains",
@@ -8078,9 +8761,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_deployed_project",
-      "target": "ai_copilot_setup_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -8088,9 +8771,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -8098,9 +8781,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_3"
     },
     {
       "relation": "contains",
@@ -8108,9 +8791,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_codeblock_4",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_4"
     },
     {
       "relation": "contains",
@@ -8118,9 +8801,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_codeblock_5",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_5"
     },
     {
       "relation": "contains",
@@ -8128,9 +8811,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_codeblock_6",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_6"
     },
     {
       "relation": "contains",
@@ -8138,9 +8821,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_next_js_example",
-      "target": "ai_copilot_setup_readme_codeblock_7",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_7"
     },
     {
       "relation": "contains",
@@ -8148,9 +8831,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_next_js_example",
-      "target": "ai_copilot_setup_readme_codeblock_8",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_8"
     },
     {
       "relation": "contains",
@@ -8158,9 +8841,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_what_the_sdk_captures",
-      "target": "ai_copilot_setup_readme_codeblock_9",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_9"
     },
     {
       "relation": "contains",
@@ -8168,9 +8851,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L118",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_local_development",
-      "target": "ai_copilot_setup_readme_codeblock_10",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_10"
     },
     {
       "relation": "contains",
@@ -8178,9 +8861,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_local_development",
-      "target": "ai_copilot_setup_readme_codeblock_11",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_11"
     },
     {
       "relation": "contains",
@@ -8188,9 +8871,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L138",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_local_development",
-      "target": "ai_copilot_setup_readme_codeblock_12",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_12"
     },
     {
       "relation": "contains",
@@ -8198,9 +8881,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L145",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_local_development",
-      "target": "ai_copilot_setup_readme_codeblock_13",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_13"
     },
     {
       "relation": "contains",
@@ -8208,9 +8891,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_local_development",
-      "target": "ai_copilot_setup_readme_codeblock_14",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_14"
     },
     {
       "relation": "contains",
@@ -8218,9 +8901,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L160",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_production_environment",
-      "target": "ai_copilot_setup_readme_codeblock_15",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_15"
     },
     {
       "relation": "contains",
@@ -8228,9 +8911,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L167",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_production_environment",
-      "target": "ai_copilot_setup_readme_codeblock_16",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_16"
     },
     {
       "relation": "contains",
@@ -8238,9 +8921,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L180",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_production_environment",
-      "target": "ai_copilot_setup_readme_codeblock_17",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_17"
     },
     {
       "relation": "contains",
@@ -8248,7 +8931,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L188",
       "weight": 1.0,
-      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "source": "ai_copilot_setup_readme_production_environment",
       "target": "ai_copilot_setup_readme_codeblock_18",
       "confidence_score": 1.0
     },
@@ -8258,7 +8941,7 @@
       "source_file": "setup.readme.md",
       "source_location": "L194",
       "weight": 1.0,
-      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "source": "ai_copilot_setup_readme_production_environment",
       "target": "ai_copilot_setup_readme_codeblock_19",
       "confidence_score": 1.0
     },
@@ -8266,10 +8949,50 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "setup.readme.md",
+      "source_location": "L188",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "target": "ai_copilot_setup_readme_codeblock_18"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "setup.readme.md",
+      "source_location": "L194",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "target": "ai_copilot_setup_readme_codeblock_19"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "setup.readme.md",
       "source_location": "L200",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_build_and_publish_sdk",
-      "target": "ai_copilot_setup_readme_codeblock_20",
+      "target": "ai_copilot_setup_readme_codeblock_20"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "setup.readme.md",
+      "source_location": "L208",
+      "weight": 1.0,
+      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "target": "ai_copilot_setup_readme_codeblock_21",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "setup.readme.md",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "ai_copilot_setup_readme_build_and_publish_sdk",
+      "target": "ai_copilot_setup_readme_codeblock_22",
       "confidence_score": 1.0
     },
     {
@@ -8348,9 +9071,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -8388,9 +9111,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_next_js_setup",
-      "confidence_score": 1.0
+      "target": "sdk_readme_next_js_setup"
     },
     {
       "relation": "contains",
@@ -8398,9 +9121,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_options",
-      "confidence_score": 1.0
+      "target": "sdk_readme_options"
     },
     {
       "relation": "contains",
@@ -8408,9 +9131,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_cleanup",
-      "confidence_score": 1.0
+      "target": "sdk_readme_cleanup"
     },
     {
       "relation": "contains",
@@ -8418,9 +9141,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_test_it",
-      "confidence_score": 1.0
+      "target": "sdk_readme_test_it"
     },
     {
       "relation": "contains",
@@ -8428,9 +9151,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_stackpilot_sdk",
-      "target": "sdk_readme_troubleshooting",
-      "confidence_score": 1.0
+      "target": "sdk_readme_troubleshooting"
     },
     {
       "relation": "contains",
@@ -8448,9 +9171,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_install",
-      "target": "sdk_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -8458,9 +9181,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_install",
-      "target": "sdk_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_3"
     },
     {
       "relation": "contains",
@@ -8488,9 +9211,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_setup",
-      "target": "sdk_readme_codeblock_4",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_4"
     },
     {
       "relation": "contains",
@@ -8498,9 +9221,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_manual_logging",
-      "target": "sdk_readme_codeblock_5",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_5"
     },
     {
       "relation": "contains",
@@ -8508,9 +9231,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_next_js_setup",
-      "target": "sdk_readme_codeblock_6",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_6"
     },
     {
       "relation": "contains",
@@ -8518,9 +9241,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_next_js_setup",
-      "target": "sdk_readme_codeblock_7",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_7"
     },
     {
       "relation": "contains",
@@ -8528,9 +9251,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_options",
-      "target": "sdk_readme_codeblock_8",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_8"
     },
     {
       "relation": "contains",
@@ -8538,9 +9261,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_cleanup",
-      "target": "sdk_readme_codeblock_9",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_9"
     },
     {
       "relation": "contains",
@@ -8548,9 +9271,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_cleanup",
-      "target": "sdk_readme_codeblock_10",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_10"
     },
     {
       "relation": "contains",
@@ -8558,9 +9281,9 @@
       "source_file": "sdk/README.md",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sdk_readme_test_it",
-      "target": "sdk_readme_codeblock_11",
-      "confidence_score": 1.0
+      "target": "sdk_readme_codeblock_11"
     },
     {
       "relation": "contains",
@@ -8704,5 +9427,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "6fddacf65e739d3f544305dc34ae3c35815beb20"
+  "built_at_commit": "b38c43c543d2fdcd98ef4fd90030640220195a29"
 }

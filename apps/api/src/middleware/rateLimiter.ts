@@ -12,6 +12,7 @@ const createRedisStore = (prefix: string) =>
     : undefined;
 
 // Global rate limiter for the API to prevent abuse
+// Note: Respects the Express 'trust proxy' setting configured in index.ts
 export const globalRateLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
   max: 100, // Limit each IP to 100 requests per `window` (here, per 15 minutes)
@@ -25,6 +26,7 @@ export const globalRateLimiter = rateLimit({
 });
 
 // Stricter rate limiter specifically for AI log analysis (since it costs money)
+// Note: Respects the Express 'trust proxy' setting configured in index.ts
 export const aiAnalysisRateLimiter = rateLimit({
   windowMs: 60 * 1000, // 1 minute
   max: 10, // Limit each IP to 10 analysis requests per minute

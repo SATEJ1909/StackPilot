@@ -17,6 +17,9 @@ const app = express();
 const server = http.createServer(app);
 initializeSocket(server);
 
+// Trust Render's reverse proxy for X-Forwarded-* headers
+app.set('trust proxy', 1);
+
 app.disable("x-powered-by");
 app.use(express.json());
 app.use(cors(createCorsOptions()));
@@ -43,8 +46,23 @@ async function main(){
         throw new Error("MONGO_URI is required");
     }
 
-    await mongoose.connect(mongoUri)
+    await mongoose.connect(mongoUri);
+    
     server.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+    
+    // Graceful shutdown handler for Render deployments
+    process.on('SIGTERM', () => {
+        console.log('[Server] SIGTERM received, shutting down gracefully...');
+        server.close(() => {
+            console.log('[Server] HTTP server closed');
+            process.exit(0);
+        });
+        // Force shutdown after 30 seconds
+        setTimeout(() => {
+            console.error('[Server] Forced shutdown after 30s timeout');
+            process.exit(1);
+        }, 30000);
+    });
 }
 
 function validateEnvironment() {

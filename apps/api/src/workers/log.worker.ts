@@ -25,7 +25,7 @@ export const logWorker = bullWorkerRedisConnection
 
 if (logWorker) {
   logWorker.on("ready", () => {
-    console.log("[Worker] Ready");
+    console.log("[Worker] Ready and connected to queue");
   });
 
   logWorker.on("active", (job) => {
@@ -46,5 +46,10 @@ if (logWorker) {
 
   logWorker.on("closed", () => {
     console.warn("[Worker] Closed");
+  });
+
+  // Handle connection loss and reconnection
+  logWorker.on("drained", () => {
+    console.log("[Worker] Queue drained - no more jobs");
   });
 }

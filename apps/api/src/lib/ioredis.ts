@@ -1,9 +1,10 @@
 import { Redis, type RedisOptions } from "ioredis";
 
-const REDIS_CONNECT_TIMEOUT_MS = 10_000;
-const REDIS_COMMAND_TIMEOUT_MS = 5_000;
+const REDIS_CONNECT_TIMEOUT_MS = 15_000;  // Upstash can be slower
+const REDIS_COMMAND_TIMEOUT_MS = 10_000; // Increased for Upstash latency
 const REDIS_RETRY_DELAY_MS = 500;
 const REDIS_MAX_RETRY_DELAY_MS = 5_000;
+const REDIS_SOCKET_KEEPALIVE_MS = 30_000; // 30s keepalive to prevent Upstash connection drops
 
 const rawRedisUrl = process.env.REDIS_URL?.trim().replace(/^['"]|['"]$/g, "");
 
@@ -40,9 +41,11 @@ const maskRedisUrl = (url: URL) => {
 };
 
 const baseRedisOptions = (name: string): RedisOptions => ({
-  lazyConnect: false,
-  enableOfflineQueue: true,
+  lazyConnect: true,  // Don't connect immediately - safer startup
+  enableOfflineQueue: false,  // Fail fast on connection loss instead of queueing
   connectTimeout: REDIS_CONNECT_TIMEOUT_MS,
+  enableReadyCheck: false,  // Upstash compatibility
+  keepAlive: REDIS_SOCKET_KEEPALIVE_MS,  // Prevent connection drops from Upstash
   tls: redisUrl?.protocol === "rediss:" ? { servername: redisUrl.hostname } : undefined,
   retryStrategy: (times) => {
     const delay = Math.min(times * REDIS_RETRY_DELAY_MS, REDIS_MAX_RETRY_DELAY_MS);
@@ -54,13 +57,17 @@ const baseRedisOptions = (name: string): RedisOptions => ({
     return delay;
   },
   reconnectOnError: (error) => {
+    // Retry on READONLY errors from Upstash
     if (error.message.includes("READONLY")) {
       return 2;
     }
-
+    // Retry on authentication errors
+    if (error.message.includes("NOAUTH") || error.message.includes("auth")) {
+      return 1;
+    }
     return false;
   },
-});
+}) as any;
 
 const createRedisConnection = (name: string, options: RedisOptions = {}) => {
   if (!redisUrl) {
@@ -99,13 +106,16 @@ export const rateLimitRedisConnection = createRedisConnection("rate-limit", {
   maxRetriesPerRequest: 2,
 });
 
+// BullMQ requires maxRetriesPerRequest: null and keepAlive
 export const bullQueueRedisConnection = createRedisConnection("bullmq-queue", {
   maxRetriesPerRequest: null,
-});
+  keepAlive: REDIS_SOCKET_KEEPALIVE_MS,
+} as any);
 
 export const bullWorkerRedisConnection = createRedisConnection("bullmq-worker", {
   maxRetriesPerRequest: null,
-});
+  keepAlive: REDIS_SOCKET_KEEPALIVE_MS,
+} as any);
 
 export const isRedisReady = () => redisConnection?.status === "ready";
 

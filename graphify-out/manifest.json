@@ -4,16 +4,16 @@
     "hash": "4854451d4c7c3d183a1e25aa59349be4"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\index.ts": {
-    "mtime": 1778944313.5656605,
-    "hash": "1ef626d2fe8c31525f2a172668aa3def"
+    "mtime": 1779166877.8827367,
+    "hash": "c2c85b1d5adf3d8ae219d6bd07fba9e7"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\ovvrride.d.ts": {
     "mtime": 1778473468.9467337,
     "hash": "c6a3e64ccab58f569b377186ab433139"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\features\\auth\\auth.controller.ts": {
-    "mtime": 1778473468.9181468,
-    "hash": "bf3b8b84295cb662a72ef61617d8f369"
+    "mtime": 1779166871.1553516,
+    "hash": "35b3dc04d0150009ecedc632252727c9"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\features\\auth\\auth.model.ts": {
     "mtime": 1778473468.920159,
@@ -28,12 +28,12 @@
     "hash": "73e671932c750facde47f031a8afa847"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\features\\error-group\\ai.service.ts": {
-    "mtime": 1778943433.8666747,
-    "hash": "f8145df7709eaab5a57b9d7753c378fd"
+    "mtime": 1779168135.5191665,
+    "hash": "bca66126d5c380c95067f644cf65fefa"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\features\\error-group\\error.controller.ts": {
-    "mtime": 1778642204.391051,
-    "hash": "d05de41d22e21fc6f27c7360621e1a5e"
+    "mtime": 1779169034.5199172,
+    "hash": "a3b1e21eb3c09290cccf436ac10bc044"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\features\\error-group\\error.model.ts": {
     "mtime": 1778473468.9260852,
@@ -79,6 +79,10 @@
     "mtime": 1778473468.939913,
     "hash": "63dbfc12eed2525f8760e06b293abd3a"
   },
+  "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\lib\\cors.ts": {
+    "mtime": 1779166513.5085216,
+    "hash": "9708b91adc1833d0ebeeadb1fd9f0062"
+  },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\lib\\ioredis.ts": {
     "mtime": 1778944921.066131,
     "hash": "f8658e46ea1d5918edd5edc0b896398d"
@@ -88,8 +92,8 @@
     "hash": "94894eedf92714468921f8148e46f619"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\lib\\socket.ts": {
-    "mtime": 1778820514.6097333,
-    "hash": "1e96a0b7f072b28d0814d11c29688d15"
+    "mtime": 1779084523.2723978,
+    "hash": "bfaedc4e548d4c31abee714463b7c564"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\api\\src\\middleware\\protect.ts": {
     "mtime": 1778473468.9431732,
@@ -112,7 +116,7 @@
     "hash": "6c4307ffa009658f5c97f5629094c0c2"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\next-env.d.ts": {
-    "mtime": 1779007794.624259,
+    "mtime": 1779169004.955626,
     "hash": "2a74d3909800ca5467fa83b0ab4a4890"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\next.config.ts": {
@@ -144,8 +148,8 @@
     "hash": "8a87b4ac04f4730da6a841c29d952ca0"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\app\\components\\auth-actions.tsx": {
-    "mtime": 1778473468.957644,
-    "hash": "ce29826be3b4f0cd824ee400764638ad"
+    "mtime": 1779085665.9918146,
+    "hash": "1f0346b8658786f0f6a93cf73a8936e4"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\app\\components\\footer.tsx": {
     "mtime": 1778821429.2887025,
@@ -184,8 +188,8 @@
     "hash": "31e9211a14b5350f7a965daed8862ac4"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\lib\\config.ts": {
-    "mtime": 1779008161.7216127,
-    "hash": "0ae1046964ec9044fdc2827d9a63afd0"
+    "mtime": 1779085644.7701654,
+    "hash": "613690572749617aa5c4533b0dfc3f4b"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\packages\\eslint-config\\base.js": {
     "mtime": 1774356295.0,
@@ -224,12 +228,12 @@
     "hash": "06bd39bbd3da241322510cc89d8cfb53"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\README.md": {
-    "mtime": 1779010768.946954,
-    "hash": "193a891f514b26f7541e05eb2f190b86"
+    "mtime": 1779084538.0175462,
+    "hash": "3b574b260fd813d6ab47d7a2e503af30"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\setup.readme.md": {
-    "mtime": 1779010769.2063632,
-    "hash": "6addb84c0d47968207c25edfe81d07c0"
+    "mtime": 1779084537.863055,
+    "hash": "aac6c00aa6cc58963d1b5ceead4feeec"
   },
   "C:\\Users\\satej\\Desktop\\projects\\ai-copilot\\apps\\web\\AGENTS.md": {
     "mtime": 1778473468.9505155,
