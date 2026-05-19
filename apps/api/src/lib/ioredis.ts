@@ -2,6 +2,7 @@ import { Redis, type RedisOptions } from "ioredis";
 
 const REDIS_CONNECT_TIMEOUT_MS = 15_000;  // Upstash can be slower
 const REDIS_COMMAND_TIMEOUT_MS = 10_000; // Increased for Upstash latency
+const RATE_LIMIT_REDIS_COMMAND_TIMEOUT_MS = 30_000;
 const REDIS_RETRY_DELAY_MS = 500;
 const REDIS_MAX_RETRY_DELAY_MS = 5_000;
 const REDIS_SOCKET_KEEPALIVE_MS = 30_000; // 30s keepalive to prevent Upstash connection drops
@@ -102,9 +103,8 @@ export const redisConnection = createRedisConnection("app", {
 });
 
 export const rateLimitRedisConnection = createRedisConnection("rate-limit", {
-  commandTimeout: REDIS_COMMAND_TIMEOUT_MS,
+  commandTimeout: RATE_LIMIT_REDIS_COMMAND_TIMEOUT_MS,
   maxRetriesPerRequest: 2,
-  lazyConnect: false,
   enableOfflineQueue: true,
 });
 

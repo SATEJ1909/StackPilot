@@ -9,7 +9,7 @@ import LogsRouter from "./features/logs/logs.routes.js";
 import ErrorRouter from "./features/error-group/error.routes.js";
 import "./workers/log.worker.js";
 
-import { globalRateLimiter } from "./middleware/rateLimiter.js";
+import { initializeRateLimiters } from "./middleware/rateLimiter.js";
 import { initializeSocket } from "./lib/socket.js";
 import { createCorsOptions, getPrimaryFrontendOrigin } from "./lib/cors.js";
 
@@ -25,7 +25,6 @@ app.use(express.json());
 app.use(cors(createCorsOptions()));
 
 // Apply global rate limiter
-app.use("/api", globalRateLimiter);
 app.use("/api/v1/auth", AuthRouter);
 app.use("/api/v1/project", ProjectRouter);
 app.use("/api/v1/logs", LogsRouter);
@@ -47,6 +46,10 @@ async function main(){
     }
 
     await mongoose.connect(mongoUri);
+
+    const { globalRateLimiter } = await initializeRateLimiters();
+
+    app.use("/api", globalRateLimiter);
     
     server.listen(PORT, () => console.log(`Server running on port ${PORT}`));
     
