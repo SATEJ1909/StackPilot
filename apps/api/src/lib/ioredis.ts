@@ -104,6 +104,8 @@ export const redisConnection = createRedisConnection("app", {
 export const rateLimitRedisConnection = createRedisConnection("rate-limit", {
   commandTimeout: REDIS_COMMAND_TIMEOUT_MS,
   maxRetriesPerRequest: 2,
+  lazyConnect: false,
+  enableOfflineQueue: true,
 });
 
 // BullMQ requires maxRetriesPerRequest: null and keepAlive
