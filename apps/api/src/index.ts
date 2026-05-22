@@ -11,7 +11,7 @@ import "./workers/log.worker.js";
 
 import { initializeRateLimiters } from "./middleware/rateLimiter.js";
 import { initializeSocket } from "./lib/socket.js";
-import { createCorsOptions, getPrimaryFrontendOrigin } from "./lib/cors.js";
+import { createCorsOptions, createOpenCorsOptions, getPrimaryFrontendOrigin } from "./lib/cors.js";
 import { validateAiConfig } from "./lib/aiConfig.js";
 
 const app = express();
@@ -23,6 +23,14 @@ app.set('trust proxy', 1);
 
 app.disable("x-powered-by");
 app.use(express.json());
+
+// Public SDK ingest endpoint — open CORS so any third-party app can report errors.
+// Scoped to POST only (the SDK ingest). The authenticated GET routes on this path
+// inherit the restrictive CORS policy below. Security = projectKey + rate limiting.
+app.post("/api/v1/logs", cors(createOpenCorsOptions()));
+app.options("/api/v1/logs", cors(createOpenCorsOptions())); // Handle preflight
+
+// All other routes — restricted to configured frontend origin(s) only.
 app.use(cors(createCorsOptions()));
 
 // Apply global rate limiter

@@ -184,11 +184,7 @@ If you need to allow multiple deployed web origins, separate them with commas:
 CORS_ORIGIN=https://your-production-web.com,https://your-preview-web.vercel.app
 ```
 
-If SDK log ingestion must be accepted from any browser app, set:
-
-```env
-CORS_ORIGIN=*
-```
+> **Note:** The `/api/v1/logs` SDK ingest endpoint automatically accepts requests from **any origin** regardless of `CORS_ORIGIN`. You do not need to set `CORS_ORIGIN=*`. The `CORS_ORIGIN`/`FRONTEND_URL` values only restrict access to authenticated dashboard routes (auth, projects, errors).
 
 GitHub OAuth callback:
 
@@ -235,7 +231,7 @@ If logs do not appear:
 1. Confirm the SDK is initialized in browser code, not server-only code.
 2. Confirm the project key exists in StackPilot.
 3. Confirm the endpoint is exactly `https://stackpilot-oiys.onrender.com/api/v1/logs`.
-4. Check the browser Network tab for CORS errors.
+4. Check the browser Network tab for CORS errors. The `/api/v1/logs` endpoint accepts any origin — CORS errors on this route indicate a network or URL misconfiguration, not an origin restriction.
 5. Set `debug: true` in `initLogger`.
 6. Check API logs for queue, MongoDB, or validation errors.
 

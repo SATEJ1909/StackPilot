@@ -76,3 +76,15 @@ export const createCorsOptions = (): CorsOptions => {
     allowedHeaders: ["Content-Type", "Authorization"],
   };
 };
+
+/**
+ * Open CORS policy for the public SDK ingest endpoint (/api/v1/logs POST).
+ * Any origin is allowed because this endpoint is called by the StackPilot SDK
+ * installed in third-party apps — just like Sentry or Datadog SDKs.
+ * Security is enforced instead via projectKey validation + rate limiting.
+ */
+export const createOpenCorsOptions = (): CorsOptions => ({
+  origin: "*",
+  methods: ["POST", "OPTIONS"],
+  allowedHeaders: ["Content-Type"],
+});
