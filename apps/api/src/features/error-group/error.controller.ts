@@ -3,6 +3,7 @@ import type { RequestHandler } from "express";
 import { getErrorGroups, getErrorGroup } from "./error.service.js";
 import { LogModel } from "../logs/logs.model.js";
 import { ProjectModel } from "../project/project.model.js";
+import { emitAnalysisUpdate } from "../../lib/socket.js";
 
 export const getErrorGroupsHandler: RequestHandler = async (req, res) => {
     try {
@@ -97,20 +98,29 @@ export const analyzeErrorHandler: RequestHandler = async(req, res) =>{
 
         const result = await analyzeError(analysisInput);
         
-        if (errorGroupId) {
-             await ErrorModel.findByIdAndUpdate(errorGroupId, {
+        if (errorGroupId && errorGroup) {
+            await ErrorModel.findByIdAndUpdate(errorGroupId, {
                 $set: {
                     type: result.type,
                     reasoning: result.reasoning,
                     cause: result.cause,
                     fix: result.fix,
                     severity: result.severity,
-                    aiAnalyzed: "done"
-                }
-             });
+                    aiAnalyzed: "done",
+                },
+            });
+
+            // Notify all clients watching this project room in real-time
+            const projectIdStr = errorGroup.projectId?.toString();
+            if (projectIdStr) {
+                emitAnalysisUpdate(projectIdStr, {
+                    errorGroupId,
+                    aiData: result,
+                });
+            }
         }
 
-        res.status(200).json({success : true , message : "Error analyzed successfully" , data : result});
+        res.status(200).json({ success: true, message: "Error analyzed successfully", data: result });
     } catch (error) {
         console.log("error" , error);
         res.status(500).json({ success : false , message: "Failed to analyze error" });

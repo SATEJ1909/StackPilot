@@ -1,7 +1,12 @@
 import crypto from "crypto";
 import { redisGet, redisSetEx } from "../../lib/ioredis.js";
+import { callModel } from "../../lib/geminiClient.js";
 
-type AnalysisResult = {
+// --------------------------------------------------------------------------
+// Types
+// --------------------------------------------------------------------------
+
+export type AnalysisResult = {
   type: "frontend" | "backend" | "fullstack";
   reasoning: string;
   cause: string;
@@ -9,65 +14,71 @@ type AnalysisResult = {
   severity: "low" | "medium" | "high";
 };
 
-const MODELS = [
-  "google/gemini-2.0-flash-001",      // Cutting edge, best at JSON
-  "deepseek/deepseek-chat",            // DeepSeek-V3 is excellent for logic
-  "qwen/qwen-2.5-72b-instruct", 
-  "openrouter/auto"                    // Let OpenRouter decide if others fail
-];
+// --------------------------------------------------------------------------
+// Prompts
+// --------------------------------------------------------------------------
 
-const MODEL_TIMEOUT_MS = 20_000;
+const SYSTEM_PROMPT = `You are a Senior SRE and Full-Stack Engineer.
+Analyze the provided error and return a root-cause analysis as STRICT JSON.
 
-const SYSTEM_PROMPT = `
-You are a Senior SRE and Full-Stack Engineer.
-Analyze the error provided and return a root-cause analysis in STRICT JSON.
-
-Required JSON Schema:
+Required JSON schema (return ONLY this, no other text or markdown):
 {
   "type": "frontend" | "backend" | "fullstack",
-  "reasoning": "Technical explanation of the error flow",
-  "cause": "The specific breaking point (e.g., 'API returned 404', 'null pointer in useEffect')",
-  "fix": ["Step-by-step technical fix 1", "Step-by-step technical fix 2"],
+  "reasoning": "Technical explanation of the full error flow",
+  "cause": "The exact breaking point (e.g., 'Null pointer in useEffect on mount', 'DB query returned 0 rows unexpectedly')",
+  "fix": ["Concrete step-by-step fix 1", "Concrete step-by-step fix 2"],
   "severity": "low" | "medium" | "high"
 }
 
-Constraints:
-- No conversational filler.
-- No markdown code blocks.
-- Focus on architectural failure points.
-`;
+Rules:
+- Return ONLY valid JSON — no markdown fences, no prose, no explanation.
+- "fix" must be an array with at least one actionable string.
+- Focus on architectural failure points, not generic advice.
+- Severity: high = data loss / outage, medium = degraded functionality, low = cosmetic / minor.`;
 
-const parseModelResponse = (raw: string) => {
+// --------------------------------------------------------------------------
+// Response parsing & validation
+// --------------------------------------------------------------------------
+
+const parseModelResponse = (raw: string): unknown => {
   try {
-    // Some models still wrap in markdown even when told not to
-    const cleaned = raw.replace(/```json|```/g, "").trim();
+    // Strip markdown code fences that some models add despite instructions
+    const cleaned = raw.replace(/```json\s*|```\s*/g, "").trim();
+    // Extract first {...} block in case the model adds preamble
     const match = cleaned.match(/\{[\s\S]*\}/);
     return match ? JSON.parse(match[0]) : null;
-  } catch (e) {
+  } catch {
     return null;
   }
 };
 
-const normalizeAnalysis = (data: any): AnalysisResult | null => {
-  if (!data || typeof data !== "object") {
-    return null;
-  }
+const normalizeAnalysis = (data: unknown): AnalysisResult | null => {
+  if (!data || typeof data !== "object") return null;
 
-  const type = ["frontend", "backend", "fullstack"].includes(data.type)
-    ? data.type
+  const d = data as Record<string, unknown>;
+
+  const type = (["frontend", "backend", "fullstack"] as const).includes(
+    d.type as any,
+  )
+    ? (d.type as AnalysisResult["type"])
     : "fullstack";
-  const severity = ["low", "medium", "high"].includes(data.severity)
-    ? data.severity
+
+  const severity = (["low", "medium", "high"] as const).includes(
+    d.severity as any,
+  )
+    ? (d.severity as AnalysisResult["severity"])
     : "medium";
-  const fix = Array.isArray(data.fix)
-    ? data.fix
-    : typeof data.fix === "string"
-      ? [data.fix]
+
+  const rawFix = d.fix;
+  const fix: string[] = Array.isArray(rawFix)
+    ? rawFix.map(String)
+    : typeof rawFix === "string"
+      ? [rawFix]
       : [];
 
   if (
-    typeof data.reasoning !== "string" ||
-    typeof data.cause !== "string" ||
+    typeof d.reasoning !== "string" ||
+    typeof d.cause !== "string" ||
     fix.length === 0
   ) {
     return null;
@@ -75,156 +86,143 @@ const normalizeAnalysis = (data: any): AnalysisResult | null => {
 
   return {
     type,
-    reasoning: data.reasoning,
-    cause: data.cause,
-    fix: fix.map(String),
+    reasoning: d.reasoning,
+    cause: d.cause,
+    fix,
     severity,
   };
 };
 
-const readResponseBody = async (response: Response) => {
-  try {
-    return await response.text();
-  } catch {
-    return "<failed to read response body>";
-  }
+// --------------------------------------------------------------------------
+// Cache helpers
+// --------------------------------------------------------------------------
+
+const AI_CACHE_TTL_SECONDS = 7 * 24 * 60 * 60; // 1 week
+
+const getCacheKey = (data: { message: string; stack?: string; route?: string }) => {
+  const input = `route:${data.route ?? ""}|msg:${data.message}|stack:${data.stack ?? ""}`;
+  const hash = crypto.createHash("sha256").update(input).digest("hex");
+  return { key: `ai-cache:${hash}`, hash };
 };
 
-const buildRequestBody = (
-  model: string,
-  data: { message: string; stack?: string; route?: string },
-  useJsonMode: boolean,
-) => {
-  const body: Record<string, unknown> = {
-    model,
-    messages: [
-      { role: "system", content: SYSTEM_PROMPT },
-      {
-        role: "user",
-        content: `Route: ${data.route || "/"}\nError: ${data.message}\nStack: ${data.stack || "N/A"}`,
-      },
-    ],
-    temperature: 0.1,
-    max_tokens: 700,
-  };
+// --------------------------------------------------------------------------
+// Main export
+// --------------------------------------------------------------------------
 
-  if (useJsonMode) {
-    body.response_format = { type: "json_object" };
-  }
+const MODEL_TIMEOUT_MS = 30_000; // 30 s overall budget for all model attempts
 
-  return body;
-};
-
+/**
+ * analyzeError — runs AI root-cause analysis on an error event.
+ *
+ * Flow:
+ *  1. Check Redis cache (keyed by route + message + stack hash).
+ *  2. Call callModel() which tries Gemini first, then OpenRouter.
+ *  3. Parse + validate the JSON response.
+ *  4. Cache the result and return it.
+ *  5. On any failure, return a structured fallback so callers never throw.
+ */
 export const analyzeError = async (data: {
   message: string;
   stack?: string;
   route?: string;
-}) => {
+}): Promise<AnalysisResult> => {
   const { message, stack, route } = data;
 
-  if (!process.env.OPENROUTER_API_KEY) {
-    console.error("[AI] OPENROUTER_API_KEY is not configured");
-    return buildFallback(data, "OPENROUTER_API_KEY is not configured");
+  if (
+    !process.env.GEMINI_API_KEY &&
+    !process.env.GROK_API_KEY &&
+    !process.env.OPENROUTER_API_KEY
+  ) {
+    console.error("[AI] No AI API key configured — returning fallback");
+    return buildFallback(data, "No AI API key configured (GEMINI_API_KEY, GROK_API_KEY, or OPENROUTER_API_KEY)");
   }
 
-  // Cache Logic
-  const cacheKeyInput = `route:${route || ""}|msg:${message}|stack:${stack || ""}`;
-  const cacheHash = crypto.createHash("sha256").update(cacheKeyInput).digest("hex");
-  const cacheKey = `ai-cache:${cacheHash}`;
+  // --- Cache check ---
+  const { key: cacheKey, hash: cacheHash } = getCacheKey(data);
 
   try {
-    const cachedResponse = await redisGet(cacheKey);
-    if (cachedResponse) {
+    const cached = await redisGet(cacheKey);
+    if (cached) {
       console.log(`[AI Cache] Hit for ${cacheHash.substring(0, 8)}`);
-      return JSON.parse(cachedResponse);
+      return JSON.parse(cached) as AnalysisResult;
     }
   } catch (err) {
-    console.error("[AI Cache] Error reading from Redis", err);
+    console.error("[AI Cache] Redis read error:", err);
   }
 
-  const failures: string[] = [];
+  // --- Call AI ---
+  const userPrompt = [
+    `Route: ${route || "/"}`,
+    `Error: ${message}`,
+    `Stack: ${stack || "N/A"}`,
+  ].join("\n");
 
-  for (const model of MODELS) {
-    for (const useJsonMode of [true, false]) {
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), MODEL_TIMEOUT_MS);
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => {
+    controller.abort();
+    console.warn(`[AI] Global timeout fired after ${MODEL_TIMEOUT_MS}ms`);
+  }, MODEL_TIMEOUT_MS);
 
+  try {
+    const { content, provider, usedKey } = await callModel(
+      SYSTEM_PROMPT,
+      userPrompt,
+      { signal: controller.signal },
+    );
+
+    clearTimeout(timeoutId);
+    console.log(`[AI] Response received via ${provider} (${usedKey})`);
+
+    const parsed = normalizeAnalysis(parseModelResponse(content));
+
+    if (parsed) {
+      // Cache for future identical errors
       try {
-        console.log(`[AI] Querying model: ${model} jsonMode=${useJsonMode}`);
-
-        const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
-          method: "POST",
-          signal: controller.signal,
-          headers: {
-            "Authorization": `Bearer ${process.env.OPENROUTER_API_KEY}`,
-            "Content-Type": "application/json",
-            "X-Title": "Error Analyzer Service",
-          },
-          body: JSON.stringify(buildRequestBody(model, data, useJsonMode)),
-        });
-
-        clearTimeout(timeoutId);
-
-        if (!response.ok) {
-          const body = await readResponseBody(response);
-          const failure = `${model} jsonMode=${useJsonMode} HTTP ${response.status}: ${body.substring(0, 500)}`;
-          failures.push(failure);
-          console.error(`[AI] ${failure}`);
-          continue;
+        const stored = await redisSetEx(
+          cacheKey,
+          AI_CACHE_TTL_SECONDS,
+          JSON.stringify(parsed),
+        );
+        if (stored) {
+          console.log(`[AI Cache] Stored result for ${cacheHash.substring(0, 8)}`);
         }
-
-        const result = await response.json();
-        const raw = result?.choices?.[0]?.message?.content;
-
-        if (!raw) {
-          const failure = `${model} jsonMode=${useJsonMode} returned no message content`;
-          failures.push(failure);
-          console.error(`[AI] ${failure}`);
-          continue;
-        }
-
-        const parsed = normalizeAnalysis(parseModelResponse(raw));
-        if (parsed) {
-          try {
-            const cached = await redisSetEx(cacheKey, 7 * 24 * 60 * 60, JSON.stringify(parsed));
-            if (cached) {
-              console.log(`[AI Cache] Saved for ${cacheHash.substring(0, 8)}`);
-            }
-          } catch (err) {
-            console.error("[AI Cache] Error writing to Redis", err);
-          }
-          return parsed;
-        }
-
-        const failure = `${model} jsonMode=${useJsonMode} returned invalid analysis shape: ${String(raw).substring(0, 500)}`;
-        failures.push(failure);
-        console.error(`[AI] ${failure}`);
-      } catch (err: any) {
-        clearTimeout(timeoutId);
-        const reason = err?.name === "AbortError"
-          ? `timed out after ${MODEL_TIMEOUT_MS}ms`
-          : err?.message || "unknown error";
-        const failure = `${model} jsonMode=${useJsonMode} ${reason}`;
-        failures.push(failure);
-        console.error(`[AI] ${failure}`);
-        continue;
+      } catch (err) {
+        console.error("[AI Cache] Redis write error:", err);
       }
-    }
-  }
 
-  console.error("[AI] All models failed", failures);
-  return buildFallback(data, "Multiple AI models failed to provide a valid diagnosis.");
+      return parsed;
+    }
+
+    // The model responded but the JSON was malformed / missing required fields
+    console.error(
+      `[AI] Response failed schema validation. Raw content (first 400 chars): ${content.substring(0, 400)}`,
+    );
+    return buildFallback(data, "AI returned a response that did not match the expected JSON schema.");
+  } catch (err: any) {
+    clearTimeout(timeoutId);
+    const reason =
+      err?.name === "AbortError"
+        ? `Global timeout exceeded (${MODEL_TIMEOUT_MS}ms)`
+        : err?.message ?? "Unknown error";
+    console.error(`[AI] Analysis failed: ${reason}`);
+    return buildFallback(data, reason);
+  }
 };
+
+// --------------------------------------------------------------------------
+// Fallback (never throws — safe for background jobs)
+// --------------------------------------------------------------------------
 
 const buildFallback = (
   data: { message: string },
   cause: string,
-): AnalysisResult => {
-  return {
-    type: "fullstack",
-    reasoning: "Automated analysis reached end of retry chain.",
-    cause,
-    fix: ["Manually inspect logs for: " + data.message.substring(0, 50)],
-    severity: "medium"
-  };
-};
+): AnalysisResult => ({
+  type: "fullstack",
+  reasoning: "Automated analysis reached end of retry chain without a valid response.",
+  cause,
+  fix: [
+    `Manually inspect server logs for: "${data.message.substring(0, 80)}"`,
+    "Check AI provider status and API key validity.",
+  ],
+  severity: "medium",
+});

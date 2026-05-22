@@ -12,6 +12,7 @@ import "./workers/log.worker.js";
 import { initializeRateLimiters } from "./middleware/rateLimiter.js";
 import { initializeSocket } from "./lib/socket.js";
 import { createCorsOptions, getPrimaryFrontendOrigin } from "./lib/cors.js";
+import { validateAiConfig } from "./lib/aiConfig.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -47,6 +48,9 @@ async function main(){
 
     await mongoose.connect(mongoUri);
 
+    // Validate AI configuration (GEMINI/GROK/OPENROUTER keys)
+    validateAiConfig();
+
     const { globalRateLimiter } = await initializeRateLimiters();
 
     app.use("/api", globalRateLimiter);
@@ -74,10 +78,14 @@ function validateEnvironment() {
         "JWT_SECRET",
         "GITHUB_CLIENT_ID",
         "GITHUB_CLIENT_SECRET",
-        "OPENROUTER_API_KEY",
     ];
 
     const missing = required.filter((key) => !process.env[key]);
+
+    // Require either GEMINI_API_KEY (new) or OPENROUTER_API_KEY (legacy)
+    if (!process.env.GEMINI_API_KEY && !process.env.OPENROUTER_API_KEY) {
+        missing.push("GEMINI_API_KEY or OPENROUTER_API_KEY");
+    }
 
     if (missing.length > 0) {
         throw new Error(`Missing required environment variables: ${missing.join(", ")}`);

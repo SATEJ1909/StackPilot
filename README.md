@@ -85,7 +85,8 @@ Requirements:
 - MongoDB
 - Redis
 - GitHub OAuth app
-- OpenRouter API key
+ - GitHub OAuth app
+ - Google Gemini API key (set `GEMINI_API_KEY`) — `OPENROUTER_API_KEY` is accepted as a fallback
 
 Install dependencies:
 
@@ -126,7 +127,8 @@ MONGO_URI=...
 JWT_SECRET=...
 GITHUB_CLIENT_ID=...
 GITHUB_CLIENT_SECRET=...
-OPENROUTER_API_KEY=...
+GEMINI_API_KEY=... # Google key for Gemini
+OPENROUTER_API_KEY=... # optional fallback
 REDIS_URL=...
 FRONTEND_URL=https://your-frontend-domain.com
 CORS_ORIGIN=https://your-frontend-domain.com
