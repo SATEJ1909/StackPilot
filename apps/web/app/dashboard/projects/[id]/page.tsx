@@ -17,6 +17,7 @@ import { useAuthToken } from "@/lib/auth";
 import { Header } from "@/app/components/header";
 import { Footer } from "@/app/components/footer";
 import { SkeletonCard, SkeletonErrorRow } from "@/app/components/skeleton";
+import { AnalyticsPanel } from "@/app/components/analytics-panel";
 import { Copy, FolderCode, Terminal, AlertTriangle, ArrowRight, Activity, Cpu } from "lucide-react";
 
 export default function ProjectDetailPage() {
@@ -52,7 +53,7 @@ initLogger({
 
   useEffect(() => {
     if (project) {
-      document.title = `${project.name} — StackPilot`;
+      document.title = `${project.name} â€” StackPilot`;
     }
   }, [project]);
 
@@ -198,6 +199,11 @@ initLogger({
                   <pre className="mt-5 overflow-x-auto rounded-xl bg-gray-900 p-4 text-sm leading-relaxed text-gray-100 shadow-inner">
                     <code>{snippet}</code>
                   </pre>
+                </motion.div>
+
+                {/* Analytics Charts */}
+                <motion.div variants={itemVariants}>
+                  <AnalyticsPanel errors={errors} />
                 </motion.div>
 
                 {/* Errors */}

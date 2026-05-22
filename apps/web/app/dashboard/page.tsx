@@ -20,6 +20,7 @@ import { Header } from "@/app/components/header";
 import { Footer } from "@/app/components/footer";
 import { MetricCard } from "@/app/components/metric-card";
 import { SkeletonErrorRow, SkeletonProjectItem } from "@/app/components/skeleton";
+import { AnalyticsPanel } from "@/app/components/analytics-panel";
 import { Plus, Search, Trash2, RefreshCw, Folder, Cpu, Copy, AlertTriangle } from "lucide-react";
 
 export default function DashboardPage() {
@@ -364,11 +365,14 @@ export default function DashboardPage() {
               </div>
 
               <div className="mt-6 grid gap-4 sm:grid-cols-3">
-                <MetricCard label="Error groups" value={String(filteredErrors.length)} />
-                <MetricCard label="Total events" value={String(totalEvents)} />
-                <MetricCard label="Affected routes" value={String(activeRoutes.size)} />
+                <MetricCard label="Error groups" value={String(filteredErrors.length)} description="Unique error signatures" />
+                <MetricCard label="Total events" value={String(totalEvents)} description="Cumulative occurrences" />
+                <MetricCard label="Affected routes" value={String(activeRoutes.size)} description="Distinct endpoints" />
               </div>
             </div>
+
+            {/* Analytics Charts */}
+            <AnalyticsPanel errors={filteredErrors} />
 
             {/* SDK setup */}
             {selectedProject && (
