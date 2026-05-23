@@ -1,6 +1,9 @@
+export const DEFAULT_ENDPOINT =
+  "https://stackpilot-oiys.onrender.com/api/v1/logs";
+
 export type LoggerConfig = {
   projectKey: string;
-  endpoint: string;
+  endpoint?: string;
   enabled?: boolean;
   debug?: boolean;
 };
@@ -15,7 +18,10 @@ export type ErrorPayload = {
 
 export type StackPilotErrorInput = unknown;
 
-let config: LoggerConfig | null = null;
+/** Internal resolved config where endpoint is always set. */
+type ResolvedConfig = Omit<LoggerConfig, "endpoint"> & { endpoint: string };
+
+let config: ResolvedConfig | null = null;
 let previousOnError: OnErrorEventHandler | null = null;
 let rejectionHandler: ((event: PromiseRejectionEvent) => void) | null = null;
 
@@ -135,7 +141,7 @@ export const captureError = logError;
 export const initLogger = (options: LoggerConfig) => {
   config = {
     ...options,
-    endpoint: normalizeEndpoint(options.endpoint),
+    endpoint: normalizeEndpoint(options.endpoint || DEFAULT_ENDPOINT),
   };
 
   if (!isConfigured()) {
@@ -193,3 +199,35 @@ export const resetLogger = () => {
     rejectionHandler = null;
   }
 };
+
+/**
+ * One-liner setup — just pass your project key.
+ *
+ * ```ts
+ * import { init } from "stackpilot-sdk-satej";
+ * init("YOUR_PROJECT_KEY");
+ * ```
+ */
+export const init = (
+  projectKey: string,
+  options?: Omit<LoggerConfig, "projectKey">,
+) => {
+  return initLogger({ projectKey, ...options });
+};
+
+// ---------------------------------------------------------------------------
+// Auto-init from <script> tag:  data-project-key="..."  (and optional
+// data-endpoint="..." / data-debug)
+// ---------------------------------------------------------------------------
+if (typeof document !== "undefined" && document.currentScript) {
+  const script = document.currentScript as HTMLScriptElement;
+  const key = script.getAttribute("data-project-key");
+
+  if (key) {
+    init(key, {
+      endpoint:
+        script.getAttribute("data-endpoint") || undefined,
+      debug: script.getAttribute("data-debug") === "true",
+    });
+  }
+}

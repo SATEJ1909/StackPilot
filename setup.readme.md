@@ -21,22 +21,15 @@ Published SDK package: stackpilot-sdk-satej
 npm install stackpilot-sdk-satej
 ```
 
-or:
-
-```sh
-pnpm add stackpilot-sdk-satej
-```
-
 4. Initialize the SDK once in browser/client code:
 
 ```ts
-import { initLogger } from "stackpilot-sdk-satej";
+import { init } from "stackpilot-sdk-satej";
 
-initLogger({
-  projectKey: "YOUR_PROJECT_KEY",
-  endpoint: "https://stackpilot-oiys.onrender.com/api/v1/logs",
-});
+init("YOUR_PROJECT_KEY");
 ```
+
+That's it — the endpoint defaults to the live StackPilot API.
 
 5. Trigger a test error and confirm it appears in the dashboard.
 
@@ -53,29 +46,36 @@ logError(new Error("Checkout failed"));
 captureError(new Error("Payment retry failed"));
 ```
 
+### Script Tag (zero JS code)
+
+For apps without a bundler, drop a script tag into any HTML page:
+
+```html
+<script
+  src="https://unpkg.com/stackpilot-sdk-satej"
+  data-project-key="YOUR_PROJECT_KEY"
+></script>
+```
+
 ## Next.js Example
 
-Add these environment variables to your app:
+Add your project key to `.env.local`:
 
 ```env
 NEXT_PUBLIC_STACKPILOT_PROJECT_KEY=your_project_key
-NEXT_PUBLIC_STACKPILOT_ENDPOINT=https://stackpilot-oiys.onrender.com/api/v1/logs
 ```
 
-Initialize in a client component or browser-only entry file:
+Create a small client component:
 
 ```tsx
 "use client";
 
 import { useEffect } from "react";
-import { initLogger } from "stackpilot-sdk-satej";
+import { init } from "stackpilot-sdk-satej";
 
 export function StackPilotProvider() {
   useEffect(() => {
-    return initLogger({
-      projectKey: process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!,
-      endpoint: process.env.NEXT_PUBLIC_STACKPILOT_ENDPOINT!,
-    });
+    return init(process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!);
   }, []);
 
   return null;
@@ -219,7 +219,7 @@ npm publish --access public
 - Dashboard can sign in with GitHub.
 - User can create a project.
 - Project page shows a project key.
-- SDK snippet uses `https://stackpilot-oiys.onrender.com/api/v1/logs`.
+- SDK snippet uses `init("YOUR_PROJECT_KEY")` or the script tag.
 - Customer app sends a `POST` request to `/api/v1/logs`.
 - Dashboard shows grouped errors.
 - AI analysis completes and updates the dashboard.
@@ -230,9 +230,9 @@ If logs do not appear:
 
 1. Confirm the SDK is initialized in browser code, not server-only code.
 2. Confirm the project key exists in StackPilot.
-3. Confirm the endpoint is exactly `https://stackpilot-oiys.onrender.com/api/v1/logs`.
+3. If using a custom endpoint, confirm it is correct. The default endpoint (`https://stackpilot-oiys.onrender.com/api/v1/logs`) is used automatically.
 4. Check the browser Network tab for CORS errors. The `/api/v1/logs` endpoint accepts any origin — CORS errors on this route indicate a network or URL misconfiguration, not an origin restriction.
-5. Set `debug: true` in `initLogger`.
+5. Enable debug mode: `init("KEY", { debug: true })`.
 6. Check API logs for queue, MongoDB, or validation errors.
 
 If GitHub login fails:

@@ -17,23 +17,78 @@ npm install stackpilot-sdk-satej
 pnpm add stackpilot-sdk-satej
 ```
 
-## Setup
-
-Initialize the SDK once in browser/client code.
+## Quick Start (one line)
 
 ```ts
-import { initLogger } from "stackpilot-sdk-satej";
+import { init } from "stackpilot-sdk-satej";
 
-initLogger({
-  projectKey: "YOUR_PROJECT_KEY",
-  endpoint: "https://stackpilot-oiys.onrender.com/api/v1/logs",
-});
+init("YOUR_PROJECT_KEY");
 ```
 
-The SDK automatically captures:
+That's it. The SDK automatically:
 
-- uncaught browser errors from `window.onerror`
-- unhandled promise rejections
+- connects to the StackPilot API
+- captures uncaught browser errors (`window.onerror`)
+- captures unhandled promise rejections
+
+## Script Tag (zero JS code)
+
+Drop this into any HTML page — no bundler needed:
+
+```html
+<script
+  src="https://unpkg.com/stackpilot-sdk-satej"
+  data-project-key="YOUR_PROJECT_KEY"
+></script>
+```
+
+Optional attributes: `data-endpoint="..."`, `data-debug="true"`.
+
+## Auto-Init (framework-friendly)
+
+Add a meta tag or global variable, then import the auto module:
+
+```html
+<meta name="stackpilot-key" content="YOUR_PROJECT_KEY" />
+```
+
+```ts
+import "stackpilot-sdk-satej/auto";
+```
+
+Or set the global before importing:
+
+```ts
+window.__STACKPILOT_PROJECT_KEY__ = "YOUR_PROJECT_KEY";
+import "stackpilot-sdk-satej/auto";
+```
+
+## Next.js Setup
+
+Add your project key to `.env.local`:
+
+```env
+NEXT_PUBLIC_STACKPILOT_PROJECT_KEY=your_project_key
+```
+
+Create a small client component:
+
+```tsx
+"use client";
+
+import { useEffect } from "react";
+import { init } from "stackpilot-sdk-satej";
+
+export function StackPilotProvider() {
+  useEffect(() => {
+    return init(process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!);
+  }, []);
+
+  return null;
+}
+```
+
+Render `<StackPilotProvider />` once near your app root.
 
 ## Manual Logging
 
@@ -49,71 +104,41 @@ try {
 captureError(new Error("Checkout failed"));
 ```
 
-## Next.js Setup
+## Full Options
 
-Add environment variables:
-
-```env
-NEXT_PUBLIC_STACKPILOT_PROJECT_KEY=your_project_key
-NEXT_PUBLIC_STACKPILOT_ENDPOINT=https://stackpilot-oiys.onrender.com/api/v1/logs
-```
-
-Create a small client component:
-
-```tsx
-"use client";
-
-import { useEffect } from "react";
-import { initLogger } from "stackpilot-sdk-satej";
-
-export function StackPilotProvider() {
-  useEffect(() => {
-    return initLogger({
-      projectKey: process.env.NEXT_PUBLIC_STACKPILOT_PROJECT_KEY!,
-      endpoint: process.env.NEXT_PUBLIC_STACKPILOT_ENDPOINT!,
-    });
-  }, []);
-
-  return null;
-}
-```
-
-Render `<StackPilotProvider />` once near your app root.
-
-## Options
+For advanced use, `initLogger` gives you full control:
 
 ```ts
-type LoggerConfig = {
-  projectKey: string;
-  endpoint: string;
-  enabled?: boolean;
-  debug?: boolean;
-};
+import { initLogger } from "stackpilot-sdk-satej";
+
+initLogger({
+  projectKey: "YOUR_PROJECT_KEY",
+  endpoint: "https://your-custom-endpoint.com/api/v1/logs",
+  enabled: true,
+  debug: true,
+});
 ```
 
-- `projectKey`: project key from the StackPilot dashboard.
-- `endpoint`: full log ingestion endpoint, ending in `/api/v1/logs`.
-- `enabled`: set to `false` to disable capture without removing setup code.
-- `debug`: set to `true` to print SDK warnings in the browser console.
+| Option       | Type      | Default                     | Description                                   |
+| ------------ | --------- | --------------------------- | --------------------------------------------- |
+| `projectKey` | `string`  | **required**                | Project key from the StackPilot dashboard      |
+| `endpoint`   | `string?` | `https://stackpilot-oiys.onrender.com/api/v1/logs` | Log ingestion endpoint |
+| `enabled`    | `boolean?`| `true`                      | Set `false` to disable without removing code   |
+| `debug`      | `boolean?`| `false`                     | Print SDK warnings in the browser console      |
 
 ## Cleanup
 
-`initLogger` returns a cleanup function.
+Both `init` and `initLogger` return a cleanup function:
 
 ```ts
-const cleanup = initLogger({
-  projectKey: "YOUR_PROJECT_KEY",
-  endpoint: "https://stackpilot-oiys.onrender.com/api/v1/logs",
-});
-
+const cleanup = init("YOUR_PROJECT_KEY");
 cleanup();
 ```
 
-You can also call:
+Or call `resetLogger()` directly:
 
 ```ts
 import { resetLogger } from "stackpilot-sdk-satej";
-
 resetLogger();
 ```
 
@@ -131,8 +156,7 @@ Then open your StackPilot dashboard and check the selected project.
 
 If logs do not appear:
 
-- confirm the endpoint is `https://stackpilot-oiys.onrender.com/api/v1/logs`
 - confirm the project key exists in your StackPilot dashboard
 - confirm your app runs the SDK in browser/client code
-- confirm the backend CORS config allows your frontend origin
 - enable `debug: true` and check the browser console
+- if using a custom endpoint, confirm it matches your API

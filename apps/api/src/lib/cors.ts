@@ -72,8 +72,10 @@ export const createCorsOptions = (): CorsOptions => {
 
       callback(new Error(`Origin ${origin} is not allowed by CORS`));
     },
+    credentials: true,
     methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
+    maxAge: 86400,
   };
 };
 
@@ -85,6 +87,8 @@ export const createCorsOptions = (): CorsOptions => {
  */
 export const createOpenCorsOptions = (): CorsOptions => ({
   origin: "*",
+  credentials: false,
   methods: ["POST", "OPTIONS"],
   allowedHeaders: ["Content-Type"],
+  maxAge: 86400,
 });

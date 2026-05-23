@@ -47,21 +47,12 @@ Install the SDK:
 npm install stackpilot-sdk-satej
 ```
 
-or:
-
-```sh
-pnpm add stackpilot-sdk-satej
-```
-
 Initialize it once in browser/client code:
 
 ```ts
-import { initLogger } from "stackpilot-sdk-satej";
+import { init } from "stackpilot-sdk-satej";
 
-initLogger({
-  projectKey: "YOUR_PROJECT_KEY",
-  endpoint: "https://stackpilot-oiys.onrender.com/api/v1/logs",
-});
+init("YOUR_PROJECT_KEY");
 ```
 
 Manual logging:
@@ -75,6 +66,8 @@ try {
   logError(error);
 }
 ```
+
+See [sdk/README.md](./sdk/README.md) for script tag setup, auto-init, Next.js integration, and advanced options.
 
 ## Local Development
 

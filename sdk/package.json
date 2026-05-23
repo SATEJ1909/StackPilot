@@ -1,6 +1,6 @@
 {
   "name": "stackpilot-sdk-satej",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Browser error logging SDK for StackPilot.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,6 +9,11 @@
       "types": "./dist/index.d.ts",
       "require": "./dist/index.js",
       "default": "./dist/index.js"
+    },
+    "./auto": {
+      "types": "./dist/auto.d.ts",
+      "require": "./dist/auto.js",
+      "default": "./dist/auto.js"
     }
   },
   "files": [

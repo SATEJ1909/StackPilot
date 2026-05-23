@@ -24,14 +24,23 @@ app.set('trust proxy', 1);
 app.disable("x-powered-by");
 app.use(express.json());
 
-// Public SDK ingest endpoint — open CORS so any third-party app can report errors.
-// Scoped to POST only (the SDK ingest). The authenticated GET routes on this path
-// inherit the restrictive CORS policy below. Security = projectKey + rate limiting.
-app.post("/api/v1/logs", cors(createOpenCorsOptions()));
-app.options("/api/v1/logs", cors(createOpenCorsOptions())); // Handle preflight
+// Unified CORS middleware:
+// - POST/OPTIONS on /api/v1/logs → open CORS (SDK ingest from any origin)
+// - Everything else → restricted to configured frontend origins
+const openCors = cors(createOpenCorsOptions());
+const restrictedCors = cors(createCorsOptions());
 
-// All other routes — restricted to configured frontend origin(s) only.
-app.use(cors(createCorsOptions()));
+app.use((req, res, next) => {
+  const isLogIngest =
+    req.path === "/api/v1/logs" &&
+    (req.method === "POST" || req.method === "OPTIONS");
+
+  if (isLogIngest) {
+    openCors(req, res, next);
+  } else {
+    restrictedCors(req, res, next);
+  }
+});
 
 // Apply global rate limiter
 app.use("/api/v1/auth", AuthRouter);
