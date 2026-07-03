@@ -12,6 +12,7 @@ const SEVERITY_CONFIG = {
   high: { label: "High", color: "#ef4444" },
   medium: { label: "Medium", color: "#f59e0b" },
   low: { label: "Low", color: "#10b981" },
+  unanalyzed: { label: "Unanalyzed", color: "#6b7280" },
 };
 
 interface TooltipPayload {
@@ -36,9 +37,13 @@ function CustomTooltip({ active, payload }: CustomTooltipProps) {
 
 export function SeverityDonut({ errors }: Props) {
   const data = useMemo(() => {
-    const counts = { high: 0, medium: 0, low: 0 };
+    const counts = { high: 0, medium: 0, low: 0, unanalyzed: 0 };
     errors.forEach((e) => {
-      if (e.severity in counts) counts[e.severity]++;
+      if (e.aiAnalyzed !== "done") {
+        counts.unanalyzed++;
+      } else if (e.severity in counts) {
+        counts[e.severity]++;
+      }
     });
     return (Object.entries(counts) as [keyof typeof SEVERITY_CONFIG, number][])
       .filter(([, v]) => v > 0)

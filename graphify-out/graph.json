@@ -27,7 +27,7 @@
       "source_file": "apps/api/src/index.ts",
       "source_location": "L17",
       "id": "src_index_app",
-      "community": 8,
+      "community": 3,
       "norm_label": "app"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_model_ts",
-      "community": 10,
+      "community": 15,
       "norm_label": "auth.model.ts"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L3",
       "id": "auth_auth_model_userschema",
-      "community": 10,
+      "community": 15,
       "norm_label": "userschema"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L10",
       "id": "auth_auth_model_authproviderschema",
-      "community": 10,
+      "community": 15,
       "norm_label": "authproviderschema"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L19",
       "id": "auth_auth_model_usermodel",
-      "community": 10,
+      "community": 15,
       "norm_label": "usermodel"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "apps/api/src/features/auth/auth.model.ts",
       "source_location": "L20",
       "id": "auth_auth_model_authprovider",
-      "community": 10,
+      "community": 15,
       "norm_label": "authprovider"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_auth_auth_service_ts",
-      "community": 10,
+      "community": 15,
       "norm_label": "auth.service.ts"
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L6",
       "id": "auth_auth_service_createoauthstate",
-      "community": 10,
+      "community": 15,
       "norm_label": "createoauthstate()"
     },
     {
@@ -225,7 +225,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L10",
       "id": "auth_auth_service_getgithubauthurl",
-      "community": 10,
+      "community": 15,
       "norm_label": "getgithubauthurl()"
     },
     {
@@ -234,7 +234,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L20",
       "id": "auth_auth_service_handlegithubcallback",
-      "community": 10,
+      "community": 15,
       "norm_label": "handlegithubcallback()"
     },
     {
@@ -243,7 +243,7 @@
       "source_file": "apps/api/src/features/auth/auth.service.ts",
       "source_location": "L99",
       "id": "auth_auth_service_encrypttoken",
-      "community": 10,
+      "community": 15,
       "norm_label": "encrypttoken()"
     },
     {
@@ -364,6 +364,24 @@
       "norm_label": "analyzeerrorhandler()"
     },
     {
+      "label": "getErrorTrendHandler()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L130",
+      "id": "error_group_error_controller_geterrortrendhandler",
+      "community": 2,
+      "norm_label": "geterrortrendhandler()"
+    },
+    {
+      "label": "getTopRoutesHandler()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L147",
+      "id": "error_group_error_controller_gettoprouteshandler",
+      "community": 2,
+      "norm_label": "gettoprouteshandler()"
+    },
+    {
       "label": "error.model.ts",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.model.ts",
@@ -403,7 +421,7 @@
       "label": "ErrorRouter",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.routes.ts",
-      "source_location": "L6",
+      "source_location": "L11",
       "id": "error_group_error_routes_errorrouter",
       "community": 2,
       "norm_label": "errorrouter"
@@ -421,7 +439,7 @@
       "label": "toObjectId()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.service.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "id": "error_group_error_service_toobjectid",
       "community": 2,
       "norm_label": "toobjectid()"
@@ -430,7 +448,7 @@
       "label": "getErrorGroups()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.service.ts",
-      "source_location": "L13",
+      "source_location": "L14",
       "id": "error_group_error_service_geterrorgroups",
       "community": 2,
       "norm_label": "geterrorgroups()"
@@ -439,10 +457,28 @@
       "label": "getErrorGroup()",
       "file_type": "code",
       "source_file": "apps/api/src/features/error-group/error.service.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "error_group_error_service_geterrorgroup",
       "community": 2,
       "norm_label": "geterrorgroup()"
+    },
+    {
+      "label": "getErrorTrend()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L66",
+      "id": "error_group_error_service_geterrortrend",
+      "community": 2,
+      "norm_label": "geterrortrend()"
+    },
+    {
+      "label": "getTopRoutes()",
+      "file_type": "code",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L112",
+      "id": "error_group_error_service_gettoproutes",
+      "community": 2,
+      "norm_label": "gettoproutes()"
     },
     {
       "label": "logs.controller.ts",
@@ -450,7 +486,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_controller_ts",
-      "community": 1,
+      "community": 2,
       "norm_label": "logs.controller.ts"
     },
     {
@@ -459,7 +495,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L6",
       "id": "logs_logs_controller_processloghandler",
-      "community": 1,
+      "community": 2,
       "norm_label": "processloghandler()"
     },
     {
@@ -468,7 +504,7 @@
       "source_file": "apps/api/src/features/logs/logs.controller.ts",
       "source_location": "L34",
       "id": "logs_logs_controller_getlogshandler",
-      "community": 1,
+      "community": 2,
       "norm_label": "getlogshandler()"
     },
     {
@@ -477,7 +513,7 @@
       "source_file": "apps/api/src/features/logs/logs.model.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_model_ts",
-      "community": 1,
+      "community": 2,
       "norm_label": "logs.model.ts"
     },
     {
@@ -486,16 +522,16 @@
       "source_file": "apps/api/src/features/logs/logs.model.ts",
       "source_location": "L3",
       "id": "logs_logs_model_logschema",
-      "community": 1,
+      "community": 2,
       "norm_label": "logschema"
     },
     {
       "label": "LogModel",
       "file_type": "code",
       "source_file": "apps/api/src/features/logs/logs.model.ts",
-      "source_location": "L12",
+      "source_location": "L14",
       "id": "logs_logs_model_logmodel",
-      "community": 1,
+      "community": 2,
       "norm_label": "logmodel"
     },
     {
@@ -504,7 +540,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_routes_ts",
-      "community": 1,
+      "community": 2,
       "norm_label": "logs.routes.ts"
     },
     {
@@ -513,7 +549,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L6",
       "id": "logs_logs_routes_logsrouter",
-      "community": 1,
+      "community": 2,
       "norm_label": "logsrouter"
     },
     {
@@ -522,7 +558,7 @@
       "source_file": "apps/api/src/features/logs/logs.routes.ts",
       "source_location": "L8",
       "id": "logs_logs_routes_logratelimiter",
-      "community": 1,
+      "community": 2,
       "norm_label": "logratelimiter"
     },
     {
@@ -531,7 +567,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_logs_logs_service_ts",
-      "community": 1,
+      "community": 2,
       "norm_label": "logs.service.ts"
     },
     {
@@ -540,7 +576,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L8",
       "id": "logs_logs_service_processlog",
-      "community": 1,
+      "community": 2,
       "norm_label": "processlog()"
     },
     {
@@ -549,7 +585,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L128",
       "id": "logs_logs_service_parsetimestamp",
-      "community": 1,
+      "community": 2,
       "norm_label": "parsetimestamp()"
     },
     {
@@ -558,7 +594,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L138",
       "id": "logs_logs_service_runbackgroundanalysis",
-      "community": 1,
+      "community": 2,
       "norm_label": "runbackgroundanalysis()"
     },
     {
@@ -567,7 +603,7 @@
       "source_file": "apps/api/src/features/logs/logs.service.ts",
       "source_location": "L164",
       "id": "logs_logs_service_getlogsbyerrorgroup",
-      "community": 1,
+      "community": 2,
       "norm_label": "getlogsbyerrorgroup()"
     },
     {
@@ -576,7 +612,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_controller_ts",
-      "community": 2,
+      "community": 10,
       "norm_label": "project.controller.ts"
     },
     {
@@ -585,7 +621,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L4",
       "id": "project_project_controller_createprojecthandler",
-      "community": 2,
+      "community": 10,
       "norm_label": "createprojecthandler()"
     },
     {
@@ -594,7 +630,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L39",
       "id": "project_project_controller_getprojectshandler",
-      "community": 2,
+      "community": 10,
       "norm_label": "getprojectshandler()"
     },
     {
@@ -603,7 +639,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L53",
       "id": "project_project_controller_isvalidprojectname",
-      "community": 2,
+      "community": 10,
       "norm_label": "isvalidprojectname()"
     },
     {
@@ -612,7 +648,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L57",
       "id": "project_project_controller_isvalidurl",
-      "community": 2,
+      "community": 10,
       "norm_label": "isvalidurl()"
     },
     {
@@ -621,7 +657,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L70",
       "id": "project_project_controller_normalizepositiveint",
-      "community": 2,
+      "community": 10,
       "norm_label": "normalizepositiveint()"
     },
     {
@@ -630,7 +666,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L85",
       "id": "project_project_controller_getprojectbyidhandler",
-      "community": 2,
+      "community": 10,
       "norm_label": "getprojectbyidhandler()"
     },
     {
@@ -639,7 +675,7 @@
       "source_file": "apps/api/src/features/project/project.controller.ts",
       "source_location": "L105",
       "id": "project_project_controller_deleteprojectbyidhandler",
-      "community": 2,
+      "community": 10,
       "norm_label": "deleteprojectbyidhandler()"
     },
     {
@@ -675,7 +711,7 @@
       "source_file": "apps/api/src/features/project/project.routes.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_routes_ts",
-      "community": 2,
+      "community": 10,
       "norm_label": "project.routes.ts"
     },
     {
@@ -684,7 +720,7 @@
       "source_file": "apps/api/src/features/project/project.routes.ts",
       "source_location": "L5",
       "id": "project_project_routes_projectrouter",
-      "community": 2,
+      "community": 10,
       "norm_label": "projectrouter"
     },
     {
@@ -693,7 +729,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L1",
       "id": "apps_api_src_features_project_project_service_ts",
-      "community": 2,
+      "community": 10,
       "norm_label": "project.service.ts"
     },
     {
@@ -702,7 +738,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L7",
       "id": "project_project_service_generateprojectkey",
-      "community": 2,
+      "community": 10,
       "norm_label": "generateprojectkey()"
     },
     {
@@ -711,7 +747,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L11",
       "id": "project_project_service_toobjectid",
-      "community": 2,
+      "community": 10,
       "norm_label": "toobjectid()"
     },
     {
@@ -720,7 +756,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L20",
       "id": "project_project_service_createproject",
-      "community": 2,
+      "community": 10,
       "norm_label": "createproject()"
     },
     {
@@ -729,7 +765,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L33",
       "id": "project_project_service_getprojects",
-      "community": 2,
+      "community": 10,
       "norm_label": "getprojects()"
     },
     {
@@ -738,7 +774,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L61",
       "id": "project_project_service_getprojectbyid",
-      "community": 2,
+      "community": 10,
       "norm_label": "getprojectbyid()"
     },
     {
@@ -747,7 +783,7 @@
       "source_file": "apps/api/src/features/project/project.service.ts",
       "source_location": "L74",
       "id": "project_project_service_deleteprojectbyid",
-      "community": 2,
+      "community": 10,
       "norm_label": "deleteprojectbyid()"
     },
     {
@@ -846,7 +882,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L1",
       "id": "apps_api_src_lib_geminiclient_test_ts",
-      "community": 9,
+      "community": 1,
       "norm_label": "geminiclient.test.ts"
     },
     {
@@ -855,7 +891,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L18",
       "id": "lib_geminiclient_test_geminimock",
-      "community": 9,
+      "community": 1,
       "norm_label": "geminimock()"
     },
     {
@@ -864,7 +900,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L28",
       "id": "lib_geminiclient_test_openroutermock",
-      "community": 9,
+      "community": 1,
       "norm_label": "openroutermock()"
     },
     {
@@ -873,7 +909,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L40",
       "id": "lib_geminiclient_test_fetchmock",
-      "community": 9,
+      "community": 1,
       "norm_label": "fetchmock"
     },
     {
@@ -882,7 +918,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L49",
       "id": "lib_geminiclient_test_calledurl",
-      "community": 9,
+      "community": 1,
       "norm_label": "calledurl"
     },
     {
@@ -891,7 +927,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L62",
       "id": "lib_geminiclient_test_opts",
-      "community": 9,
+      "community": 1,
       "norm_label": "opts"
     },
     {
@@ -900,7 +936,7 @@
       "source_file": "apps/api/src/lib/geminiClient.test.ts",
       "source_location": "L63",
       "id": "lib_geminiclient_test_sentbody",
-      "community": 9,
+      "community": 1,
       "norm_label": "sentbody"
     },
     {
@@ -909,7 +945,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L1",
       "id": "apps_api_src_lib_geminiclient_ts",
-      "community": 9,
+      "community": 1,
       "norm_label": "geminiclient.ts"
     },
     {
@@ -918,7 +954,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L12",
       "id": "lib_geminiclient_callmodeloptions",
-      "community": 9,
+      "community": 1,
       "norm_label": "callmodeloptions"
     },
     {
@@ -927,7 +963,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L16",
       "id": "lib_geminiclient_modelresult",
-      "community": 9,
+      "community": 1,
       "norm_label": "modelresult"
     },
     {
@@ -936,7 +972,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L32",
       "id": "lib_geminiclient_gemini_models",
-      "community": 9,
+      "community": 1,
       "norm_label": "gemini_models"
     },
     {
@@ -945,7 +981,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L38",
       "id": "lib_geminiclient_callgemini",
-      "community": 9,
+      "community": 1,
       "norm_label": "callgemini()"
     },
     {
@@ -954,7 +990,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L106",
       "id": "lib_geminiclient_openrouter_models",
-      "community": 9,
+      "community": 1,
       "norm_label": "openrouter_models"
     },
     {
@@ -963,7 +999,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L112",
       "id": "lib_geminiclient_callopenroutermodel",
-      "community": 9,
+      "community": 1,
       "norm_label": "callopenroutermodel()"
     },
     {
@@ -972,7 +1008,7 @@
       "source_file": "apps/api/src/lib/geminiClient.ts",
       "source_location": "L175",
       "id": "lib_geminiclient_callmodel",
-      "community": 9,
+      "community": 1,
       "norm_label": "callmodel()"
     },
     {
@@ -1116,7 +1152,7 @@
       "source_file": "apps/api/src/lib/queue.ts",
       "source_location": "L21",
       "id": "lib_queue_addlogjob",
-      "community": 1,
+      "community": 2,
       "norm_label": "addlogjob()"
     },
     {
@@ -1152,7 +1188,7 @@
       "source_file": "apps/api/src/lib/socket.ts",
       "source_location": "L36",
       "id": "lib_socket_emitanalysisupdate",
-      "community": 1,
+      "community": 2,
       "norm_label": "emitanalysisupdate()"
     },
     {
@@ -1179,7 +1215,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L1",
       "id": "apps_api_src_middleware_ratelimit_ts",
-      "community": 1,
+      "community": 2,
       "norm_label": "ratelimit.ts"
     },
     {
@@ -1188,7 +1224,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L3",
       "id": "middleware_ratelimit_ratelimitentry",
-      "community": 1,
+      "community": 2,
       "norm_label": "ratelimitentry"
     },
     {
@@ -1197,7 +1233,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L8",
       "id": "middleware_ratelimit_ratelimitoptions",
-      "community": 1,
+      "community": 2,
       "norm_label": "ratelimitoptions"
     },
     {
@@ -1206,7 +1242,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L14",
       "id": "middleware_ratelimit_buckets",
-      "community": 1,
+      "community": 2,
       "norm_label": "buckets"
     },
     {
@@ -1215,7 +1251,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L16",
       "id": "middleware_ratelimit_createratelimiter",
-      "community": 1,
+      "community": 2,
       "norm_label": "createratelimiter()"
     },
     {
@@ -1224,7 +1260,7 @@
       "source_file": "apps/api/src/middleware/rateLimit.ts",
       "source_location": "L46",
       "id": "middleware_ratelimit_now",
-      "community": 1,
+      "community": 2,
       "norm_label": "now"
     },
     {
@@ -1278,7 +1314,7 @@
       "source_file": "apps/web/eslint.config.mjs",
       "source_location": "L1",
       "id": "apps_web_eslint_config_mjs",
-      "community": 15,
+      "community": 39,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -1287,7 +1323,7 @@
       "source_file": "apps/web/eslint.config.mjs",
       "source_location": "L5",
       "id": "web_eslint_config_eslintconfig",
-      "community": 15,
+      "community": 39,
       "norm_label": "eslintconfig"
     },
     {
@@ -1296,7 +1332,7 @@
       "source_file": "apps/web/next-env.d.ts",
       "source_location": "L1",
       "id": "apps_web_next_env_d_ts",
-      "community": 23,
+      "community": 63,
       "norm_label": "next-env.d.ts"
     },
     {
@@ -1305,7 +1341,7 @@
       "source_file": "apps/web/next.config.ts",
       "source_location": "L1",
       "id": "apps_web_next_config_ts",
-      "community": 16,
+      "community": 40,
       "norm_label": "next.config.ts"
     },
     {
@@ -1314,7 +1350,7 @@
       "source_file": "apps/web/next.config.ts",
       "source_location": "L4",
       "id": "web_next_config_nextconfig",
-      "community": 16,
+      "community": 40,
       "norm_label": "nextconfig"
     },
     {
@@ -1341,7 +1377,7 @@
       "source_file": "apps/web/app/error.tsx",
       "source_location": "L1",
       "id": "apps_web_app_error_tsx",
-      "community": 17,
+      "community": 41,
       "norm_label": "error.tsx"
     },
     {
@@ -1350,7 +1386,7 @@
       "source_file": "apps/web/app/error.tsx",
       "source_location": "L6",
       "id": "app_error_globalerror",
-      "community": 17,
+      "community": 41,
       "norm_label": "globalerror()"
     },
     {
@@ -1359,7 +1395,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L1",
       "id": "apps_web_app_layout_tsx",
-      "community": 13,
+      "community": 27,
       "norm_label": "layout.tsx"
     },
     {
@@ -1368,7 +1404,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L4",
       "id": "app_layout_metadata",
-      "community": 13,
+      "community": 27,
       "norm_label": "metadata"
     },
     {
@@ -1377,7 +1413,7 @@
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L9",
       "id": "app_layout_rootlayout",
-      "community": 13,
+      "community": 27,
       "norm_label": "rootlayout()"
     },
     {
@@ -1386,7 +1422,7 @@
       "source_file": "apps/web/app/not-found.tsx",
       "source_location": "L1",
       "id": "apps_web_app_not_found_tsx",
-      "community": 18,
+      "community": 42,
       "norm_label": "not-found.tsx"
     },
     {
@@ -1395,7 +1431,7 @@
       "source_file": "apps/web/app/not-found.tsx",
       "source_location": "L3",
       "id": "app_not_found_notfound",
-      "community": 18,
+      "community": 42,
       "norm_label": "notfound()"
     },
     {
@@ -1519,7 +1555,7 @@
       "label": "cardVariants",
       "file_type": "code",
       "source_file": "apps/web/app/components/analytics-panel.tsx",
-      "source_location": "L15",
+      "source_location": "L17",
       "id": "components_analytics_panel_cardvariants",
       "community": 6,
       "norm_label": "cardvariants"
@@ -1528,7 +1564,7 @@
       "label": "ChartCardProps",
       "file_type": "code",
       "source_file": "apps/web/app/components/analytics-panel.tsx",
-      "source_location": "L24",
+      "source_location": "L26",
       "id": "components_analytics_panel_chartcardprops",
       "community": 6,
       "norm_label": "chartcardprops"
@@ -1537,7 +1573,7 @@
       "label": "ChartCard()",
       "file_type": "code",
       "source_file": "apps/web/app/components/analytics-panel.tsx",
-      "source_location": "L33",
+      "source_location": "L35",
       "id": "components_analytics_panel_chartcard",
       "community": 6,
       "norm_label": "chartcard()"
@@ -1546,7 +1582,7 @@
       "label": "AnalyticsPanel()",
       "file_type": "code",
       "source_file": "apps/web/app/components/analytics-panel.tsx",
-      "source_location": "L56",
+      "source_location": "L58",
       "id": "components_analytics_panel_analyticspanel",
       "community": 0,
       "norm_label": "analyticspanel()"
@@ -1663,7 +1699,7 @@
       "label": "MetricCard()",
       "file_type": "code",
       "source_file": "apps/web/app/components/metric-card.tsx",
-      "source_location": "L35",
+      "source_location": "L38",
       "id": "components_metric_card_metriccard",
       "community": 0,
       "norm_label": "metriccard()"
@@ -1798,7 +1834,7 @@
       "label": "Props",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L15",
+      "source_location": "L14",
       "id": "charts_error_trend_chart_props",
       "community": 6,
       "norm_label": "props"
@@ -1807,7 +1843,7 @@
       "label": "TooltipPayload",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L19",
+      "source_location": "L18",
       "id": "charts_error_trend_chart_tooltippayload",
       "community": 6,
       "norm_label": "tooltippayload"
@@ -1816,7 +1852,7 @@
       "label": "CustomTooltipProps",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L24",
+      "source_location": "L23",
       "id": "charts_error_trend_chart_customtooltipprops",
       "community": 6,
       "norm_label": "customtooltipprops"
@@ -1825,7 +1861,7 @@
       "label": "CustomTooltip()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L30",
+      "source_location": "L29",
       "id": "charts_error_trend_chart_customtooltip",
       "community": 6,
       "norm_label": "customtooltip()"
@@ -1834,7 +1870,7 @@
       "label": "ErrorTrendChart()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L42",
+      "source_location": "L41",
       "id": "charts_error_trend_chart_errortrendchart",
       "community": 6,
       "norm_label": "errortrendchart()"
@@ -1852,7 +1888,7 @@
       "label": "Props",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
-      "source_location": "L15",
+      "source_location": "L14",
       "id": "charts_route_bar_chart_props",
       "community": 6,
       "norm_label": "props"
@@ -1861,7 +1897,7 @@
       "label": "TooltipPayload",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
-      "source_location": "L19",
+      "source_location": "L18",
       "id": "charts_route_bar_chart_tooltippayload",
       "community": 6,
       "norm_label": "tooltippayload"
@@ -1870,7 +1906,7 @@
       "label": "CustomTooltipProps",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
-      "source_location": "L23",
+      "source_location": "L22",
       "id": "charts_route_bar_chart_customtooltipprops",
       "community": 6,
       "norm_label": "customtooltipprops"
@@ -1879,7 +1915,7 @@
       "label": "CustomTooltip()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
-      "source_location": "L29",
+      "source_location": "L28",
       "id": "charts_route_bar_chart_customtooltip",
       "community": 6,
       "norm_label": "customtooltip()"
@@ -1888,7 +1924,7 @@
       "label": "RouteBarChart()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
-      "source_location": "L39",
+      "source_location": "L38",
       "id": "charts_route_bar_chart_routebarchart",
       "community": 6,
       "norm_label": "routebarchart()"
@@ -1924,7 +1960,7 @@
       "label": "TooltipPayload",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/severity-donut.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "id": "charts_severity_donut_tooltippayload",
       "community": 6,
       "norm_label": "tooltippayload"
@@ -1933,7 +1969,7 @@
       "label": "CustomTooltipProps",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/severity-donut.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "id": "charts_severity_donut_customtooltipprops",
       "community": 6,
       "norm_label": "customtooltipprops"
@@ -1942,7 +1978,7 @@
       "label": "CustomTooltip()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/severity-donut.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "charts_severity_donut_customtooltip",
       "community": 6,
       "norm_label": "customtooltip()"
@@ -1951,7 +1987,7 @@
       "label": "SeverityDonut()",
       "file_type": "code",
       "source_file": "apps/web/app/components/charts/severity-donut.tsx",
-      "source_location": "L37",
+      "source_location": "L38",
       "id": "charts_severity_donut_severitydonut",
       "community": 6,
       "norm_label": "severitydonut()"
@@ -1969,7 +2005,7 @@
       "label": "DashboardPage()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/page.tsx",
-      "source_location": "L26",
+      "source_location": "L28",
       "id": "dashboard_page_dashboardpage",
       "community": 0,
       "norm_label": "dashboardpage()"
@@ -1978,7 +2014,7 @@
       "label": "getSdkSnippet()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/page.tsx",
-      "source_location": "L433",
+      "source_location": "L453",
       "id": "dashboard_page_getsdksnippet",
       "community": 0,
       "norm_label": "getsdksnippet()"
@@ -1987,7 +2023,7 @@
       "label": "renderErrors()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/page.tsx",
-      "source_location": "L442",
+      "source_location": "L462",
       "id": "dashboard_page_rendererrors",
       "community": 0,
       "norm_label": "rendererrors()"
@@ -1996,7 +2032,7 @@
       "label": "severityClassName()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/page.tsx",
-      "source_location": "L551",
+      "source_location": "L571",
       "id": "dashboard_page_severityclassname",
       "community": 0,
       "norm_label": "severityclassname()"
@@ -2014,7 +2050,7 @@
       "label": "ProjectDetailPage()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "id_page_projectdetailpage",
       "community": 0,
       "norm_label": "projectdetailpage()"
@@ -2023,7 +2059,7 @@
       "label": "severityClassName()",
       "file_type": "code",
       "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
-      "source_location": "L283",
+      "source_location": "L300",
       "id": "id_page_severityclassname",
       "community": 0,
       "norm_label": "severityclassname()"
@@ -2097,7 +2133,7 @@
       "source_file": "apps/web/lib/api.ts",
       "source_location": "L21",
       "id": "lib_api_errorgroup",
-      "community": 6,
+      "community": 0,
       "norm_label": "errorgroup"
     },
     {
@@ -2151,7 +2187,7 @@
       "source_file": "apps/web/lib/api.ts",
       "source_location": "L102",
       "id": "lib_api_createproject",
-      "community": 2,
+      "community": 10,
       "norm_label": "createproject()"
     },
     {
@@ -2209,6 +2245,24 @@
       "norm_label": "fetchlogs()"
     },
     {
+      "label": "fetchErrorTrend()",
+      "file_type": "code",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L155",
+      "id": "lib_api_fetcherrortrend",
+      "community": 0,
+      "norm_label": "fetcherrortrend()"
+    },
+    {
+      "label": "fetchTopRoutes()",
+      "file_type": "code",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L161",
+      "id": "lib_api_fetchtoproutes",
+      "community": 0,
+      "norm_label": "fetchtoproutes()"
+    },
+    {
       "label": "auth.ts",
       "file_type": "code",
       "source_file": "apps/web/lib/auth.ts",
@@ -2223,7 +2277,7 @@
       "source_file": "apps/web/lib/auth.ts",
       "source_location": "L8",
       "id": "lib_auth_gettoken",
-      "community": 2,
+      "community": 0,
       "norm_label": "gettoken()"
     },
     {
@@ -2250,7 +2304,7 @@
       "source_file": "apps/web/lib/auth.ts",
       "source_location": "L26",
       "id": "lib_auth_isauthenticated",
-      "community": 2,
+      "community": 0,
       "norm_label": "isauthenticated()"
     },
     {
@@ -2322,7 +2376,7 @@
       "source_file": "packages/eslint-config/base.js",
       "source_location": "L1",
       "id": "packages_eslint_config_base_js",
-      "community": 11,
+      "community": 22,
       "norm_label": "base.js"
     },
     {
@@ -2331,7 +2385,7 @@
       "source_file": "packages/eslint-config/base.js",
       "source_location": "L12",
       "id": "eslint_config_base_config",
-      "community": 11,
+      "community": 22,
       "norm_label": "config"
     },
     {
@@ -2340,7 +2394,7 @@
       "source_file": "packages/eslint-config/next.js",
       "source_location": "L1",
       "id": "packages_eslint_config_next_js",
-      "community": 11,
+      "community": 22,
       "norm_label": "next.js"
     },
     {
@@ -2349,7 +2403,7 @@
       "source_file": "packages/eslint-config/next.js",
       "source_location": "L16",
       "id": "eslint_config_next_nextjsconfig",
-      "community": 11,
+      "community": 22,
       "norm_label": "nextjsconfig"
     },
     {
@@ -2358,7 +2412,7 @@
       "source_file": "packages/eslint-config/react-internal.js",
       "source_location": "L1",
       "id": "packages_eslint_config_react_internal_js",
-      "community": 11,
+      "community": 22,
       "norm_label": "react-internal.js"
     },
     {
@@ -2367,7 +2421,7 @@
       "source_file": "packages/eslint-config/react-internal.js",
       "source_location": "L13",
       "id": "eslint_config_react_internal_config",
-      "community": 11,
+      "community": 22,
       "norm_label": "config"
     },
     {
@@ -2376,7 +2430,7 @@
       "source_file": "packages/ui/eslint.config.mjs",
       "source_location": "L1",
       "id": "packages_ui_eslint_config_mjs",
-      "community": 24,
+      "community": 64,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -2385,7 +2439,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_button_tsx",
-      "community": 14,
+      "community": 32,
       "norm_label": "button.tsx"
     },
     {
@@ -2394,7 +2448,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L5",
       "id": "src_button_buttonprops",
-      "community": 14,
+      "community": 32,
       "norm_label": "buttonprops"
     },
     {
@@ -2403,7 +2457,7 @@
       "source_file": "packages/ui/src/button.tsx",
       "source_location": "L11",
       "id": "src_button_button",
-      "community": 14,
+      "community": 32,
       "norm_label": "button()"
     },
     {
@@ -2412,7 +2466,7 @@
       "source_file": "packages/ui/src/card.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_card_tsx",
-      "community": 19,
+      "community": 43,
       "norm_label": "card.tsx"
     },
     {
@@ -2421,7 +2475,7 @@
       "source_file": "packages/ui/src/card.tsx",
       "source_location": "L3",
       "id": "src_card_card",
-      "community": 19,
+      "community": 43,
       "norm_label": "card()"
     },
     {
@@ -2430,7 +2484,7 @@
       "source_file": "packages/ui/src/code.tsx",
       "source_location": "L1",
       "id": "packages_ui_src_code_tsx",
-      "community": 20,
+      "community": 44,
       "norm_label": "code.tsx"
     },
     {
@@ -2439,7 +2493,7 @@
       "source_file": "packages/ui/src/code.tsx",
       "source_location": "L3",
       "id": "src_code_code",
-      "community": 20,
+      "community": 44,
       "norm_label": "code()"
     },
     {
@@ -2448,7 +2502,7 @@
       "source_file": "sdk/auto.ts",
       "source_location": "L1",
       "id": "sdk_auto_ts",
-      "community": 8,
+      "community": 9,
       "norm_label": "auto.ts"
     },
     {
@@ -2457,7 +2511,7 @@
       "source_file": "sdk/auto.ts",
       "source_location": "L17",
       "id": "sdk_auto_window",
-      "community": 8,
+      "community": 9,
       "norm_label": "window"
     },
     {
@@ -2466,7 +2520,7 @@
       "source_file": "sdk/auto.ts",
       "source_location": "L22",
       "id": "sdk_auto_getkeyfrommeta",
-      "community": 8,
+      "community": 9,
       "norm_label": "getkeyfrommeta()"
     },
     {
@@ -2475,7 +2529,7 @@
       "source_file": "sdk/auto.ts",
       "source_location": "L34",
       "id": "sdk_auto_resolve",
-      "community": 8,
+      "community": 9,
       "norm_label": "resolve()"
     },
     {
@@ -2484,7 +2538,7 @@
       "source_file": "sdk/auto.ts",
       "source_location": "L48",
       "id": "sdk_auto_key",
-      "community": 8,
+      "community": 9,
       "norm_label": "key"
     },
     {
@@ -2493,7 +2547,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L1",
       "id": "sdk_index_ts",
-      "community": 8,
+      "community": 9,
       "norm_label": "index.ts"
     },
     {
@@ -2502,7 +2556,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L4",
       "id": "sdk_index_loggerconfig",
-      "community": 8,
+      "community": 9,
       "norm_label": "loggerconfig"
     },
     {
@@ -2511,7 +2565,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L11",
       "id": "sdk_index_errorpayload",
-      "community": 8,
+      "community": 9,
       "norm_label": "errorpayload"
     },
     {
@@ -2520,7 +2574,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L19",
       "id": "sdk_index_stackpiloterrorinput",
-      "community": 8,
+      "community": 9,
       "norm_label": "stackpiloterrorinput"
     },
     {
@@ -2529,7 +2583,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L22",
       "id": "sdk_index_resolvedconfig",
-      "community": 8,
+      "community": 9,
       "norm_label": "resolvedconfig"
     },
     {
@@ -2538,7 +2592,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L31",
       "id": "sdk_index_getroute",
-      "community": 8,
+      "community": 9,
       "norm_label": "getroute()"
     },
     {
@@ -2547,7 +2601,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L39",
       "id": "sdk_index_normalizeendpoint",
-      "community": 8,
+      "community": 9,
       "norm_label": "normalizeendpoint()"
     },
     {
@@ -2556,7 +2610,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L41",
       "id": "sdk_index_truncate",
-      "community": 8,
+      "community": 9,
       "norm_label": "truncate()"
     },
     {
@@ -2565,7 +2619,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L49",
       "id": "sdk_index_toerrordetails",
-      "community": 8,
+      "community": 9,
       "norm_label": "toerrordetails()"
     },
     {
@@ -2574,7 +2628,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L79",
       "id": "sdk_index_warn",
-      "community": 8,
+      "community": 9,
       "norm_label": "warn()"
     },
     {
@@ -2583,7 +2637,7 @@
       "source_file": "sdk/index.ts",
       "source_location": "L85",
       "id": "sdk_index_isconfigured",
-      "community": 8,
+      "community": 9,
       "norm_label": "isconfigured()"
     },
     {
@@ -2592,62 +2646,1889 @@
       "source_file": "sdk/index.ts",
       "source_location": "L103",
       "id": "sdk_index_sendlog",
-      "community": 8,
+      "community": 9,
       "norm_label": "sendlog()"
     },
     {
       "label": "logError()",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L123",
+      "source_location": "L127",
       "id": "sdk_index_logerror",
-      "community": 8,
+      "community": 9,
       "norm_label": "logerror()"
     },
     {
       "label": "initLogger()",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L141",
+      "source_location": "L145",
       "id": "sdk_index_initlogger",
-      "community": 8,
+      "community": 9,
       "norm_label": "initlogger()"
     },
     {
       "label": "resetLogger()",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L187",
+      "source_location": "L191",
       "id": "sdk_index_resetlogger",
-      "community": 8,
+      "community": 9,
       "norm_label": "resetlogger()"
     },
     {
       "label": "init()",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L211",
+      "source_location": "L215",
       "id": "sdk_index_init",
-      "community": 8,
+      "community": 9,
       "norm_label": "init()"
     },
     {
       "label": "script",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L223",
+      "source_location": "L227",
       "id": "sdk_index_script",
-      "community": 8,
+      "community": 9,
       "norm_label": "script"
     },
     {
       "label": "key",
       "file_type": "code",
       "source_file": "sdk/index.ts",
-      "source_location": "L224",
+      "source_location": "L228",
       "id": "sdk_index_key",
-      "community": 8,
+      "community": 9,
       "norm_label": "key"
+    },
+    {
+      "label": "qna.md",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1",
+      "id": "qna_md",
+      "community": 31,
+      "norm_label": "qna.md"
+    },
+    {
+      "label": "StackPilot \u2014 60 Questions & Answers",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1",
+      "id": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "community": 8,
+      "norm_label": "stackpilot \u2014 60 questions & answers"
+    },
+    {
+      "label": "Table of Contents",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L7",
+      "id": "ai_copilot_qna_table_of_contents",
+      "community": 8,
+      "norm_label": "table of contents"
+    },
+    {
+      "label": "1. What is StackPilot?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L76",
+      "id": "ai_copilot_qna_1_what_is_stackpilot",
+      "community": 8,
+      "norm_label": "1. what is stackpilot?"
+    },
+    {
+      "label": "2. What real-world problem does StackPilot solve?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L87",
+      "id": "ai_copilot_qna_2_what_real_world_problem_does_stackpilot_solve",
+      "community": 8,
+      "norm_label": "2. what real-world problem does stackpilot solve?"
+    },
+    {
+      "label": "3. Who is the target user?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L100",
+      "id": "ai_copilot_qna_3_who_is_the_target_user",
+      "community": 8,
+      "norm_label": "3. who is the target user?"
+    },
+    {
+      "label": "4. What is the high-level architecture?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L109",
+      "id": "ai_copilot_qna_4_what_is_the_high_level_architecture",
+      "community": 49,
+      "norm_label": "4. what is the high-level architecture?"
+    },
+    {
+      "label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510     POST /api/v1/logs     \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L111",
+      "id": "ai_copilot_qna_codeblock_1",
+      "community": 49,
+      "norm_label": "code:block1 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510     post /api/v1/logs     \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500)"
+    },
+    {
+      "label": "5. What is the project structure inside the monorepo?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L147",
+      "id": "ai_copilot_qna_5_what_is_the_project_structure_inside_the_monorepo",
+      "community": 55,
+      "norm_label": "5. what is the project structure inside the monorepo?"
+    },
+    {
+      "label": "code:block2 (StackPilot/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L149",
+      "id": "ai_copilot_qna_codeblock_2",
+      "community": 55,
+      "norm_label": "code:block2 (stackpilot/)"
+    },
+    {
+      "label": "6. How does the data flow from a user's browser to the dashboard?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L186",
+      "id": "ai_copilot_qna_6_how_does_the_data_flow_from_a_user_s_browser_to_the_dashboard",
+      "community": 8,
+      "norm_label": "6. how does the data flow from a user's browser to the dashboard?"
+    },
+    {
+      "label": "7. What is the full tech stack?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L207",
+      "id": "ai_copilot_qna_7_what_is_the_full_tech_stack",
+      "community": 8,
+      "norm_label": "7. what is the full tech stack?"
+    },
+    {
+      "label": "8. Why was Turborepo chosen as the monorepo tool?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L237",
+      "id": "ai_copilot_qna_8_why_was_turborepo_chosen_as_the_monorepo_tool",
+      "community": 50,
+      "norm_label": "8. why was turborepo chosen as the monorepo tool?"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L247",
+      "id": "ai_copilot_qna_codeblock_3",
+      "community": 50,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "9. Why pnpm over npm or yarn?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L258",
+      "id": "ai_copilot_qna_9_why_pnpm_over_npm_or_yarn",
+      "community": 54,
+      "norm_label": "9. why pnpm over npm or yarn?"
+    },
+    {
+      "label": "code:yaml (packages:)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L265",
+      "id": "ai_copilot_qna_codeblock_4",
+      "community": 54,
+      "norm_label": "code:yaml (packages:)"
+    },
+    {
+      "label": "10. What role does Redis play in the system?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L276",
+      "id": "ai_copilot_qna_10_what_role_does_redis_play_in_the_system",
+      "community": 8,
+      "norm_label": "10. what role does redis play in the system?"
+    },
+    {
+      "label": "11. What framework powers the dashboard?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L291",
+      "id": "ai_copilot_qna_11_what_framework_powers_the_dashboard",
+      "community": 8,
+      "norm_label": "11. what framework powers the dashboard?"
+    },
+    {
+      "label": "12. How is client-side authentication managed?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L307",
+      "id": "ai_copilot_qna_12_how_is_client_side_authentication_managed",
+      "community": 56,
+      "norm_label": "12. how is client-side authentication managed?"
+    },
+    {
+      "label": "code:ts (const TOKEN_KEY = \"stackpilot_token\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L311",
+      "id": "ai_copilot_qna_codeblock_5",
+      "community": 56,
+      "norm_label": "code:ts (const token_key = \"stackpilot_token\";)"
+    },
+    {
+      "label": "13. How does the frontend communicate with the API?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L325",
+      "id": "ai_copilot_qna_13_how_does_the_frontend_communicate_with_the_api",
+      "community": 8,
+      "norm_label": "13. how does the frontend communicate with the api?"
+    },
+    {
+      "label": "14. What charting / visualization libraries are used?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L340",
+      "id": "ai_copilot_qna_14_what_charting_visualization_libraries_are_used",
+      "community": 8,
+      "norm_label": "14. what charting / visualization libraries are used?"
+    },
+    {
+      "label": "15. How are real-time updates pushed to the dashboard?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L353",
+      "id": "ai_copilot_qna_15_how_are_real_time_updates_pushed_to_the_dashboard",
+      "community": 8,
+      "norm_label": "15. how are real-time updates pushed to the dashboard?"
+    },
+    {
+      "label": "16. What framework and version is the API built on?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L369",
+      "id": "ai_copilot_qna_16_what_framework_and_version_is_the_api_built_on",
+      "community": 8,
+      "norm_label": "16. what framework and version is the api built on?"
+    },
+    {
+      "label": "17. How are the API routes organized?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L381",
+      "id": "ai_copilot_qna_17_how_are_the_api_routes_organized",
+      "community": 8,
+      "norm_label": "17. how are the api routes organized?"
+    },
+    {
+      "label": "18. What does the server entry point (`index.ts`) do on startup?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L398",
+      "id": "ai_copilot_qna_18_what_does_the_server_entry_point_index_ts_do_on_startup",
+      "community": 8,
+      "norm_label": "18. what does the server entry point (`index.ts`) do on startup?"
+    },
+    {
+      "label": "19. How is CORS configured and why is it split?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L417",
+      "id": "ai_copilot_qna_19_how_is_cors_configured_and_why_is_it_split",
+      "community": 23,
+      "norm_label": "19. how is cors configured and why is it split?"
+    },
+    {
+      "label": "1. Open CORS \u2014 SDK Log Ingest (`POST /api/v1/logs`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L421",
+      "id": "ai_copilot_qna_1_open_cors_sdk_log_ingest_post_api_v1_logs",
+      "community": 23,
+      "norm_label": "1. open cors \u2014 sdk log ingest (`post /api/v1/logs`)"
+    },
+    {
+      "label": "code:ts (createOpenCorsOptions() \u2192 {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L422",
+      "id": "ai_copilot_qna_codeblock_6",
+      "community": 23,
+      "norm_label": "code:ts (createopencorsoptions() \u2192 {)"
+    },
+    {
+      "label": "2. Restricted CORS \u2014 Dashboard API (everything else)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L432",
+      "id": "ai_copilot_qna_2_restricted_cors_dashboard_api_everything_else",
+      "community": 23,
+      "norm_label": "2. restricted cors \u2014 dashboard api (everything else)"
+    },
+    {
+      "label": "code:ts (createCorsOptions() \u2192 {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L433",
+      "id": "ai_copilot_qna_codeblock_7",
+      "community": 23,
+      "norm_label": "code:ts (createcorsoptions() \u2192 {)"
+    },
+    {
+      "label": "code:ts (app.use((req, res, next) => {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L444",
+      "id": "ai_copilot_qna_codeblock_8",
+      "community": 23,
+      "norm_label": "code:ts (app.use((req, res, next) => {)"
+    },
+    {
+      "label": "20. What database is used and how are models defined?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L453",
+      "id": "ai_copilot_qna_20_what_database_is_used_and_how_are_models_defined",
+      "community": 8,
+      "norm_label": "20. what database is used and how are models defined?"
+    },
+    {
+      "label": "21. What are the core Mongoose schemas?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L466",
+      "id": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "community": 14,
+      "norm_label": "21. what are the core mongoose schemas?"
+    },
+    {
+      "label": "User Schema (`auth.model.ts`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L468",
+      "id": "ai_copilot_qna_user_schema_auth_model_ts",
+      "community": 14,
+      "norm_label": "user schema (`auth.model.ts`)"
+    },
+    {
+      "label": "code:ts ({ email: String (unique, sparse), name: String, avatar: Stri)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L469",
+      "id": "ai_copilot_qna_codeblock_9",
+      "community": 14,
+      "norm_label": "code:ts ({ email: string (unique, sparse), name: string, avatar: stri)"
+    },
+    {
+      "label": "AuthProvider Schema (`auth.model.ts`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L473",
+      "id": "ai_copilot_qna_authprovider_schema_auth_model_ts",
+      "community": 14,
+      "norm_label": "authprovider schema (`auth.model.ts`)"
+    },
+    {
+      "label": "code:ts ({ userId: ObjectId \u2192 User, provider: \"github\", providerId: S)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L474",
+      "id": "ai_copilot_qna_codeblock_10",
+      "community": 14,
+      "norm_label": "code:ts ({ userid: objectid \u2192 user, provider: \"github\", providerid: s)"
+    },
+    {
+      "label": "Project Schema (`project.model.ts`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L479",
+      "id": "ai_copilot_qna_project_schema_project_model_ts",
+      "community": 14,
+      "norm_label": "project schema (`project.model.ts`)"
+    },
+    {
+      "label": "code:ts ({ name: String, userId: ObjectId \u2192 User (indexed), repoUrl: )",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L480",
+      "id": "ai_copilot_qna_codeblock_11",
+      "community": 14,
+      "norm_label": "code:ts ({ name: string, userid: objectid \u2192 user (indexed), repourl: )"
+    },
+    {
+      "label": "ErrorGroup Schema (`error.model.ts`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L484",
+      "id": "ai_copilot_qna_errorgroup_schema_error_model_ts",
+      "community": 14,
+      "norm_label": "errorgroup schema (`error.model.ts`)"
+    },
+    {
+      "label": "code:ts ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L485",
+      "id": "ai_copilot_qna_codeblock_12",
+      "community": 14,
+      "norm_label": "code:ts ({)"
+    },
+    {
+      "label": "Log Schema (`logs.model.ts`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L504",
+      "id": "ai_copilot_qna_log_schema_logs_model_ts",
+      "community": 14,
+      "norm_label": "log schema (`logs.model.ts`)"
+    },
+    {
+      "label": "code:ts ({ projectId: ObjectId \u2192 Project, errorGroupId: ObjectId \u2192 Er)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L505",
+      "id": "ai_copilot_qna_codeblock_13",
+      "community": 14,
+      "norm_label": "code:ts ({ projectid: objectid \u2192 project, errorgroupid: objectid \u2192 er)"
+    },
+    {
+      "label": "22. How are database indexes used for performance?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L511",
+      "id": "ai_copilot_qna_22_how_are_database_indexes_used_for_performance",
+      "community": 8,
+      "norm_label": "22. how are database indexes used for performance?"
+    },
+    {
+      "label": "23. How does GitHub OAuth authentication work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L529",
+      "id": "ai_copilot_qna_23_how_does_github_oauth_authentication_work",
+      "community": 8,
+      "norm_label": "23. how does github oauth authentication work?"
+    },
+    {
+      "label": "24. How is the JWT token lifecycle managed?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L558",
+      "id": "ai_copilot_qna_24_how_is_the_jwt_token_lifecycle_managed",
+      "community": 8,
+      "norm_label": "24. how is the jwt token lifecycle managed?"
+    },
+    {
+      "label": "25. How are GitHub access tokens stored securely?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L569",
+      "id": "ai_copilot_qna_25_how_are_github_access_tokens_stored_securely",
+      "community": 46,
+      "norm_label": "25. how are github access tokens stored securely?"
+    },
+    {
+      "label": "code:ts (const encryptToken = (token: string) => {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L573",
+      "id": "ai_copilot_qna_codeblock_14",
+      "community": 46,
+      "norm_label": "code:ts (const encrypttoken = (token: string) => {)"
+    },
+    {
+      "label": "26. How does the `isAuthenticated` middleware work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L592",
+      "id": "ai_copilot_qna_26_how_does_the_isauthenticated_middleware_work",
+      "community": 8,
+      "norm_label": "26. how does the `isauthenticated` middleware work?"
+    },
+    {
+      "label": "27. What is the StackPilot SDK?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L608",
+      "id": "ai_copilot_qna_27_what_is_the_stackpilot_sdk",
+      "community": 8,
+      "norm_label": "27. what is the stackpilot sdk?"
+    },
+    {
+      "label": "28. What are all the ways to install and initialize the SDK?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L622",
+      "id": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "community": 12,
+      "norm_label": "28. what are all the ways to install and initialize the sdk?"
+    },
+    {
+      "label": "Method 1 \u2014 Quick Init (recommended)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L626",
+      "id": "ai_copilot_qna_method_1_quick_init_recommended",
+      "community": 12,
+      "norm_label": "method 1 \u2014 quick init (recommended)"
+    },
+    {
+      "label": "code:ts (import { init } from \"stackpilot-sdk-satej\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L627",
+      "id": "ai_copilot_qna_codeblock_15",
+      "community": 12,
+      "norm_label": "code:ts (import { init } from \"stackpilot-sdk-satej\";)"
+    },
+    {
+      "label": "Method 2 \u2014 Full Options Init",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L632",
+      "id": "ai_copilot_qna_method_2_full_options_init",
+      "community": 12,
+      "norm_label": "method 2 \u2014 full options init"
+    },
+    {
+      "label": "code:ts (import { initLogger } from \"stackpilot-sdk-satej\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L633",
+      "id": "ai_copilot_qna_codeblock_16",
+      "community": 12,
+      "norm_label": "code:ts (import { initlogger } from \"stackpilot-sdk-satej\";)"
+    },
+    {
+      "label": "Method 3 \u2014 Script Tag (zero JS code)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L643",
+      "id": "ai_copilot_qna_method_3_script_tag_zero_js_code",
+      "community": 12,
+      "norm_label": "method 3 \u2014 script tag (zero js code)"
+    },
+    {
+      "label": "code:html (<script src=\"https://unpkg.com/stackpilot-sdk-satej\" data-pr)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L644",
+      "id": "ai_copilot_qna_codeblock_17",
+      "community": 12,
+      "norm_label": "code:html (<script src=\"https://unpkg.com/stackpilot-sdk-satej\" data-pr)"
+    },
+    {
+      "label": "Method 4 \u2014 Auto Module with Meta Tag",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L648",
+      "id": "ai_copilot_qna_method_4_auto_module_with_meta_tag",
+      "community": 12,
+      "norm_label": "method 4 \u2014 auto module with meta tag"
+    },
+    {
+      "label": "code:html (<meta name=\"stackpilot-key\" content=\"YOUR_PROJECT_KEY\" />)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L649",
+      "id": "ai_copilot_qna_codeblock_18",
+      "community": 12,
+      "norm_label": "code:html (<meta name=\"stackpilot-key\" content=\"your_project_key\" />)"
+    },
+    {
+      "label": "code:ts (import \"stackpilot-sdk-satej/auto\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L652",
+      "id": "ai_copilot_qna_codeblock_19",
+      "community": 12,
+      "norm_label": "code:ts (import \"stackpilot-sdk-satej/auto\";)"
+    },
+    {
+      "label": "Method 5 \u2014 Auto Module with Global Variable",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L656",
+      "id": "ai_copilot_qna_method_5_auto_module_with_global_variable",
+      "community": 12,
+      "norm_label": "method 5 \u2014 auto module with global variable"
+    },
+    {
+      "label": "code:ts (window.__STACKPILOT_PROJECT_KEY__ = \"YOUR_PROJECT_KEY\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L657",
+      "id": "ai_copilot_qna_codeblock_20",
+      "community": 12,
+      "norm_label": "code:ts (window.__stackpilot_project_key__ = \"your_project_key\";)"
+    },
+    {
+      "label": "29. What data does the SDK capture and send?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L664",
+      "id": "ai_copilot_qna_29_what_data_does_the_sdk_capture_and_send",
+      "community": 52,
+      "norm_label": "29. what data does the sdk capture and send?"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L668",
+      "id": "ai_copilot_qna_codeblock_21",
+      "community": 52,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "30. How does the SDK auto-init work from a `<script>` tag?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L698",
+      "id": "ai_copilot_qna_30_how_does_the_sdk_auto_init_work_from_a_script_tag",
+      "community": 51,
+      "norm_label": "30. how does the sdk auto-init work from a `<script>` tag?"
+    },
+    {
+      "label": "code:ts (if (typeof document !== \"undefined\" && document.currentScrip)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L702",
+      "id": "ai_copilot_qna_codeblock_22",
+      "community": 51,
+      "norm_label": "code:ts (if (typeof document !== \"undefined\" && document.currentscrip)"
+    },
+    {
+      "label": "31. What is the `auto` entry point?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L725",
+      "id": "ai_copilot_qna_31_what_is_the_auto_entry_point",
+      "community": 36,
+      "norm_label": "31. what is the `auto` entry point?"
+    },
+    {
+      "label": "code:ts (import \"stackpilot-sdk-satej/auto\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L729",
+      "id": "ai_copilot_qna_codeblock_23",
+      "community": 36,
+      "norm_label": "code:ts (import \"stackpilot-sdk-satej/auto\";)"
+    },
+    {
+      "label": "code:json (\"./auto\": { \"types\": \"./dist/auto.d.ts\", \"require\": \"./dist/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L741",
+      "id": "ai_copilot_qna_codeblock_24",
+      "community": 36,
+      "norm_label": "code:json (\"./auto\": { \"types\": \"./dist/auto.d.ts\", \"require\": \"./dist/)"
+    },
+    {
+      "label": "32. How does a log go from SDK to database?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L747",
+      "id": "ai_copilot_qna_32_how_does_a_log_go_from_sdk_to_database",
+      "community": 60,
+      "norm_label": "32. how does a log go from sdk to database?"
+    },
+    {
+      "label": "code:block25 (SDK \u2192 fetch POST \u2192 [Express] \u2192 processLogHandler \u2192 addLogJob)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L751",
+      "id": "ai_copilot_qna_codeblock_25",
+      "community": 60,
+      "norm_label": "code:block25 (sdk \u2192 fetch post \u2192 [express] \u2192 processloghandler \u2192 addlogjob)"
+    },
+    {
+      "label": "33. What is the BullMQ queue and how does it work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L773",
+      "id": "ai_copilot_qna_33_what_is_the_bullmq_queue_and_how_does_it_work",
+      "community": 8,
+      "norm_label": "33. what is the bullmq queue and how does it work?"
+    },
+    {
+      "label": "34. What happens if Redis / BullMQ is unavailable?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L796",
+      "id": "ai_copilot_qna_34_what_happens_if_redis_bullmq_is_unavailable",
+      "community": 48,
+      "norm_label": "34. what happens if redis / bullmq is unavailable?"
+    },
+    {
+      "label": "code:ts (const queued = await addLogJob(data);)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L808",
+      "id": "ai_copilot_qna_codeblock_26",
+      "community": 48,
+      "norm_label": "code:ts (const queued = await addlogjob(data);)"
+    },
+    {
+      "label": "35. How are incoming errors grouped together?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L823",
+      "id": "ai_copilot_qna_35_how_are_incoming_errors_grouped_together",
+      "community": 47,
+      "norm_label": "35. how are incoming errors grouped together?"
+    },
+    {
+      "label": "code:ts (// Normalize: replace all digits with {id})",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L827",
+      "id": "ai_copilot_qna_codeblock_27",
+      "community": 47,
+      "norm_label": "code:ts (// normalize: replace all digits with {id})"
+    },
+    {
+      "label": "36. What is the ErrorGroup schema and what does each field mean?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L848",
+      "id": "ai_copilot_qna_36_what_is_the_errorgroup_schema_and_what_does_each_field_mean",
+      "community": 8,
+      "norm_label": "36. what is the errorgroup schema and what does each field mean?"
+    },
+    {
+      "label": "37. How does AI-powered root-cause analysis work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L870",
+      "id": "ai_copilot_qna_37_how_does_ai_powered_root_cause_analysis_work",
+      "community": 8,
+      "norm_label": "37. how does ai-powered root-cause analysis work?"
+    },
+    {
+      "label": "38. What AI providers and models are supported?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L886",
+      "id": "ai_copilot_qna_38_what_ai_providers_and_models_are_supported",
+      "community": 37,
+      "norm_label": "38. what ai providers and models are supported?"
+    },
+    {
+      "label": "Primary: Google Gemini (Direct REST API)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L888",
+      "id": "ai_copilot_qna_primary_google_gemini_direct_rest_api",
+      "community": 37,
+      "norm_label": "primary: google gemini (direct rest api)"
+    },
+    {
+      "label": "Fallback: OpenRouter",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L895",
+      "id": "ai_copilot_qna_fallback_openrouter",
+      "community": 37,
+      "norm_label": "fallback: openrouter"
+    },
+    {
+      "label": "39. How does the multi-model fallback chain work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L911",
+      "id": "ai_copilot_qna_39_how_does_the_multi_model_fallback_chain_work",
+      "community": 57,
+      "norm_label": "39. how does the multi-model fallback chain work?"
+    },
+    {
+      "label": "code:block28 (For each provider (Gemini \u2192 OpenRouter):)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L915",
+      "id": "ai_copilot_qna_codeblock_28",
+      "community": 57,
+      "norm_label": "code:block28 (for each provider (gemini \u2192 openrouter):)"
+    },
+    {
+      "label": "40. How is the AI response parsed and validated?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L934",
+      "id": "ai_copilot_qna_40_how_is_the_ai_response_parsed_and_validated",
+      "community": 29,
+      "norm_label": "40. how is the ai response parsed and validated?"
+    },
+    {
+      "label": "Stage 1: `parseModelResponse(raw)`",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L938",
+      "id": "ai_copilot_qna_stage_1_parsemodelresponse_raw",
+      "community": 29,
+      "norm_label": "stage 1: `parsemodelresponse(raw)`"
+    },
+    {
+      "label": "code:ts (const cleaned = raw.replace(/```json\\s*|```\\s*/g, \"\").trim())",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L939",
+      "id": "ai_copilot_qna_codeblock_29",
+      "community": 29,
+      "norm_label": "code:ts (const cleaned = raw.replace(/```json\\s*|```\\s*/g, \"\").trim())"
+    },
+    {
+      "label": "Stage 2: `normalizeAnalysis(data)`",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L946",
+      "id": "ai_copilot_qna_stage_2_normalizeanalysis_data",
+      "community": 29,
+      "norm_label": "stage 2: `normalizeanalysis(data)`"
+    },
+    {
+      "label": "41. How is AI analysis cached?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L958",
+      "id": "ai_copilot_qna_41_how_is_ai_analysis_cached",
+      "community": 53,
+      "norm_label": "41. how is ai analysis cached?"
+    },
+    {
+      "label": "code:ts (const input = `route:${route ?? \"\"}|msg:${message}|stack:${s)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L963",
+      "id": "ai_copilot_qna_codeblock_30",
+      "community": 53,
+      "norm_label": "code:ts (const input = `route:${route ?? \"\"}|msg:${message}|stack:${s)"
+    },
+    {
+      "label": "42. How does Socket.IO power real-time updates?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L979",
+      "id": "ai_copilot_qna_42_how_does_socket_io_power_real_time_updates",
+      "community": 58,
+      "norm_label": "42. how does socket.io power real-time updates?"
+    },
+    {
+      "label": "code:block31 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510   join_project(projectId)   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L984",
+      "id": "ai_copilot_qna_codeblock_31",
+      "community": 58,
+      "norm_label": "code:block31 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510   join_project(projectid)   \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500)"
+    },
+    {
+      "label": "43. What rate limiting strategies are in place?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1008",
+      "id": "ai_copilot_qna_43_what_rate_limiting_strategies_are_in_place",
+      "community": 30,
+      "norm_label": "43. what rate limiting strategies are in place?"
+    },
+    {
+      "label": "Layer 1: Global API Rate Limiter",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1012",
+      "id": "ai_copilot_qna_layer_1_global_api_rate_limiter",
+      "community": 30,
+      "norm_label": "layer 1: global api rate limiter"
+    },
+    {
+      "label": "Layer 2: Log Ingestion Rate Limiter",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1018",
+      "id": "ai_copilot_qna_layer_2_log_ingestion_rate_limiter",
+      "community": 30,
+      "norm_label": "layer 2: log ingestion rate limiter"
+    },
+    {
+      "label": "Layer 3: AI Analysis Rate Limiter",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1025",
+      "id": "ai_copilot_qna_layer_3_ai_analysis_rate_limiter",
+      "community": 30,
+      "norm_label": "layer 3: ai analysis rate limiter"
+    },
+    {
+      "label": "44. How is input validated on the log ingestion endpoint?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1034",
+      "id": "ai_copilot_qna_44_how_is_input_validated_on_the_log_ingestion_endpoint",
+      "community": 28,
+      "norm_label": "44. how is input validated on the log ingestion endpoint?"
+    },
+    {
+      "label": "Level 1: Controller (`processLogHandler`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1038",
+      "id": "ai_copilot_qna_level_1_controller_processloghandler",
+      "community": 28,
+      "norm_label": "level 1: controller (`processloghandler`)"
+    },
+    {
+      "label": "code:ts (if (!data.projectKey || typeof data.projectKey !== \"string\"))",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1040",
+      "id": "ai_copilot_qna_codeblock_32",
+      "community": 28,
+      "norm_label": "code:ts (if (!data.projectkey || typeof data.projectkey !== \"string\"))"
+    },
+    {
+      "label": "Level 2: Service (`processLog`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1047",
+      "id": "ai_copilot_qna_level_2_service_processlog",
+      "community": 28,
+      "norm_label": "level 2: service (`processlog`)"
+    },
+    {
+      "label": "45. How is the system deployed in production?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1062",
+      "id": "ai_copilot_qna_45_how_is_the_system_deployed_in_production",
+      "community": 45,
+      "norm_label": "45. how is the system deployed in production?"
+    },
+    {
+      "label": "code:sh (# API)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1073",
+      "id": "ai_copilot_qna_codeblock_33",
+      "community": 45,
+      "norm_label": "code:sh (# api)"
+    },
+    {
+      "label": "46. What environment variables are required?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1089",
+      "id": "ai_copilot_qna_46_what_environment_variables_are_required",
+      "community": 33,
+      "norm_label": "46. what environment variables are required?"
+    },
+    {
+      "label": "API (`apps/api/.env`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1091",
+      "id": "ai_copilot_qna_api_apps_api_env",
+      "community": 33,
+      "norm_label": "api (`apps/api/.env`)"
+    },
+    {
+      "label": "Frontend (`apps/web/.env.local`)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1107",
+      "id": "ai_copilot_qna_frontend_apps_web_env_local",
+      "community": 33,
+      "norm_label": "frontend (`apps/web/.env.local`)"
+    },
+    {
+      "label": "47. How does graceful shutdown work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1116",
+      "id": "ai_copilot_qna_47_how_does_graceful_shutdown_work",
+      "community": 59,
+      "norm_label": "47. how does graceful shutdown work?"
+    },
+    {
+      "label": "code:ts (process.on('SIGTERM', () => {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1120",
+      "id": "ai_copilot_qna_codeblock_34",
+      "community": 59,
+      "norm_label": "code:ts (process.on('sigterm', () => {)"
+    },
+    {
+      "label": "48. How does the ownership model prevent cross-user data access?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1145",
+      "id": "ai_copilot_qna_48_how_does_the_ownership_model_prevent_cross_user_data_access",
+      "community": 38,
+      "norm_label": "48. how does the ownership model prevent cross-user data access?"
+    },
+    {
+      "label": "code:ts (// Example from project.service.ts)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1150",
+      "id": "ai_copilot_qna_codeblock_35",
+      "community": 38,
+      "norm_label": "code:ts (// example from project.service.ts)"
+    },
+    {
+      "label": "code:block36 (User \u2192 owns \u2192 Project \u2192 owns \u2192 ErrorGroup \u2192 owns \u2192 Log)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1161",
+      "id": "ai_copilot_qna_codeblock_36",
+      "community": 38,
+      "norm_label": "code:block36 (user \u2192 owns \u2192 project \u2192 owns \u2192 errorgroup \u2192 owns \u2192 log)"
+    },
+    {
+      "label": "49. What is the `aiAnalyzed` state machine and why does it exist?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1175",
+      "id": "ai_copilot_qna_49_what_is_the_aianalyzed_state_machine_and_why_does_it_exist",
+      "community": 34,
+      "norm_label": "49. what is the `aianalyzed` state machine and why does it exist?"
+    },
+    {
+      "label": "code:block37 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1179",
+      "id": "ai_copilot_qna_codeblock_37",
+      "community": 34,
+      "norm_label": "code:block37 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)"
+    },
+    {
+      "label": "code:ts (const lock = await ErrorModel.findOneAndUpdate()",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1203",
+      "id": "ai_copilot_qna_codeblock_38",
+      "community": 34,
+      "norm_label": "code:ts (const lock = await errormodel.findoneandupdate()"
+    },
+    {
+      "label": "50. What are the system's current limitations and potential improvements?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1217",
+      "id": "ai_copilot_qna_50_what_are_the_system_s_current_limitations_and_potential_improvements",
+      "community": 35,
+      "norm_label": "50. what are the system's current limitations and potential improvements?"
+    },
+    {
+      "label": "Current Limitations",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1219",
+      "id": "ai_copilot_qna_current_limitations",
+      "community": 35,
+      "norm_label": "current limitations"
+    },
+    {
+      "label": "Potential Improvements",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1236",
+      "id": "ai_copilot_qna_potential_improvements",
+      "community": 35,
+      "norm_label": "potential improvements"
+    },
+    {
+      "label": "Deep Dive: Component Explanations",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1251",
+      "id": "ai_copilot_qna_deep_dive_component_explanations",
+      "community": 31,
+      "norm_label": "deep dive: component explanations"
+    },
+    {
+      "label": "51. The Browser SDK \u2014 How does it actually capture and ship errors?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1257",
+      "id": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "community": 17,
+      "norm_label": "51. the browser sdk \u2014 how does it actually capture and ship errors?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1259",
+      "id": "ai_copilot_qna_what_it_is",
+      "community": 17,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works internally",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1263",
+      "id": "ai_copilot_qna_how_it_works_internally",
+      "community": 17,
+      "norm_label": "how it works internally"
+    },
+    {
+      "label": "code:block39 (init(projectKey) \u2192 installs hooks \u2192 error happens \u2192 logError)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1269",
+      "id": "ai_copilot_qna_codeblock_39",
+      "community": 17,
+      "norm_label": "code:block39 (init(projectkey) \u2192 installs hooks \u2192 error happens \u2192 logerror)"
+    },
+    {
+      "label": "code:ts (// The actual hooks installed by initLogger:)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1283",
+      "id": "ai_copilot_qna_codeblock_40",
+      "community": 17,
+      "norm_label": "code:ts (// the actual hooks installed by initlogger:)"
+    },
+    {
+      "label": "code:ts (await fetch(endpoint, {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1311",
+      "id": "ai_copilot_qna_codeblock_41",
+      "community": 17,
+      "norm_label": "code:ts (await fetch(endpoint, {)"
+    },
+    {
+      "label": "code:ts (try {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1325",
+      "id": "ai_copilot_qna_codeblock_42",
+      "community": 17,
+      "norm_label": "code:ts (try {)"
+    },
+    {
+      "label": "The `auto.ts` module",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1343",
+      "id": "ai_copilot_qna_the_auto_ts_module",
+      "community": 17,
+      "norm_label": "the `auto.ts` module"
+    },
+    {
+      "label": "Why it was built this way",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1351",
+      "id": "ai_copilot_qna_why_it_was_built_this_way",
+      "community": 17,
+      "norm_label": "why it was built this way"
+    },
+    {
+      "label": "52. The Express API \u2014 How does the backend process everything?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1359",
+      "id": "ai_copilot_qna_52_the_express_api_how_does_the_backend_process_everything",
+      "community": 16,
+      "norm_label": "52. the express api \u2014 how does the backend process everything?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1361",
+      "id": "ai_copilot_qna_what_it_is_1361",
+      "community": 16,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works internally",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1370",
+      "id": "ai_copilot_qna_how_it_works_internally_1370",
+      "community": 16,
+      "norm_label": "how it works internally"
+    },
+    {
+      "label": "code:block43 (Load .env \u2192 Create Express app \u2192 Init Socket.IO \u2192 Configure )",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1375",
+      "id": "ai_copilot_qna_codeblock_43",
+      "community": 16,
+      "norm_label": "code:block43 (load .env \u2192 create express app \u2192 init socket.io \u2192 configure )"
+    },
+    {
+      "label": "code:block44 (features/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1385",
+      "id": "ai_copilot_qna_codeblock_44",
+      "community": 16,
+      "norm_label": "code:block44 (features/)"
+    },
+    {
+      "label": "code:block45 (HTTP Request)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1412",
+      "id": "ai_copilot_qna_codeblock_45",
+      "community": 16,
+      "norm_label": "code:block45 (http request)"
+    },
+    {
+      "label": "code:ts (app.use((req, res, next) => {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1437",
+      "id": "ai_copilot_qna_codeblock_46",
+      "community": 16,
+      "norm_label": "code:ts (app.use((req, res, next) => {)"
+    },
+    {
+      "label": "code:json ({ \"success\": true, \"data\": { ... } })",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1450",
+      "id": "ai_copilot_qna_codeblock_47",
+      "community": 16,
+      "norm_label": "code:json ({ \"success\": true, \"data\": { ... } })"
+    },
+    {
+      "label": "Why Express 5",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1456",
+      "id": "ai_copilot_qna_why_express_5",
+      "community": 16,
+      "norm_label": "why express 5"
+    },
+    {
+      "label": "53. The Next.js Web Dashboard \u2014 How does the frontend work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1462",
+      "id": "ai_copilot_qna_53_the_next_js_web_dashboard_how_does_the_frontend_work",
+      "community": 20,
+      "norm_label": "53. the next.js web dashboard \u2014 how does the frontend work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1464",
+      "id": "ai_copilot_qna_what_it_is_1464",
+      "community": 20,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works internally",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1468",
+      "id": "ai_copilot_qna_how_it_works_internally_1468",
+      "community": 20,
+      "norm_label": "how it works internally"
+    },
+    {
+      "label": "code:block48 (app/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1473",
+      "id": "ai_copilot_qna_codeblock_48",
+      "community": 20,
+      "norm_label": "code:block48 (app/)"
+    },
+    {
+      "label": "code:ts (const request = async <T>(path: string, options: RequestInit)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1516",
+      "id": "ai_copilot_qna_codeblock_49",
+      "community": 20,
+      "norm_label": "code:ts (const request = async <t>(path: string, options: requestinit)"
+    },
+    {
+      "label": "code:block50 (Connect to SOCKET_BASE_URL \u2192 emit \"join_project\"(projectId) )",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1539",
+      "id": "ai_copilot_qna_codeblock_50",
+      "community": 20,
+      "norm_label": "code:block50 (connect to socket_base_url \u2192 emit \"join_project\"(projectid) )"
+    },
+    {
+      "label": "Why Next.js 16",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1554",
+      "id": "ai_copilot_qna_why_next_js_16",
+      "community": 20,
+      "norm_label": "why next.js 16"
+    },
+    {
+      "label": "54. The AI Service \u2014 How does the AI analysis pipeline actually work end-to-end?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1563",
+      "id": "ai_copilot_qna_54_the_ai_service_how_does_the_ai_analysis_pipeline_actually_work_end_to_end",
+      "community": 11,
+      "norm_label": "54. the ai service \u2014 how does the ai analysis pipeline actually work end-to-end?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1565",
+      "id": "ai_copilot_qna_what_it_is_1565",
+      "community": 11,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works internally",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1569",
+      "id": "ai_copilot_qna_how_it_works_internally_1569",
+      "community": 11,
+      "norm_label": "how it works internally"
+    },
+    {
+      "label": "code:block51 (1. Error arrives \u2192 2. Check API keys \u2192 3. Check Redis cache )",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1577",
+      "id": "ai_copilot_qna_codeblock_51",
+      "community": 11,
+      "norm_label": "code:block51 (1. error arrives \u2192 2. check api keys \u2192 3. check redis cache )"
+    },
+    {
+      "label": "code:ts (export const analyzeError = async (data: { message, stack?, )",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1585",
+      "id": "ai_copilot_qna_codeblock_52",
+      "community": 11,
+      "norm_label": "code:ts (export const analyzeerror = async (data: { message, stack?, )"
+    },
+    {
+      "label": "code:ts (const cacheKey = `ai-cache:${SHA256(route + message + stack))",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1594",
+      "id": "ai_copilot_qna_codeblock_53",
+      "community": 11,
+      "norm_label": "code:ts (const cachekey = `ai-cache:${sha256(route + message + stack))"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1603",
+      "id": "ai_copilot_qna_codeblock_54",
+      "community": 11,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "code:block55 (Route: /dashboard/settings)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1614",
+      "id": "ai_copilot_qna_codeblock_55",
+      "community": 11,
+      "norm_label": "code:block55 (route: /dashboard/settings)"
+    },
+    {
+      "label": "code:block56 (\u250c\u2500\u2500\u2500 Gemini (if GEMINI_API_KEY set) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1625",
+      "id": "ai_copilot_qna_codeblock_56",
+      "community": 11,
+      "norm_label": "code:block56 (\u250c\u2500\u2500\u2500 gemini (if gemini_api_key set) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)"
+    },
+    {
+      "label": "code:ts (const endpoint = `https://generativelanguage.googleapis.com/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1648",
+      "id": "ai_copilot_qna_codeblock_57",
+      "community": 11,
+      "norm_label": "code:ts (const endpoint = `https://generativelanguage.googleapis.com/)"
+    },
+    {
+      "label": "code:ts (const body = {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1662",
+      "id": "ai_copilot_qna_codeblock_58",
+      "community": 11,
+      "norm_label": "code:ts (const body = {)"
+    },
+    {
+      "label": "code:ts (const cleaned = raw.replace(/```json\\s*|```\\s*/g, \"\").trim())",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1678",
+      "id": "ai_copilot_qna_codeblock_59",
+      "community": 11,
+      "norm_label": "code:ts (const cleaned = raw.replace(/```json\\s*|```\\s*/g, \"\").trim())"
+    },
+    {
+      "label": "code:ts (// Cache for 7 days)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1691",
+      "id": "ai_copilot_qna_codeblock_60",
+      "community": 11,
+      "norm_label": "code:ts (// cache for 7 days)"
+    },
+    {
+      "label": "code:ts ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1707",
+      "id": "ai_copilot_qna_codeblock_61",
+      "community": 11,
+      "norm_label": "code:ts ({)"
+    },
+    {
+      "label": "55. MongoDB & Mongoose \u2014 How does the data layer work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1721",
+      "id": "ai_copilot_qna_55_mongodb_mongoose_how_does_the_data_layer_work",
+      "community": 25,
+      "norm_label": "55. mongodb & mongoose \u2014 how does the data layer work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1723",
+      "id": "ai_copilot_qna_what_it_is_1723",
+      "community": 25,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works in StackPilot",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1727",
+      "id": "ai_copilot_qna_how_it_works_in_stackpilot",
+      "community": 25,
+      "norm_label": "how it works in stackpilot"
+    },
+    {
+      "label": "code:ts (await mongoose.connect(process.env.MONGO_URI);  // Called on)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1730",
+      "id": "ai_copilot_qna_codeblock_62",
+      "community": 25,
+      "norm_label": "code:ts (await mongoose.connect(process.env.mongo_uri);  // called on)"
+    },
+    {
+      "label": "code:block63 (users (1) \u2500\u2500\u2192 (N) authproviders     (via userId))",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1736",
+      "id": "ai_copilot_qna_codeblock_63",
+      "community": 25,
+      "norm_label": "code:block63 (users (1) \u2500\u2500\u2192 (n) authproviders     (via userid))"
+    },
+    {
+      "label": "code:ts (ErrorModel.findOneAndUpdate()",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1748",
+      "id": "ai_copilot_qna_codeblock_64",
+      "community": 25,
+      "norm_label": "code:ts (errormodel.findoneandupdate()"
+    },
+    {
+      "label": "56. Redis & ioredis \u2014 How does the caching and pub-sub layer work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1774",
+      "id": "ai_copilot_qna_56_redis_ioredis_how_does_the_caching_and_pub_sub_layer_work",
+      "community": 24,
+      "norm_label": "56. redis & ioredis \u2014 how does the caching and pub-sub layer work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1776",
+      "id": "ai_copilot_qna_what_it_is_1776",
+      "community": 24,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works in StackPilot",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1780",
+      "id": "ai_copilot_qna_how_it_works_in_stackpilot_1780",
+      "community": 24,
+      "norm_label": "how it works in stackpilot"
+    },
+    {
+      "label": "code:ts (const baseRedisOptions = {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1786",
+      "id": "ai_copilot_qna_codeblock_65",
+      "community": 24,
+      "norm_label": "code:ts (const baseredisoptions = {)"
+    },
+    {
+      "label": "code:ts (// Write: store AI result for 7 days)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1811",
+      "id": "ai_copilot_qna_codeblock_66",
+      "community": 24,
+      "norm_label": "code:ts (// write: store ai result for 7 days)"
+    },
+    {
+      "label": "code:ts (export const redisGet = async (key: string) => {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1823",
+      "id": "ai_copilot_qna_codeblock_67",
+      "community": 24,
+      "norm_label": "code:ts (export const redisget = async (key: string) => {)"
+    },
+    {
+      "label": "57. BullMQ \u2014 How does the background job system work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1837",
+      "id": "ai_copilot_qna_57_bullmq_how_does_the_background_job_system_work",
+      "community": 19,
+      "norm_label": "57. bullmq \u2014 how does the background job system work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1839",
+      "id": "ai_copilot_qna_what_it_is_1839",
+      "community": 19,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works in StackPilot",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1843",
+      "id": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "community": 19,
+      "norm_label": "how it works in stackpilot"
+    },
+    {
+      "label": "code:ts (const logQueue = new Queue(\"log-ingestion\", {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1847",
+      "id": "ai_copilot_qna_codeblock_68",
+      "community": 19,
+      "norm_label": "code:ts (const logqueue = new queue(\"log-ingestion\", {)"
+    },
+    {
+      "label": "code:ts (// In processLogHandler:)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1862",
+      "id": "ai_copilot_qna_codeblock_69",
+      "community": 19,
+      "norm_label": "code:ts (// in processloghandler:)"
+    },
+    {
+      "label": "code:ts (const logWorker = new Worker(\"log-ingestion\", async (job) =>)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1878",
+      "id": "ai_copilot_qna_codeblock_70",
+      "community": 19,
+      "norm_label": "code:ts (const logworker = new worker(\"log-ingestion\", async (job) =>)"
+    },
+    {
+      "label": "code:block71 (1. SDK sends POST /api/v1/logs)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1889",
+      "id": "ai_copilot_qna_codeblock_71",
+      "community": 19,
+      "norm_label": "code:block71 (1. sdk sends post /api/v1/logs)"
+    },
+    {
+      "label": "58. Socket.IO \u2014 How does real-time communication work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1915",
+      "id": "ai_copilot_qna_58_socket_io_how_does_real_time_communication_work",
+      "community": 21,
+      "norm_label": "58. socket.io \u2014 how does real-time communication work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1917",
+      "id": "ai_copilot_qna_what_it_is_1917",
+      "community": 21,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works in StackPilot",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1921",
+      "id": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "community": 21,
+      "norm_label": "how it works in stackpilot"
+    },
+    {
+      "label": "code:ts (import { Server as SocketIOServer } from \"socket.io\";)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1925",
+      "id": "ai_copilot_qna_codeblock_72",
+      "community": 21,
+      "norm_label": "code:ts (import { server as socketioserver } from \"socket.io\";)"
+    },
+    {
+      "label": "code:ts (socket.emit(\"join_project\", \"507f1f77bcf86cd799439011\");  //)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1947",
+      "id": "ai_copilot_qna_codeblock_73",
+      "community": 21,
+      "norm_label": "code:ts (socket.emit(\"join_project\", \"507f1f77bcf86cd799439011\");  //)"
+    },
+    {
+      "label": "code:ts (io.to(projectId).emit(\"analysis_updated\", {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1952",
+      "id": "ai_copilot_qna_codeblock_74",
+      "community": 21,
+      "norm_label": "code:ts (io.to(projectid).emit(\"analysis_updated\", {)"
+    },
+    {
+      "label": "code:block75 (1. User opens project page \u2192 dashboard connects to Socket.IO)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1963",
+      "id": "ai_copilot_qna_codeblock_75",
+      "community": 21,
+      "norm_label": "code:block75 (1. user opens project page \u2192 dashboard connects to socket.io)"
+    },
+    {
+      "label": "59. GitHub OAuth \u2014 How does the entire authentication system work?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1986",
+      "id": "ai_copilot_qna_59_github_oauth_how_does_the_entire_authentication_system_work",
+      "community": 31,
+      "norm_label": "59. github oauth \u2014 how does the entire authentication system work?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1988",
+      "id": "ai_copilot_qna_what_it_is_1988",
+      "community": 31,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How it works end-to-end",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1992",
+      "id": "ai_copilot_qna_how_it_works_end_to_end",
+      "community": 18,
+      "norm_label": "how it works end-to-end"
+    },
+    {
+      "label": "code:block76 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510   1. Click \"Sign in\"    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L1996",
+      "id": "ai_copilot_qna_codeblock_76",
+      "community": 18,
+      "norm_label": "code:block76 (\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510   1. click \"sign in\"    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510)"
+    },
+    {
+      "label": "code:ts (// Generate CSRF state token)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2023",
+      "id": "ai_copilot_qna_codeblock_77",
+      "community": 18,
+      "norm_label": "code:ts (// generate csrf state token)"
+    },
+    {
+      "label": "code:ts (// Verify CSRF state)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2040",
+      "id": "ai_copilot_qna_codeblock_78",
+      "community": 18,
+      "norm_label": "code:ts (// verify csrf state)"
+    },
+    {
+      "label": "code:ts (// Get GitHub profile)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2053",
+      "id": "ai_copilot_qna_codeblock_79",
+      "community": 18,
+      "norm_label": "code:ts (// get github profile)"
+    },
+    {
+      "label": "code:ts (const token = jwt.sign({ userId: dbUser._id }, JWT_SECRET, {)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2082",
+      "id": "ai_copilot_qna_codeblock_80",
+      "community": 18,
+      "norm_label": "code:ts (const token = jwt.sign({ userid: dbuser._id }, jwt_secret, {)"
+    },
+    {
+      "label": "code:ts (const token = new URLSearchParams(window.location.search).ge)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2092",
+      "id": "ai_copilot_qna_codeblock_81",
+      "community": 18,
+      "norm_label": "code:ts (const token = new urlsearchparams(window.location.search).ge)"
+    },
+    {
+      "label": "60. Turborepo + pnpm Monorepo \u2014 How does the build system tie everything together?",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2111",
+      "id": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "community": 13,
+      "norm_label": "60. turborepo + pnpm monorepo \u2014 how does the build system tie everything together?"
+    },
+    {
+      "label": "What it is",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2113",
+      "id": "ai_copilot_qna_what_it_is_2113",
+      "community": 13,
+      "norm_label": "what it is"
+    },
+    {
+      "label": "How the monorepo is structured",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2117",
+      "id": "ai_copilot_qna_how_the_monorepo_is_structured",
+      "community": 13,
+      "norm_label": "how the monorepo is structured"
+    },
+    {
+      "label": "code:yaml (packages:)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2120",
+      "id": "ai_copilot_qna_codeblock_82",
+      "community": 13,
+      "norm_label": "code:yaml (packages:)"
+    },
+    {
+      "label": "code:block83 (apps/web \u2500\u2500depends on\u2500\u2500\u2192 packages/ui)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2130",
+      "id": "ai_copilot_qna_codeblock_83",
+      "community": 13,
+      "norm_label": "code:block83 (apps/web \u2500\u2500depends on\u2500\u2500\u2192 packages/ui)"
+    },
+    {
+      "label": "How Turborepo works",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2138",
+      "id": "ai_copilot_qna_how_turborepo_works",
+      "community": 13,
+      "norm_label": "how turborepo works"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2141",
+      "id": "ai_copilot_qna_codeblock_84",
+      "community": 13,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "code:json (\"dev\": { \"cache\": false, \"persistent\": true })",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2170",
+      "id": "ai_copilot_qna_codeblock_85",
+      "community": 13,
+      "norm_label": "code:json (\"dev\": { \"cache\": false, \"persistent\": true })"
+    },
+    {
+      "label": "How pnpm manages dependencies",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2180",
+      "id": "ai_copilot_qna_how_pnpm_manages_dependencies",
+      "community": 13,
+      "norm_label": "how pnpm manages dependencies"
+    },
+    {
+      "label": "code:block86 (~/.pnpm-store/)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2185",
+      "id": "ai_copilot_qna_codeblock_86",
+      "community": 13,
+      "norm_label": "code:block86 (~/.pnpm-store/)"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2204",
+      "id": "ai_copilot_qna_codeblock_87",
+      "community": 13,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "code:sh (pnpm --filter api dev           # Run only the API)",
+      "file_type": "document",
+      "source_file": "qna.md",
+      "source_location": "L2219",
+      "id": "ai_copilot_qna_codeblock_88",
+      "community": 13,
+      "norm_label": "code:sh (pnpm --filter api dev           # run only the api)"
     },
     {
       "label": "README.md",
@@ -3114,7 +4995,7 @@
       "source_file": "apps/web/AGENTS.md",
       "source_location": "L1",
       "id": "apps_web_agents_md",
-      "community": 21,
+      "community": 61,
       "norm_label": "agents.md"
     },
     {
@@ -3123,7 +5004,7 @@
       "source_file": "apps/web/AGENTS.md",
       "source_location": "L2",
       "id": "web_agents_this_is_not_the_next_js_you_know",
-      "community": 21,
+      "community": 61,
       "norm_label": "this is not the next.js you know"
     },
     {
@@ -3132,7 +5013,7 @@
       "source_file": "apps/web/CLAUDE.md",
       "source_location": "L1",
       "id": "apps_web_claude_md",
-      "community": 25,
+      "community": 65,
       "norm_label": "claude.md"
     },
     {
@@ -3141,7 +5022,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L1",
       "id": "apps_web_readme_md",
-      "community": 12,
+      "community": 26,
       "norm_label": "readme.md"
     },
     {
@@ -3150,7 +5031,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L3",
       "id": "web_readme_getting_started",
-      "community": 12,
+      "community": 26,
       "norm_label": "getting started"
     },
     {
@@ -3159,7 +5040,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L7",
       "id": "web_readme_codeblock_1",
-      "community": 12,
+      "community": 26,
       "norm_label": "code:bash (npm run dev)"
     },
     {
@@ -3168,7 +5049,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L23",
       "id": "web_readme_learn_more",
-      "community": 12,
+      "community": 26,
       "norm_label": "learn more"
     },
     {
@@ -3177,7 +5058,7 @@
       "source_file": "apps/web/README.md",
       "source_location": "L32",
       "id": "web_readme_deploy_on_vercel",
-      "community": 12,
+      "community": 26,
       "norm_label": "deploy on vercel"
     },
     {
@@ -3186,7 +5067,7 @@
       "source_file": "packages/eslint-config/README.md",
       "source_location": "L1",
       "id": "packages_eslint_config_readme_md",
-      "community": 22,
+      "community": 62,
       "norm_label": "readme.md"
     },
     {
@@ -3195,7 +5076,7 @@
       "source_file": "packages/eslint-config/README.md",
       "source_location": "L1",
       "id": "eslint_config_readme_turbo_eslint_config",
-      "community": 22,
+      "community": 62,
       "norm_label": "`@turbo/eslint-config`"
     },
     {
@@ -3554,7 +5435,7 @@
       "file_type": "code",
       "source_file": "apps/web/app/layout.tsx",
       "source_location": "L5",
-      "community": 13,
+      "community": 27,
       "norm_label": "inter",
       "id": "app_layout_inter"
     },
@@ -4808,6 +6689,28 @@
       "target": "error_group_error_service_geterrorgroup"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "error_group_error_service_geterrortrend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "error_group_error_service_gettoproutes",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -4926,6 +6829,26 @@
       "target": "error_group_error_controller_analyzeerrorhandler"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "error_group_error_controller_geterrortrendhandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_controller_ts",
+      "target": "error_group_error_controller_gettoprouteshandler",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -5001,6 +6924,50 @@
       "weight": 1.0,
       "source": "error_group_error_controller_analyzeerrorhandler",
       "target": "lib_socket_emitanalysisupdate"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_routes_ts",
+      "target": "error_group_error_controller_geterrortrendhandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "error_group_error_controller_geterrortrendhandler",
+      "target": "error_group_error_service_geterrortrend"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.routes.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_routes_ts",
+      "target": "error_group_error_controller_gettoprouteshandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/api/src/features/error-group/error.controller.ts",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "error_group_error_controller_gettoprouteshandler",
+      "target": "error_group_error_service_gettoproutes"
     },
     {
       "relation": "contains",
@@ -5165,6 +7132,28 @@
       "target": "project_project_model_projectmodel"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_service_ts",
+      "target": "apps_api_src_features_logs_logs_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_service_ts",
+      "target": "logs_logs_model_logmodel",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/error-group/error.service.ts",
@@ -5198,6 +7187,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_service_ts",
+      "target": "error_group_error_service_geterrortrend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "apps_api_src_features_error_group_error_service_ts",
+      "target": "error_group_error_service_gettoproutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
       "source_location": "L5",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -5225,6 +7234,28 @@
       "confidence_score": 1.0,
       "source": "error_group_error_service_geterrorgroup",
       "target": "error_group_error_service_toobjectid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "error_group_error_service_geterrortrend",
+      "target": "error_group_error_service_toobjectid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/src/features/error-group/error.service.ts",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "error_group_error_service_gettoproutes",
+      "target": "error_group_error_service_toobjectid",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -8454,28 +10485,6 @@
       "target": "charts_ai_status_chart_aistatuschart"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "apps_web_app_components_charts_error_trend_chart_tsx",
-      "target": "apps_web_lib_api_ts"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "apps_web_app_components_charts_error_trend_chart_tsx",
-      "target": "lib_api_errorgroup"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
@@ -8529,22 +10538,22 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
+      "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
       "source_location": "L13",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "apps_web_app_components_charts_route_bar_chart_tsx",
+      "source": "apps_web_app_components_charts_error_trend_chart_tsx",
       "target": "apps_web_lib_api_ts"
     },
     {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
+      "source_file": "apps/web/app/components/charts/error-trend-chart.tsx",
       "source_location": "L13",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "apps_web_app_components_charts_route_bar_chart_tsx",
+      "source": "apps_web_app_components_charts_error_trend_chart_tsx",
       "target": "lib_api_errorgroup"
     },
     {
@@ -8596,6 +10605,28 @@
       "confidence_score": 1.0,
       "source": "apps_web_app_components_charts_route_bar_chart_tsx",
       "target": "charts_route_bar_chart_routebarchart"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "apps_web_app_components_charts_route_bar_chart_tsx",
+      "target": "apps_web_lib_api_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/components/charts/route-bar-chart.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "apps_web_app_components_charts_route_bar_chart_tsx",
+      "target": "lib_api_errorgroup"
     },
     {
       "relation": "imports_from",
@@ -8766,6 +10797,28 @@
       "confidence_score": 1.0,
       "source": "apps_web_app_dashboard_page_tsx",
       "target": "lib_api_project"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_app_dashboard_page_tsx",
+      "target": "lib_api_fetcherrortrend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_app_dashboard_page_tsx",
+      "target": "lib_api_fetchtoproutes",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -8954,11 +11007,22 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
-      "source_location": "L7",
+      "source_location": "L9",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "apps_web_app_dashboard_projects_id_page_tsx",
-      "target": "lib_api_project"
+      "target": "lib_api_fetcherrortrend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_app_dashboard_projects_id_page_tsx",
+      "target": "lib_api_fetchtoproutes",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -9023,6 +11087,17 @@
       "confidence_score": 1.0,
       "source": "apps_web_app_dashboard_projects_id_page_tsx",
       "target": "id_page_severityclassname"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/app/dashboard/projects/[id]/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "apps_web_app_dashboard_projects_id_page_tsx",
+      "target": "lib_api_project"
     },
     {
       "relation": "contains",
@@ -9445,6 +11520,26 @@
       "target": "lib_api_fetchlogs"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "apps_web_lib_api_ts",
+      "target": "lib_api_fetcherrortrend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "apps_web_lib_api_ts",
+      "target": "lib_api_fetchtoproutes",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -9520,6 +11615,28 @@
       "confidence_score": 1.0,
       "source": "lib_api_fetchlogs",
       "target": "lib_api_request"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "lib_api_fetcherrortrend",
+      "target": "lib_api_request",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/lib/api.ts",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "lib_api_fetchtoproutes",
+      "target": "lib_api_request",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -10189,6 +12306,2026 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "qna_md",
+      "target": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1251",
+      "weight": 1.0,
+      "source": "qna_md",
+      "target": "ai_copilot_qna_deep_dive_component_explanations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_table_of_contents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_1_what_is_stackpilot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_2_what_real_world_problem_does_stackpilot_solve",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_3_who_is_the_target_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_4_what_is_the_high_level_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_5_what_is_the_project_structure_inside_the_monorepo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_6_how_does_the_data_flow_from_a_user_s_browser_to_the_dashboard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_7_what_is_the_full_tech_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L237",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_8_why_was_turborepo_chosen_as_the_monorepo_tool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L258",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_9_why_pnpm_over_npm_or_yarn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L276",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_10_what_role_does_redis_play_in_the_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L291",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_11_what_framework_powers_the_dashboard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L307",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_12_how_is_client_side_authentication_managed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L325",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_13_how_does_the_frontend_communicate_with_the_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_14_what_charting_visualization_libraries_are_used",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L353",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_15_how_are_real_time_updates_pushed_to_the_dashboard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L369",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_16_what_framework_and_version_is_the_api_built_on",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L381",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_17_how_are_the_api_routes_organized",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L398",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_18_what_does_the_server_entry_point_index_ts_do_on_startup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L417",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_19_how_is_cors_configured_and_why_is_it_split",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L453",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_20_what_database_is_used_and_how_are_models_defined",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L466",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L511",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_22_how_are_database_indexes_used_for_performance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L529",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_23_how_does_github_oauth_authentication_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L558",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_24_how_is_the_jwt_token_lifecycle_managed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L569",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_25_how_are_github_access_tokens_stored_securely",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L592",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_26_how_does_the_isauthenticated_middleware_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L608",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_27_what_is_the_stackpilot_sdk",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L622",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L664",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_29_what_data_does_the_sdk_capture_and_send",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L698",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_30_how_does_the_sdk_auto_init_work_from_a_script_tag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L725",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_31_what_is_the_auto_entry_point",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L747",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_32_how_does_a_log_go_from_sdk_to_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L773",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_33_what_is_the_bullmq_queue_and_how_does_it_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L796",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_34_what_happens_if_redis_bullmq_is_unavailable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L823",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_35_how_are_incoming_errors_grouped_together",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L848",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_36_what_is_the_errorgroup_schema_and_what_does_each_field_mean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L870",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_37_how_does_ai_powered_root_cause_analysis_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L886",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_38_what_ai_providers_and_models_are_supported",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L911",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_39_how_does_the_multi_model_fallback_chain_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L934",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_40_how_is_the_ai_response_parsed_and_validated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L958",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_41_how_is_ai_analysis_cached",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L979",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_42_how_does_socket_io_power_real_time_updates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1008",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_43_what_rate_limiting_strategies_are_in_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1034",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_44_how_is_input_validated_on_the_log_ingestion_endpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1062",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_45_how_is_the_system_deployed_in_production",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1089",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_46_what_environment_variables_are_required",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1116",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_47_how_does_graceful_shutdown_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1145",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_48_how_does_the_ownership_model_prevent_cross_user_data_access",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1175",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_49_what_is_the_aianalyzed_state_machine_and_why_does_it_exist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1217",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stackpilot_60_questions_answers",
+      "target": "ai_copilot_qna_50_what_are_the_system_s_current_limitations_and_potential_improvements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_4_what_is_the_high_level_architecture",
+      "target": "ai_copilot_qna_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_5_what_is_the_project_structure_inside_the_monorepo",
+      "target": "ai_copilot_qna_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L247",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_8_why_was_turborepo_chosen_as_the_monorepo_tool",
+      "target": "ai_copilot_qna_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L265",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_9_why_pnpm_over_npm_or_yarn",
+      "target": "ai_copilot_qna_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L311",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_12_how_is_client_side_authentication_managed",
+      "target": "ai_copilot_qna_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_19_how_is_cors_configured_and_why_is_it_split",
+      "target": "ai_copilot_qna_1_open_cors_sdk_log_ingest_post_api_v1_logs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L432",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_19_how_is_cors_configured_and_why_is_it_split",
+      "target": "ai_copilot_qna_2_restricted_cors_dashboard_api_everything_else",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L422",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_1_open_cors_sdk_log_ingest_post_api_v1_logs",
+      "target": "ai_copilot_qna_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L433",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_2_restricted_cors_dashboard_api_everything_else",
+      "target": "ai_copilot_qna_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L444",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_2_restricted_cors_dashboard_api_everything_else",
+      "target": "ai_copilot_qna_codeblock_8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L468",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "target": "ai_copilot_qna_user_schema_auth_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L473",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "target": "ai_copilot_qna_authprovider_schema_auth_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L479",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "target": "ai_copilot_qna_project_schema_project_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L484",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "target": "ai_copilot_qna_errorgroup_schema_error_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L504",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_21_what_are_the_core_mongoose_schemas",
+      "target": "ai_copilot_qna_log_schema_logs_model_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L469",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_user_schema_auth_model_ts",
+      "target": "ai_copilot_qna_codeblock_9",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L474",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_authprovider_schema_auth_model_ts",
+      "target": "ai_copilot_qna_codeblock_10",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L480",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_project_schema_project_model_ts",
+      "target": "ai_copilot_qna_codeblock_11",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L485",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_errorgroup_schema_error_model_ts",
+      "target": "ai_copilot_qna_codeblock_12",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L505",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_log_schema_logs_model_ts",
+      "target": "ai_copilot_qna_codeblock_13",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L573",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_25_how_are_github_access_tokens_stored_securely",
+      "target": "ai_copilot_qna_codeblock_14",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L626",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "target": "ai_copilot_qna_method_1_quick_init_recommended",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L632",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "target": "ai_copilot_qna_method_2_full_options_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L643",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "target": "ai_copilot_qna_method_3_script_tag_zero_js_code",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L648",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "target": "ai_copilot_qna_method_4_auto_module_with_meta_tag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L656",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_28_what_are_all_the_ways_to_install_and_initialize_the_sdk",
+      "target": "ai_copilot_qna_method_5_auto_module_with_global_variable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L627",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_1_quick_init_recommended",
+      "target": "ai_copilot_qna_codeblock_15",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L633",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_2_full_options_init",
+      "target": "ai_copilot_qna_codeblock_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L644",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_3_script_tag_zero_js_code",
+      "target": "ai_copilot_qna_codeblock_17",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L649",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_4_auto_module_with_meta_tag",
+      "target": "ai_copilot_qna_codeblock_18",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L652",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_4_auto_module_with_meta_tag",
+      "target": "ai_copilot_qna_codeblock_19",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L657",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_method_5_auto_module_with_global_variable",
+      "target": "ai_copilot_qna_codeblock_20",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L668",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_29_what_data_does_the_sdk_capture_and_send",
+      "target": "ai_copilot_qna_codeblock_21",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L702",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_30_how_does_the_sdk_auto_init_work_from_a_script_tag",
+      "target": "ai_copilot_qna_codeblock_22",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L729",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_31_what_is_the_auto_entry_point",
+      "target": "ai_copilot_qna_codeblock_23",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L741",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_31_what_is_the_auto_entry_point",
+      "target": "ai_copilot_qna_codeblock_24",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L751",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_32_how_does_a_log_go_from_sdk_to_database",
+      "target": "ai_copilot_qna_codeblock_25",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L808",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_34_what_happens_if_redis_bullmq_is_unavailable",
+      "target": "ai_copilot_qna_codeblock_26",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L827",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_35_how_are_incoming_errors_grouped_together",
+      "target": "ai_copilot_qna_codeblock_27",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L888",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_38_what_ai_providers_and_models_are_supported",
+      "target": "ai_copilot_qna_primary_google_gemini_direct_rest_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L895",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_38_what_ai_providers_and_models_are_supported",
+      "target": "ai_copilot_qna_fallback_openrouter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L915",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_39_how_does_the_multi_model_fallback_chain_work",
+      "target": "ai_copilot_qna_codeblock_28",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L938",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_40_how_is_the_ai_response_parsed_and_validated",
+      "target": "ai_copilot_qna_stage_1_parsemodelresponse_raw",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L946",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_40_how_is_the_ai_response_parsed_and_validated",
+      "target": "ai_copilot_qna_stage_2_normalizeanalysis_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L939",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_stage_1_parsemodelresponse_raw",
+      "target": "ai_copilot_qna_codeblock_29",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L963",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_41_how_is_ai_analysis_cached",
+      "target": "ai_copilot_qna_codeblock_30",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L984",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_42_how_does_socket_io_power_real_time_updates",
+      "target": "ai_copilot_qna_codeblock_31",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1012",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_43_what_rate_limiting_strategies_are_in_place",
+      "target": "ai_copilot_qna_layer_1_global_api_rate_limiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1018",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_43_what_rate_limiting_strategies_are_in_place",
+      "target": "ai_copilot_qna_layer_2_log_ingestion_rate_limiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1025",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_43_what_rate_limiting_strategies_are_in_place",
+      "target": "ai_copilot_qna_layer_3_ai_analysis_rate_limiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1038",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_44_how_is_input_validated_on_the_log_ingestion_endpoint",
+      "target": "ai_copilot_qna_level_1_controller_processloghandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1047",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_44_how_is_input_validated_on_the_log_ingestion_endpoint",
+      "target": "ai_copilot_qna_level_2_service_processlog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1040",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_level_1_controller_processloghandler",
+      "target": "ai_copilot_qna_codeblock_32",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1073",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_45_how_is_the_system_deployed_in_production",
+      "target": "ai_copilot_qna_codeblock_33",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1091",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_46_what_environment_variables_are_required",
+      "target": "ai_copilot_qna_api_apps_api_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1107",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_46_what_environment_variables_are_required",
+      "target": "ai_copilot_qna_frontend_apps_web_env_local",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1120",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_47_how_does_graceful_shutdown_work",
+      "target": "ai_copilot_qna_codeblock_34",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1150",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_48_how_does_the_ownership_model_prevent_cross_user_data_access",
+      "target": "ai_copilot_qna_codeblock_35",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1161",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_48_how_does_the_ownership_model_prevent_cross_user_data_access",
+      "target": "ai_copilot_qna_codeblock_36",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1179",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_49_what_is_the_aianalyzed_state_machine_and_why_does_it_exist",
+      "target": "ai_copilot_qna_codeblock_37",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1203",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_49_what_is_the_aianalyzed_state_machine_and_why_does_it_exist",
+      "target": "ai_copilot_qna_codeblock_38",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1219",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_50_what_are_the_system_s_current_limitations_and_potential_improvements",
+      "target": "ai_copilot_qna_current_limitations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1236",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_50_what_are_the_system_s_current_limitations_and_potential_improvements",
+      "target": "ai_copilot_qna_potential_improvements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1257",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1359",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_52_the_express_api_how_does_the_backend_process_everything",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1462",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_53_the_next_js_web_dashboard_how_does_the_frontend_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1563",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_54_the_ai_service_how_does_the_ai_analysis_pipeline_actually_work_end_to_end",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1721",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_55_mongodb_mongoose_how_does_the_data_layer_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1774",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_56_redis_ioredis_how_does_the_caching_and_pub_sub_layer_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1837",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_57_bullmq_how_does_the_background_job_system_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1915",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_58_socket_io_how_does_real_time_communication_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1986",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_59_github_oauth_how_does_the_entire_authentication_system_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2111",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_deep_dive_component_explanations",
+      "target": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1259",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "target": "ai_copilot_qna_what_it_is",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1263",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "target": "ai_copilot_qna_how_it_works_internally",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1343",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "target": "ai_copilot_qna_the_auto_ts_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1351",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_51_the_browser_sdk_how_does_it_actually_capture_and_ship_errors",
+      "target": "ai_copilot_qna_why_it_was_built_this_way",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1269",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally",
+      "target": "ai_copilot_qna_codeblock_39",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1283",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally",
+      "target": "ai_copilot_qna_codeblock_40",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1311",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally",
+      "target": "ai_copilot_qna_codeblock_41",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1325",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally",
+      "target": "ai_copilot_qna_codeblock_42",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1361",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_52_the_express_api_how_does_the_backend_process_everything",
+      "target": "ai_copilot_qna_what_it_is_1361",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1370",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_52_the_express_api_how_does_the_backend_process_everything",
+      "target": "ai_copilot_qna_how_it_works_internally_1370",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1456",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_52_the_express_api_how_does_the_backend_process_everything",
+      "target": "ai_copilot_qna_why_express_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1375",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1370",
+      "target": "ai_copilot_qna_codeblock_43",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1385",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1370",
+      "target": "ai_copilot_qna_codeblock_44",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1412",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1370",
+      "target": "ai_copilot_qna_codeblock_45",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1437",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1370",
+      "target": "ai_copilot_qna_codeblock_46",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1450",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1370",
+      "target": "ai_copilot_qna_codeblock_47",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1464",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_53_the_next_js_web_dashboard_how_does_the_frontend_work",
+      "target": "ai_copilot_qna_what_it_is_1464",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1468",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_53_the_next_js_web_dashboard_how_does_the_frontend_work",
+      "target": "ai_copilot_qna_how_it_works_internally_1468",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1554",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_53_the_next_js_web_dashboard_how_does_the_frontend_work",
+      "target": "ai_copilot_qna_why_next_js_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1473",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1468",
+      "target": "ai_copilot_qna_codeblock_48",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1516",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1468",
+      "target": "ai_copilot_qna_codeblock_49",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1539",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1468",
+      "target": "ai_copilot_qna_codeblock_50",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1565",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_54_the_ai_service_how_does_the_ai_analysis_pipeline_actually_work_end_to_end",
+      "target": "ai_copilot_qna_what_it_is_1565",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1569",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_54_the_ai_service_how_does_the_ai_analysis_pipeline_actually_work_end_to_end",
+      "target": "ai_copilot_qna_how_it_works_internally_1569",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1577",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_51",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1585",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_52",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1594",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_53",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1603",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_54",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1614",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_55",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1625",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_56",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1648",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_57",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1662",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_58",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1678",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_59",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1691",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_60",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1707",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_internally_1569",
+      "target": "ai_copilot_qna_codeblock_61",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1723",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_55_mongodb_mongoose_how_does_the_data_layer_work",
+      "target": "ai_copilot_qna_what_it_is_1723",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1727",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_55_mongodb_mongoose_how_does_the_data_layer_work",
+      "target": "ai_copilot_qna_how_it_works_in_stackpilot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1730",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot",
+      "target": "ai_copilot_qna_codeblock_62",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1736",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot",
+      "target": "ai_copilot_qna_codeblock_63",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1748",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot",
+      "target": "ai_copilot_qna_codeblock_64",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1776",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_56_redis_ioredis_how_does_the_caching_and_pub_sub_layer_work",
+      "target": "ai_copilot_qna_what_it_is_1776",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1780",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_56_redis_ioredis_how_does_the_caching_and_pub_sub_layer_work",
+      "target": "ai_copilot_qna_how_it_works_in_stackpilot_1780",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1786",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1780",
+      "target": "ai_copilot_qna_codeblock_65",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1811",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1780",
+      "target": "ai_copilot_qna_codeblock_66",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1823",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1780",
+      "target": "ai_copilot_qna_codeblock_67",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1839",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_57_bullmq_how_does_the_background_job_system_work",
+      "target": "ai_copilot_qna_what_it_is_1839",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1843",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_57_bullmq_how_does_the_background_job_system_work",
+      "target": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1847",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "target": "ai_copilot_qna_codeblock_68",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1862",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "target": "ai_copilot_qna_codeblock_69",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1878",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "target": "ai_copilot_qna_codeblock_70",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1889",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1843",
+      "target": "ai_copilot_qna_codeblock_71",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1917",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_58_socket_io_how_does_real_time_communication_work",
+      "target": "ai_copilot_qna_what_it_is_1917",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1921",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_58_socket_io_how_does_real_time_communication_work",
+      "target": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1925",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "target": "ai_copilot_qna_codeblock_72",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1947",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "target": "ai_copilot_qna_codeblock_73",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1952",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "target": "ai_copilot_qna_codeblock_74",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1963",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_in_stackpilot_1921",
+      "target": "ai_copilot_qna_codeblock_75",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1988",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_59_github_oauth_how_does_the_entire_authentication_system_work",
+      "target": "ai_copilot_qna_what_it_is_1988",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1992",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_59_github_oauth_how_does_the_entire_authentication_system_work",
+      "target": "ai_copilot_qna_how_it_works_end_to_end",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L1996",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_76",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2023",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_77",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2040",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_78",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2053",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_79",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2082",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_80",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2092",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_it_works_end_to_end",
+      "target": "ai_copilot_qna_codeblock_81",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2113",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "target": "ai_copilot_qna_what_it_is_2113",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2117",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "target": "ai_copilot_qna_how_the_monorepo_is_structured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2138",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "target": "ai_copilot_qna_how_turborepo_works",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2180",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_60_turborepo_pnpm_monorepo_how_does_the_build_system_tie_everything_together",
+      "target": "ai_copilot_qna_how_pnpm_manages_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2120",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_the_monorepo_is_structured",
+      "target": "ai_copilot_qna_codeblock_82",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2130",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_the_monorepo_is_structured",
+      "target": "ai_copilot_qna_codeblock_83",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2141",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_turborepo_works",
+      "target": "ai_copilot_qna_codeblock_84",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2170",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_turborepo_works",
+      "target": "ai_copilot_qna_codeblock_85",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2185",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_pnpm_manages_dependencies",
+      "target": "ai_copilot_qna_codeblock_86",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2204",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_pnpm_manages_dependencies",
+      "target": "ai_copilot_qna_codeblock_87",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "qna.md",
+      "source_location": "L2219",
+      "weight": 1.0,
+      "source": "ai_copilot_qna_how_pnpm_manages_dependencies",
+      "target": "ai_copilot_qna_codeblock_88",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -10632,9 +14769,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_quick_start_for_sdk_users",
-      "target": "ai_copilot_setup_readme_script_tag_zero_js_code",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_script_tag_zero_js_code"
     },
     {
       "relation": "contains",
@@ -10652,9 +14789,9 @@
       "source_file": "setup.readme.md",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "ai_copilot_setup_readme_script_tag_zero_js_code",
-      "target": "ai_copilot_setup_readme_codeblock_6",
-      "confidence_score": 1.0
+      "target": "ai_copilot_setup_readme_codeblock_6"
     },
     {
       "relation": "contains",
@@ -11428,5 +15565,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8fc5d8a93af491c9cc16d86fd3a83bfc309407f1"
+  "built_at_commit": "c0a245680bc5db97de528c7b084c73ba406c1d37"
 }

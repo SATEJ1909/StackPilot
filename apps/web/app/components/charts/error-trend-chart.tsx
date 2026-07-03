@@ -10,10 +10,9 @@ import {
   ResponsiveContainer,
 } from "recharts";
 import { useMemo } from "react";
-import { ErrorGroup } from "@/lib/api";
 
 interface Props {
-  errors: ErrorGroup[];
+  trend: { date: string; count: number }[];
 }
 
 interface TooltipPayload {
@@ -39,11 +38,8 @@ function CustomTooltip({ active, payload, label }: CustomTooltipProps) {
   );
 }
 
-export function ErrorTrendChart({ errors }: Props) {
+export function ErrorTrendChart({ trend }: Props) {
   const data = useMemo(() => {
-    if (!errors.length) return [];
-
-    // Group errors by day using lastSeenAt
     const dayMap = new Map<string, number>();
 
     // Build last 14 days scaffolding
@@ -54,16 +50,17 @@ export function ErrorTrendChart({ errors }: Props) {
       dayMap.set(key, 0);
     }
 
-    errors.forEach((e) => {
-      const d = new Date(e.lastSeenAt);
-      const key = d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    trend.forEach((item) => {
+      const [year, month, day] = item.date.split("-").map(Number);
+      const dLocal = new Date(year, month - 1, day);
+      const key = dLocal.toLocaleDateString("en-US", { month: "short", day: "numeric" });
       if (dayMap.has(key)) {
-        dayMap.set(key, (dayMap.get(key) ?? 0) + e.count);
+        dayMap.set(key, item.count);
       }
     });
 
     return Array.from(dayMap.entries()).map(([date, count]) => ({ date, count }));
-  }, [errors]);
+  }, [trend]);
 
   if (!data.length) return null;
 

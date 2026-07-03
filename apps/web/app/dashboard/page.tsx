@@ -13,6 +13,8 @@ import {
   fetchErrorGroups,
   fetchProjects,
   Project,
+  fetchErrorTrend,
+  fetchTopRoutes,
 } from "@/lib/api";
 import { API_BASE_URL } from "@/lib/config";
 import { useAuthToken } from "@/lib/auth";
@@ -50,7 +52,7 @@ export default function DashboardPage() {
   // --- SWR Data Fetching ---
   const { data: projectData, error: projectError, mutate: mutateProjects } = useSWR(
     ready && signedIn ? ["projects", page] : null,
-    ([_, p]) => fetchProjects(p)
+    ([, p]) => fetchProjects(p)
   );
 
   const projects = useMemo(() => projectData?.projects || [], [projectData]);
@@ -60,12 +62,28 @@ export default function DashboardPage() {
 
   const { data: errorData, error: errorsError, mutate: mutateErrors } = useSWR(
     activeProjectId ? ["errorGroups", activeProjectId] : null,
-    ([_, id]) => fetchErrorGroups(id),
+    ([, id]) => fetchErrorGroups(id),
     { refreshInterval: 15000 }
   );
 
   const visibleErrors = useMemo(() => errorData?.errors || [], [errorData]);
   const visibleErrorState = !errorData && !errorsError ? "loading" : errorsError ? "error" : "ready";
+
+  const { data: trendData, mutate: mutateTrend } = useSWR(
+    activeProjectId ? ["errorTrend", activeProjectId] : null,
+    ([, id]) => fetchErrorTrend(id),
+    { refreshInterval: 15000 }
+  );
+
+  const trend = useMemo(() => trendData?.trend || [], [trendData]);
+
+  const { data: routesData, mutate: mutateRoutes } = useSWR(
+    activeProjectId ? ["errorTopRoutes", activeProjectId] : null,
+    ([, id]) => fetchTopRoutes(id),
+    { refreshInterval: 15000 }
+  );
+
+  const routes = useMemo(() => routesData?.routes || [], [routesData]);
 
   const selectedProject = useMemo(() => {
     return projects.find((project) => project._id === activeProjectId) ?? null;
@@ -150,6 +168,8 @@ export default function DashboardPage() {
         route: errorGroup.route,
       });
       await mutateErrors();
+      await mutateTrend();
+      await mutateRoutes();
       setNotice("AI analysis complete.");
     } catch (error) {
       setNotice(error instanceof Error ? error.message : "Analysis failed");
@@ -348,7 +368,7 @@ export default function DashboardPage() {
                     >
                       <Folder className="h-4 w-4" /> Details
                     </Link>
-                    <button type="button" onClick={() => mutateErrors()} className="inline-flex h-10 items-center gap-2 rounded-xl border border-[var(--sp-border-input)] bg-white px-4 text-sm font-semibold text-[var(--sp-text-label)] transition-all hover:bg-gray-50 active:scale-[0.98]">
+                    <button type="button" onClick={() => { mutateErrors(); mutateTrend(); mutateRoutes(); }} className="inline-flex h-10 items-center gap-2 rounded-xl border border-[var(--sp-border-input)] bg-white px-4 text-sm font-semibold text-[var(--sp-text-label)] transition-all hover:bg-gray-50 active:scale-[0.98]">
                       <RefreshCw className="h-4 w-4" /> Refresh
                     </button>
                     <button
@@ -372,7 +392,7 @@ export default function DashboardPage() {
             </div>
 
             {/* Analytics Charts */}
-            <AnalyticsPanel errors={filteredErrors} />
+            <AnalyticsPanel errors={filteredErrors} trend={trend} routes={routes} />
 
             {/* SDK setup */}
             {selectedProject && (

@@ -2,11 +2,21 @@
 
 import { getGithubAuthUrl } from "@/lib/config";
 import { useAuthToken } from "@/lib/auth";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export function AuthActions() {
   const hasSession = Boolean(useAuthToken());
   const [isStarting, setIsStarting] = useState(false);
+  // Start with the base URL (no window access) so SSR and the initial client
+  // render match, then update after mount when window.location is available.
+  const [githubAuthUrl, setGithubAuthUrl] = useState(() =>
+    getGithubAuthUrl(),
+  );
+
+  useEffect(() => {
+    setGithubAuthUrl(getGithubAuthUrl());
+  }, []);
+
   const label = hasSession
     ? "Open dashboard"
     : isStarting
@@ -16,7 +26,7 @@ export function AuthActions() {
   return (
     <div className="flex flex-col gap-3">
       <a
-        href={hasSession ? "/dashboard" : getGithubAuthUrl()}
+        href={hasSession ? "/dashboard" : githubAuthUrl}
         onClick={() => {
           if (!hasSession) {
             setIsStarting(true);

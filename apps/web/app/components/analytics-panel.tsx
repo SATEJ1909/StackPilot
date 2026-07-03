@@ -10,6 +10,8 @@ import { AiStatusChart } from "@/app/components/charts/ai-status-chart";
 
 interface Props {
   errors: ErrorGroup[];
+  trend: { date: string; count: number }[];
+  routes: { route: string; count: number }[];
 }
 
 const cardVariants = {
@@ -53,7 +55,7 @@ function ChartCard({ title, subtitle, icon, index, children, fullWidth }: ChartC
   );
 }
 
-export function AnalyticsPanel({ errors }: Props) {
+export function AnalyticsPanel({ errors, trend, routes }: Props) {
   const hasData = errors.length > 0;
 
   return (
@@ -92,7 +94,7 @@ export function AnalyticsPanel({ errors }: Props) {
               icon={<TrendingUp className="h-3.5 w-3.5" />}
               fullWidth
             >
-              <ErrorTrendChart errors={errors} />
+              <ErrorTrendChart trend={trend} />
             </ChartCard>
 
             <ChartCard
@@ -120,7 +122,7 @@ export function AnalyticsPanel({ errors }: Props) {
               icon={<MapPin className="h-3.5 w-3.5" />}
               fullWidth
             >
-              <RouteBarChart errors={errors} />
+              <RouteBarChart routes={routes} />
             </ChartCard>
           </div>
         )}

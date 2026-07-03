@@ -151,3 +151,15 @@ export const fetchLogs = (projectId: string, errorGroupId: string) => {
     `/logs/${encodeURIComponent(errorGroupId)}?projectId=${encodeURIComponent(projectId)}`
   );
 };
+
+export const fetchErrorTrend = (projectId: string) => {
+  return request<{ trend: { date: string; count: number }[] }>(
+    `/error/trend?projectId=${encodeURIComponent(projectId)}`,
+  );
+};
+
+export const fetchTopRoutes = (projectId: string) => {
+  return request<{ routes: { route: string; count: number }[] }>(
+    `/error/top-routes?projectId=${encodeURIComponent(projectId)}`,
+  );
+};
