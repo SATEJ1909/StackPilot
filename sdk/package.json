@@ -1,7 +1,7 @@
 {
   "name": "stackpilot-sdk-satej",
-  "version": "1.2.0",
-  "description": "Browser error logging SDK for StackPilot.",
+  "version": "2.0.0",
+  "description": "Error logging SDK for StackPilot — browser and Node.js.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
@@ -14,6 +14,11 @@
       "types": "./dist/auto.d.ts",
       "require": "./dist/auto.js",
       "default": "./dist/auto.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "require": "./dist/node.js",
+      "default": "./dist/node.js"
     }
   },
   "files": [
@@ -31,11 +36,21 @@
     "logging",
     "errors",
     "monitoring",
-    "typescript"
+    "typescript",
+    "express",
+    "fastify",
+    "koa",
+    "hapi",
+    "nodejs"
   ],
   "author": "",
   "license": "MIT",
-  "sideEffects": false,
+  "sideEffects": [
+    "./dist/auto.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "publishConfig": {
     "access": "public"
   },

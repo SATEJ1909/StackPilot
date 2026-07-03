@@ -10,13 +10,14 @@ import {
   ErrorGroup,
   fetchErrorGroups,
   fetchProject,
-  Project,
+  fetchErrorTrend,
+  fetchTopRoutes,
 } from "@/lib/api";
 import { API_BASE_URL } from "@/lib/config";
 import { useAuthToken } from "@/lib/auth";
 import { Header } from "@/app/components/header";
 import { Footer } from "@/app/components/footer";
-import { SkeletonCard, SkeletonErrorRow } from "@/app/components/skeleton";
+import { SkeletonCard } from "@/app/components/skeleton";
 import { AnalyticsPanel } from "@/app/components/analytics-panel";
 import { Copy, FolderCode, Terminal, AlertTriangle, ArrowRight, Activity, Cpu } from "lucide-react";
 
@@ -28,16 +29,32 @@ export default function ProjectDetailPage() {
 
   const { data: project, error: projectError } = useSWR(
     token && projectId ? ["project", projectId] : null,
-    ([_, id]) => fetchProject(id)
+    ([, id]) => fetchProject(id)
   );
 
   const { data: errorResult, error: errorsError } = useSWR(
     token && projectId ? ["errorGroups", projectId] : null,
-    ([_, id]) => fetchErrorGroups(id),
+    ([, id]) => fetchErrorGroups(id),
     { refreshInterval: 15000 }
   );
 
   const errors = errorResult?.errors || [];
+
+  const { data: trendData } = useSWR(
+    token && projectId ? ["errorTrend", projectId] : null,
+    ([, id]) => fetchErrorTrend(id),
+    { refreshInterval: 15000 }
+  );
+
+  const trend = trendData?.trend || [];
+
+  const { data: routesData } = useSWR(
+    token && projectId ? ["errorTopRoutes", projectId] : null,
+    ([, id]) => fetchTopRoutes(id),
+    { refreshInterval: 15000 }
+  );
+
+  const routes = routesData?.routes || [];
   const isLoading = !project || (!errorResult && !errorsError);
   const hasError = projectError || errorsError;
 
@@ -203,7 +220,7 @@ initLogger({
 
                 {/* Analytics Charts */}
                 <motion.div variants={itemVariants}>
-                  <AnalyticsPanel errors={errors} />
+                  <AnalyticsPanel errors={errors} trend={trend} routes={routes} />
                 </motion.div>
 
                 {/* Errors */}

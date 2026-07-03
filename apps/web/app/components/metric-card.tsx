@@ -17,7 +17,10 @@ function useCountUp(target: number, duration = 600) {
   const frameRef = useRef<number | null>(null);
 
   useEffect(() => {
-    if (target === 0) { setCount(0); return; }
+    if (target === 0) {
+      frameRef.current = requestAnimationFrame(() => setCount(0));
+      return;
+    }
     const start = performance.now();
     const tick = (now: number) => {
       const progress = Math.min((now - start) / duration, 1);

@@ -43,17 +43,17 @@ export default function ErrorAnalysisPage() {
 
   const { data: project, error: projectError } = useSWR(
     token && projectId ? ["project", projectId] : null,
-    ([_, id]) => fetchProject(id)
+    ([, id]) => fetchProject(id)
   );
 
   const { data: errorGroup, error: groupError, mutate: mutateGroup } = useSWR(
     token && projectId && errorId ? ["errorGroup", projectId, errorId] : null,
-    ([_, pid, eid]) => fetchErrorGroup(pid, eid)
+    ([, pid, eid]) => fetchErrorGroup(pid, eid)
   );
 
   const { data: logsData } = useSWR(
     token && projectId && errorId ? ["logs", projectId, errorId] : null,
-    ([_, pid, eid]) => fetchLogs(pid, eid)
+    ([, pid, eid]) => fetchLogs(pid, eid)
   );
 
   const logs = logsData?.logs || [];

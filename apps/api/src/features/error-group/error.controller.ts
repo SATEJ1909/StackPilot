@@ -1,6 +1,6 @@
 import { analyzeError } from "./ai.service.js";
 import type { RequestHandler } from "express";
-import { getErrorGroups, getErrorGroup } from "./error.service.js";
+import { getErrorGroups, getErrorGroup, getErrorTrend, getTopRoutes } from "./error.service.js";
 import { LogModel } from "../logs/logs.model.js";
 import { ProjectModel } from "../project/project.model.js";
 import { emitAnalysisUpdate } from "../../lib/socket.js";
@@ -124,5 +124,39 @@ export const analyzeErrorHandler: RequestHandler = async(req, res) =>{
     } catch (error) {
         console.log("error" , error);
         res.status(500).json({ success : false , message: "Failed to analyze error" });
+    }
+}
+
+export const getErrorTrendHandler: RequestHandler = async (req, res) => {
+    try {
+        const projectId = req.query.projectId;
+
+        if (typeof projectId !== "string") {
+            res.status(400).json({ success: false, message: "projectId query param is required" });
+            return;
+        }
+
+        const trend = await getErrorTrend(projectId, req.userId as string);
+        res.status(200).json({ success: true, data: { trend } });
+    } catch (error: any) {
+        const message = error instanceof Error ? error.message : "Failed to fetch error trend";
+        res.status(400).json({ success: false, message });
+    }
+}
+
+export const getTopRoutesHandler: RequestHandler = async (req, res) => {
+    try {
+        const projectId = req.query.projectId;
+
+        if (typeof projectId !== "string") {
+            res.status(400).json({ success: false, message: "projectId query param is required" });
+            return;
+        }
+
+        const routes = await getTopRoutes(projectId, req.userId as string);
+        res.status(200).json({ success: true, data: { routes } });
+    } catch (error: any) {
+        const message = error instanceof Error ? error.message : "Failed to fetch top routes";
+        res.status(400).json({ success: false, message });
     }
 }

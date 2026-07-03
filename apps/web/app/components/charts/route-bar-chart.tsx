@@ -10,10 +10,9 @@ import {
   Cell,
 } from "recharts";
 import { useMemo } from "react";
-import { ErrorGroup } from "@/lib/api";
 
 interface Props {
-  errors: ErrorGroup[];
+  routes: { route: string; count: number }[];
 }
 
 interface TooltipPayload {
@@ -36,24 +35,19 @@ function CustomTooltip({ active, payload, label }: CustomTooltipProps) {
   );
 }
 
-export function RouteBarChart({ errors }: Props) {
+export function RouteBarChart({ routes }: Props) {
   const data = useMemo(() => {
-    const routeMap = new Map<string, number>();
-    errors.forEach((e) => {
-      const routes = e.affectedRoutes?.length ? e.affectedRoutes : [e.route ?? "Unknown"];
-      routes.forEach((r) => {
-        const key = r || "Unknown";
-        routeMap.set(key, (routeMap.get(key) ?? 0) + e.count);
-      });
-    });
-    return Array.from(routeMap.entries())
-      .sort(([, a], [, b]) => b - a)
+    return [...routes]
+      .sort((a, b) => b.count - a.count)
       .slice(0, 6)
-      .map(([route, events]) => ({
-        route: route.length > 22 ? "..." + route.slice(-20) : route,
-        events,
-      }));
-  }, [errors]);
+      .map((r) => {
+        const routeLabel = r.route || "Unknown";
+        return {
+          route: routeLabel.length > 22 ? "..." + routeLabel.slice(-20) : routeLabel,
+          events: r.count,
+        };
+      });
+  }, [routes]);
 
   if (!data.length) return (
     <div className="flex h-full items-center justify-center">

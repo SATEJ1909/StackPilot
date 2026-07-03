@@ -6,12 +6,11 @@
     "lib": ["DOM", "ES2019"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
-
     "outDir": "dist",
     "skipLibCheck": true,
     "sourceMap": true,
     "strict": true,
     "target": "ES2019"
   },
-  "include": ["index.ts", "auto.ts"]
+  "include": ["index.ts", "auto.ts", "node.ts"]
 }
